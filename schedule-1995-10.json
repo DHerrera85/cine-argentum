@@ -1,0 +1,771 @@
+{
+  "id": "schedule-1995-10",
+  "year": 1995,
+  "month": 10,
+  "label": "Octubre 1995",
+  "country": "Argentina",
+  "channels": [
+    {
+      "channel": "Telefe",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Utilisima",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "11:00",
+          "end": "12:00"
+        },
+        {
+          "type": "program",
+          "title": "Telefé Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "Nico",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "15:00"
+        },
+        {
+          "type": "program",
+          "title": "El Show del Chavo",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "15:00",
+          "end": "16:00"
+        },
+        {
+          "type": "program",
+          "title": "Mega Park (Pitufos y Power Rangers)",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "16:00",
+          "end": "17:00"
+        },
+        {
+          "type": "program",
+          "title": "El Paparazzi",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "type": "program",
+          "title": "Chiquititas",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "production_id": "T0019"
+        },
+        {
+          "type": "program",
+          "title": "Telefé Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:00"
+        },
+        {
+          "type": "program",
+          "title": "Hola Susana",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:00",
+          "end": "21:00"
+        },
+        {
+          "type": "program",
+          "title": "Un Hermano es un Hermano",
+          "days": [
+            "lunes"
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "production_id": "T0015"
+        },
+        {
+          "type": "program",
+          "title": "ER Emergencias",
+          "days": [
+            "martes"
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "type": "program",
+          "title": "Los Simpsons",
+          "days": [
+            "miércoles"
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "type": "program",
+          "title": "Mi Cuñado",
+          "days": [
+            "jueves"
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "production_id": "T0009"
+        },
+        {
+          "type": "program",
+          "title": "Robocop",
+          "days": [
+            "viernes"
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "type": "program",
+          "title": "Cine",
+          "days": [
+            "lunes",
+            "miércoles",
+            "viernes"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Tiempo Nuevo",
+          "days": [
+            "martes"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Videomatch",
+          "days": [
+            "jueves"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        }
+      ]
+    },
+    {
+      "channel": "Canal 13",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Batman",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "program",
+          "title": "Super Agente 86",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:30",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "3-60, Todo para Ver",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "15:00"
+        },
+        {
+          "type": "program",
+          "title": "Café con Aroma de Mujer",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "15:00",
+          "end": "16:00"
+        },
+        {
+          "type": "program",
+          "title": "Causa Común",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "16:00",
+          "end": "17:00"
+        },
+        {
+          "type": "program",
+          "title": "Amigovios",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "production_id": "T0118"
+        },
+        {
+          "type": "program",
+          "title": "Sheik",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "production_id": "T0119"
+        },
+        {
+          "type": "program",
+          "title": "Montaña Rusa",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "production_id": "T0114"
+        },
+        {
+          "type": "program",
+          "title": "Telenoche 13",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:00",
+          "end": "21:00"
+        },
+        {
+          "type": "program",
+          "title": "La Aventura del Hombre",
+          "days": [
+            "lunes"
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "type": "program",
+          "title": "Hola Papi",
+          "days": [
+            "martes"
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "production_id": "T0120"
+        },
+        {
+          "type": "program",
+          "title": "Poliladron",
+          "days": [
+            "miércoles"
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "production_id": "T0121"
+        },
+        {
+          "type": "program",
+          "title": "Chicago Hope",
+          "days": [
+            "jueves"
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "type": "program",
+          "title": "No Todo es Noticia",
+          "days": [
+            "viernes"
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "production_id": "T0122"
+        },
+        {
+          "type": "program",
+          "title": "Cine",
+          "days": [
+            "lunes",
+            "miércoles",
+            "jueves"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Nueve Lunas",
+          "days": [
+            "martes"
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "production_id": "T0112"
+        },
+        {
+          "type": "program",
+          "title": "El Palacio de la Risa",
+          "days": [
+            "viernes"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Machos",
+          "days": [
+            "martes"
+          ],
+          "start": "23:00",
+          "end": "23:30"
+        }
+      ]
+    },
+    {
+      "channel": "Canal 9",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Cuna de Lobos",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "11:30",
+          "end": "12:00"
+        },
+        {
+          "type": "program",
+          "title": "Nuevediario",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "Almorzando con Mirtha Legrand",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "15:00"
+        },
+        {
+          "type": "program",
+          "title": "Indiscreciones",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "15:00",
+          "end": "16:00"
+        },
+        {
+          "type": "program",
+          "title": "Yo me Quiero Casar, ¿Y usted?",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "16:00",
+          "end": "17:00"
+        },
+        {
+          "type": "program",
+          "title": "La Hermana Mayor",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "production_id": "T0067"
+        },
+        {
+          "type": "program",
+          "title": "Dulce Ana",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "production_id": "T0070"
+        },
+        {
+          "type": "program",
+          "title": "Aventura en el Caribe",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:00"
+        },
+        {
+          "type": "program",
+          "title": "Nuevediario",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:00",
+          "end": "21:00"
+        },
+        {
+          "type": "program",
+          "title": "Por Siempre Mujercitas",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "production_id": "T0068"
+        },
+        {
+          "type": "program",
+          "title": "Sin Condena",
+          "days": [
+            "lunes"
+          ],
+          "start": "22:00",
+          "end": "23:30",
+          "production_id": "T0063"
+        },
+        {
+          "type": "program",
+          "title": "Cine",
+          "days": [
+            "martes"
+          ],
+          "start": "22:00",
+          "end": "23:00"
+        },
+        {
+          "type": "program",
+          "title": "Memoria",
+          "days": [
+            "miércoles"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Hora Clave",
+          "days": [
+            "jueves"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Leandro Leiva, un Soñador",
+          "days": [
+            "martes"
+          ],
+          "start": "23:00",
+          "end": "23:30",
+          "production_id": "T0069"
+        }
+      ]
+    },
+    {
+      "channel": "América",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Magic en América",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "América Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "14:00"
+        },
+        {
+          "type": "program",
+          "title": "Vivir Mejor",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "14:00",
+          "end": "15:00"
+        },
+        {
+          "type": "program",
+          "title": "La Punta del Ovillo",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "15:00",
+          "end": "16:00"
+        },
+        {
+          "type": "program",
+          "title": "Cosas de Brujas",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "16:00",
+          "end": "17:00"
+        },
+        {
+          "type": "program",
+          "title": "Magic en América",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "type": "program",
+          "title": "Sin Vueltas",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "18:00",
+          "end": "19:00"
+        },
+        {
+          "type": "program",
+          "title": "El Periscopio",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:00"
+        },
+        {
+          "type": "program",
+          "title": "Viaje a las Estrellas",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:00",
+          "end": "21:00"
+        },
+        {
+          "type": "program",
+          "title": "América Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "type": "program",
+          "title": "Periodístico",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "22:00",
+          "end": "23:00"
+        },
+        {
+          "type": "program",
+          "title": "Caiga quien Caiga",
+          "days": [
+            "martes"
+          ],
+          "start": "23:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "El Rayo",
+          "days": [
+            "miércoles"
+          ],
+          "start": "23:00",
+          "end": "23:30"
+        }
+      ]
+    }
+  ]
+}
