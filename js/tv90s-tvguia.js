@@ -245,11 +245,41 @@
     const day = daySelect.value;
     const now = minutes(timeInput.value);
 
-    channels.forEach(channel => {
-      const entry = channel.entries.find(e =>
+    /* tvguia-fiction-priority-1992-07-v1 */
+    const cards = channels.map(channel => ({
+      channel,
+      entry: channel.entries.find(e =>
         Array.isArray(e.days) &&
         e.days.includes(day) && active(e, now)
-      );
+      )
+    }));
+
+    if (currentPeriod.id === 'schedule-1992-07') {
+      const visibleLimit = 3;
+
+      const isFiction = item =>
+        item.entry && item.entry.type === 'production';
+
+      for (let i = visibleLimit; i < cards.length; i++) {
+        if (!isFiction(cards[i])) continue;
+
+        let target = -1;
+
+        for (let j = visibleLimit - 1; j >= 0; j--) {
+          if (!isFiction(cards[j])) {
+            target = j;
+            break;
+          }
+        }
+
+        if (target === -1) break;
+
+        const fiction = cards.splice(i, 1)[0];
+        cards.splice(target, 0, fiction);
+      }
+    }
+
+    cards.forEach(({ channel, entry }) => {
 
       const card = el('article', 'tvguia-card');
       const picture = el('div', 'tvguia-picture');
