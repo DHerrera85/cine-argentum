@@ -279,6 +279,40 @@
       }
     }
 
+    /* tvguia-fiction-priority-1999-04-v1 */
+    if (currentPeriod.id === 'schedule-1999-04') {
+      const visibleLimit = 3;
+
+      const fictionIds = new Set([
+        'T0035', 'T0023', 'T0036', 'T0042',
+        'T0095', 'T0139', 'T0118', 'T0135', 'V148',
+        'T0089', 'T0091', 'T0090', 'T0146'
+      ]);
+
+      const isFiction = item =>
+        item.entry && (
+          item.entry.type === 'production' ||
+          fictionIds.has(item.entry.production_id)
+        );
+
+      for (let i = visibleLimit; i < cards.length; i++) {
+        if (!isFiction(cards[i])) continue;
+
+        let target = -1;
+
+        for (let j = visibleLimit - 1; j >= 0; j--) {
+          if (!isFiction(cards[j])) {
+            target = j;
+            break;
+          }
+        }
+
+        if (target === -1) break;
+
+        [cards[target], cards[i]] = [cards[i], cards[target]];
+      }
+    }
+
     cards.forEach(({ channel, entry }) => {
 
       const card = el('article', 'tvguia-card');
