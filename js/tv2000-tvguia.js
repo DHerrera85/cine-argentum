@@ -255,7 +255,30 @@
     const day = daySelect.value;
     const now = minutes(timeInput.value);
 
-    channels.forEach(channel => {
+    let orderedChannels = channels;
+    if (
+      currentPeriod.id === 'schedule-2009-06' &&
+      days.some(([value]) => value === day) &&
+      now >= 23 * 60 &&
+      now < 24 * 60
+    ) {
+      const channelOrder = [
+        'Telefe',
+        'Canal 13',
+        'Am\u00e9rica',
+        'Canal 9'
+      ];
+      const rank = channel => {
+        const index = channelOrder.indexOf(channel.channel);
+        return index === -1 ? channelOrder.length : index;
+      };
+
+      orderedChannels = channels
+        .slice()
+        .sort((a, b) => rank(a) - rank(b));
+    }
+
+    orderedChannels.forEach(channel => {
       const entry = activeEntry(channel, day, now);
 
       const card = el('article', 'tvguia-card');
