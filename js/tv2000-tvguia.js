@@ -121,6 +121,12 @@
       'Am\u00e9rica': 'Am%3Frica_Canal_2_1999.webp',
       'Canal 7': 'Logotipo_de_Canal_7_Argentina_(2000-2002).png'
     },
+    'schedule-2003-09': {
+      'Telefe': 'telefe-logo-2000s.png',
+      'Canal 13': 'LogoC13_2000.webp',
+      'Canal 9': 'Canal_9_Argentina_2002-2003.webp',
+      'Am\u00e9rica': 'america-logo-120x120.png'
+    },
     'schedule-2008-10': {
       'Telefe': 'telefe-logo-2000s.png',
       'Canal 13': 'canal-13-logo-120x120.png',
@@ -276,6 +282,52 @@
       orderedChannels = channels
         .slice()
         .sort((a, b) => rank(a) - rank(b));
+    }
+
+    /* tvguia-fiction-priority-2003-09-v1 */
+    if (
+      currentPeriod.id === 'schedule-2003-09' &&
+      days.some(([value]) => value === day)
+    ) {
+      let channelOrder = null;
+
+      if (now >= 18 * 60 && now < 19 * 60) {
+        channelOrder = [
+          'Telefe',
+          'Canal 13',
+          'Am\u00e9rica',
+          'Canal 9'
+        ];
+      } else if (now >= 20 * 60 && now < 21 * 60) {
+        channelOrder = [
+          'Telefe',
+          'Am\u00e9rica',
+          'Canal 13',
+          'Canal 9'
+        ];
+      } else if (
+        day === 'martes' &&
+        now >= 22 * 60 &&
+        now < 24 * 60
+      ) {
+        channelOrder = [
+          'Telefe',
+          'Canal 13',
+          'Am\u00e9rica',
+          'Canal 9'
+        ];
+      }
+
+      if (channelOrder) {
+        const rank = channel => {
+          const index = channelOrder.indexOf(channel.channel);
+          return index === -1 ? channelOrder.length : index;
+        };
+
+        orderedChannels = channels
+          .slice()
+          .sort((a, b) => rank(a) - rank(b));
+      }
     }
 
     orderedChannels.forEach(channel => {
