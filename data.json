@@ -17650,8 +17650,16 @@
         "Carlos Mata"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/1993-dejatequerer-telefe-poster280x420.png",
-      "horizontal_image": "",
+      "image": "images/verticals/1993-dejatequerer-telefe-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576-v2.web",
+      "poster_gallery": [
+        "images/verticals/1993-dejatequerer-telefe-poster280x420.webp",
+        "images/verticals/1993-dejate-querer-telefe-poster280x420-v2.webp"
+      ],
+      "horizontal_gallery": [
+        "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576.webp",
+        "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576-v2.webp"
+      ],
       "subtitle": "",
       "horario": "15:00hs",
       "capitulos": 200,

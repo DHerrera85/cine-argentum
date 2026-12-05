@@ -1398,7 +1398,7 @@
         if (!item) { renderNotFound(); return; }
 
         // Rediseno experimental exclusivo para v109.
-        var nuevoDiseno = String(item.id).toLowerCase() === 'v109';
+        var nuevoDiseno = ['v109', 't0013'].includes(String(item.id).toLowerCase());
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
         document.title = item.title + ' — Series Argentinas';
         var actors = (item.actors && item.actors.join(', ')) || '';
