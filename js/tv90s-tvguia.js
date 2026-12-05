@@ -555,7 +555,7 @@
       if (!r.ok) throw new Error('No se pudo cargar schedules.json');
       return r.json();
     }),
-    fetch('data.json').then(r => {
+    fetch('data.json', { cache: 'no-cache' }).then(r => {
       if (!r.ok) throw new Error('No se pudo cargar data.json');
       return r.json();
     })
