@@ -1090,7 +1090,7 @@
 
       .show-redesign .card {
         display: grid;
-        grid-template-columns: 110px minmax(0, 1fr);
+        grid-template-columns: calc((100% - 12px) / 2) minmax(0, 1fr);
         column-gap: 14px;
         row-gap: 18px;
         padding: 14px;
@@ -1100,7 +1100,7 @@
       .show-redesign .card .poster {
         grid-column: 1;
         grid-row: 1 / 3;
-        width: 110px;
+        width: 100%;
         max-width: 100%;
         margin: 0;
         box-sizing: border-box;
@@ -1326,6 +1326,42 @@
 
       .show-redesign .synopsis {
         font-size: 14px;
+      }
+    }
+
+
+    /* V109 PILOT DESIGN - MOBILE TITLE */
+    @media (max-width: 760px) {
+      .show-redesign .card .poster {
+        grid-row: 1 / 3;
+      }
+
+      .show-redesign .meta .pilot-summary {
+        grid-column: 2;
+        grid-row: 1;
+        align-self: end;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      .show-redesign .pilot-summary span + span::before {
+        content: none;
+      }
+
+      .show-redesign .meta .pilot-logos {
+        grid-column: 2;
+        grid-row: 2;
+        align-self: start;
+      }
+
+      .show-redesign .meta h1 {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        align-self: start;
+        font-size: 25px;
+        line-height: 1.2;
+        margin: 0;
       }
     }
 
