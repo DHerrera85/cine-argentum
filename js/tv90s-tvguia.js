@@ -140,6 +140,18 @@
       'Canal 9': 'canal9-1990-120x120.png',
       'América': 'america-2-1993-logo.webp'
     },
+    'schedule-1994-06': {
+      'Telefe': 'Telefe_1990_2.webp',
+      'Canal 13': 'canal13-1990-120x120.png',
+      'Canal 9': 'canal9-1990-120x120.png',
+      'América': 'america-2-1993-logo.webp'
+    },
+    'schedule-1994-10': {
+      'Telefe': 'Telefe_1990_2.webp',
+      'Canal 13': 'canal13-1990-120x120.png',
+      'Canal 9': 'canal9-1990-120x120.png',
+      'América': 'america-2-1993-logo.webp'
+    },
     'schedule-1995-05': {
       'Telefe': 'telefe-1990-120x120.png',
       'Canal 13': 'canal13-1990-120x120.png',
@@ -337,6 +349,98 @@
             item.channel.channel
           );
           return index === -1 ? channelOrder.length : index;
+        };
+
+        cards.sort((a, b) => rank(a) - rank(b));
+      }
+    }
+
+
+    /* tvguia-fiction-priority-1994-v1 */
+    if (
+      currentPeriod.id === 'schedule-1994-06' ||
+      currentPeriod.id === 'schedule-1994-10'
+    ) {
+      const june = currentPeriod.id === 'schedule-1994-06';
+
+      const weekdays = [
+        'lunes', 'martes', 'mi\u00e9rcoles',
+        'jueves', 'viernes'
+      ];
+
+      const T = 'Telefe';
+      const C13 = 'Canal 13';
+      const C9 = 'Canal 9';
+      const A = 'Am\u00e9rica';
+
+      let channelOrder = null;
+
+      if (weekdays.includes(day)) {
+
+        // 18:00 - 19:00
+        if (now >= 18 * 60 && now < 19 * 60) {
+          channelOrder = june
+            ? [C13, T, C9, A]
+            : [C13, C9, T, A];
+        }
+
+        // 19:00 - 20:00
+        else if (now >= 19 * 60 && now < 20 * 60) {
+          channelOrder = [C13, T, C9, A];
+        }
+
+        // 21:00 - 22:00
+        else if (now >= 21 * 60 && now < 22 * 60) {
+
+          if (day === 'lunes') {
+            channelOrder = june
+              ? [C9, T, C13, A]
+              : [T, C9, C13, A];
+          }
+
+          else if (day === 'martes') {
+            channelOrder = june
+              ? [C9, C13, T, A]
+              : [C13, C9, T, A];
+          }
+
+          else if (day === 'mi\u00e9rcoles') {
+            channelOrder = [T, C9, A, C13];
+          }
+
+          else if (day === 'jueves' || day === 'viernes') {
+            channelOrder = [T, C13, C9, A];
+          }
+        }
+
+        // Martes 22:00 - 23:00
+        else if (
+          day === 'martes' &&
+          now >= 22 * 60 &&
+          now < 23 * 60
+        ) {
+          channelOrder = [C9, C13, A, T];
+        }
+
+        // Martes 23:00 - 23:30
+        else if (
+          day === 'martes' &&
+          now >= 23 * 60 &&
+          now < 23 * 60 + 30
+        ) {
+          channelOrder = [C13, C9, A, T];
+        }
+      }
+
+      if (channelOrder) {
+        const rank = item => {
+          const index = channelOrder.indexOf(
+            item.channel.channel
+          );
+
+          return index === -1
+            ? channelOrder.length
+            : index;
         };
 
         cards.sort((a, b) => rank(a) - rank(b));
