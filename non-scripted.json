@@ -1,0 +1,190 @@
+{
+  "items": [
+    {
+      "id": "NS0001",
+      "title": "El Agujerito sin Fin",
+      "year": "1992",
+      "channel": "Canal 13",
+      "genre": "Infantil",
+      "subtitle": "Infantil",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0002",
+      "title": "Jugate Conmigo",
+      "year": "1992",
+      "channel": "Telefe",
+      "genre": "Juvenil",
+      "subtitle": "Juvenil",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
+      "franchise": {
+        "id": "jugate-conmigo",
+        "title": "Jugate Conmigo"
+      },
+      "franchise_role": "temporada"
+    },
+    {
+      "id": "NS0003",
+      "title": "Jugate Conmigo",
+      "year": "1993",
+      "channel": "Telefe",
+      "genre": "Juvenil",
+      "subtitle": "Juvenil",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
+      "franchise": {
+        "id": "jugate-conmigo",
+        "title": "Jugate Conmigo"
+      },
+      "franchise_role": "temporada"
+    },
+    {
+      "id": "NS0004",
+      "title": "Fer Play",
+      "year": "1994",
+      "channel": "Telefe",
+      "genre": "Entretenimiento",
+      "subtitle": "Entretenimiento",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1994-fer-play-telefe-non-scripted-entretenimiento-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1994-fer-play-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0005",
+      "title": "Megatrix",
+      "year": "2001",
+      "channel": "Telefe",
+      "genre": "Infantil",
+      "subtitle": "Infantil",
+      "orientation": "vertical",
+      "image": "images/verticals/2001-megatrix-telefe-antena3-non-scripted-infantil-poster-280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2001-megatrix-telefe-antena3-non-scripted-infantil-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0006",
+      "title": "Popstars",
+      "year": "2001",
+      "channel": "Azul TV",
+      "genre": "Reality Show",
+      "subtitle": "Reality Show",
+      "orientation": "vertical",
+      "image": "images/verticals/2001-popstars-azultv-disney-channel-non-scripted-reality-show-poster-280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2001-popstars-azultv-disney-channel-non-scripted-reality-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0007",
+      "title": "Quiero ser Famoso por un Día",
+      "year": "2002",
+      "channel": "Telefe",
+      "genre": "Juvenil",
+      "subtitle": "Juvenil",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2002-quiero-ser-famoso-por-un-dia-telefe-non-scripted-juvenil-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2002-quiero-ser-famoso-por-un-dia-telefe-non-scripted-juvenil-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0008",
+      "title": "Los Profesionales de Siempre",
+      "year": "2003",
+      "channel": "Canal 9",
+      "genre": "Espectáculos",
+      "subtitle": "Espectáculos",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2003-los-profesionales-de-siempre-canal9-non-scripted-espectaculos-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2003-los-profesionales-de-siempre-canal9-non-scripted-espectaculos-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0009",
+      "title": "Bendita TV",
+      "year": "2006",
+      "channel": "Canal 9",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2006-bendita-tv-canal9-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2006-bendita-tv-canal9-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0010",
+      "title": "Canta Conmigo Argentina",
+      "year": "2009",
+      "channel": "Canal 13",
+      "genre": "Entretenimiento",
+      "subtitle": "Entretenimiento",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2009-canta-conmigo-argentina-canal13-non-scripted-entretenimiento-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2009-canta-conmigo-argentina-canal13-non-scripted-entretenimiento-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0011",
+      "title": "Hoy Puede Ser",
+      "year": "2009",
+      "channel": "Canal 13",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2009-hoy-puede-ser-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2009-hoy-puede-ser-canal13-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0012",
+      "title": "Antes que Sea Tarde",
+      "year": "2012",
+      "channel": "América",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2012-antes-que-sea-tarde-america-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2012-antes-que-sea-tarde-america-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0013",
+      "title": "Hola Susana",
+      "year": "1992",
+      "end_year": "1997",
+      "channel": "Telefe",
+      "genre": "Entretenimiento",
+      "subtitle": "Entretenimiento",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0014",
+      "title": "360 Todo para Ver",
+      "year": "1992",
+      "end_year": "1993",
+      "channel": "Canal 13",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "franchise": {
+        "id": "360-todo-para-ver",
+        "title": "360 Todo para Ver"
+      }
+    },
+    {
+      "id": "NS0015",
+      "title": "360 Todo para Ver",
+      "year": "1994",
+      "end_year": "1995",
+      "channel": "Canal 13",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1994-1995-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1994-1995-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "franchise": {
+        "id": "360-todo-para-ver",
+        "title": "360 Todo para Ver"
+      }
+    }
+  ]
+}
