@@ -185,6 +185,18 @@
         "id": "360-todo-para-ver",
         "title": "360 Todo para Ver"
       }
+    },
+    {
+      "id": "NS0016",
+      "title": "Indiscreciones",
+      "year": "1995",
+      "end_year": "1997",
+      "channel": "Canal 9",
+      "genre": "Espectáculos",
+      "subtitle": "Espectáculos",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1995-1997-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1995-1997-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
     }
   ]
 }
