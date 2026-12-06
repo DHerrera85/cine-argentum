@@ -1517,6 +1517,24 @@
       box-shadow: none;
     }
 
+
+    /* HISTORIC CANAL 9 LIBERTAD - DARK THEME */
+    #detail.show-redesign:not(.theme-juveniles) .canal-logo[src$="canal9-1990-120x120.png"] {
+      background: #a5a9b0 !important;
+      width: 64px;
+      height: 54px;
+      padding: 0; box-sizing: border-box; width: 74px; height: 60px;
+      object-fit: contain;
+    }
+
+    @media (max-width: 760px) {
+      #detail.show-redesign:not(.theme-juveniles) .canal-logo[src$="canal9-1990-120x120.png"] {
+        width: 44px;
+        height: 38px;
+        padding: 3px;
+      }
+    }
+
 </style>
 </head>
 
@@ -1561,7 +1579,7 @@
 
         var detailId = String(item.id).toLowerCase();
         var temaJuvenil = juvenilesPilot.includes(detailId);
-        var nuevoDiseno = temaJuvenil || detailId === 't0013';
+        var nuevoDiseno = temaJuvenil || ['t0013', 't0055'].includes(detailId);
 
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
         $('#detail').toggleClass('theme-juveniles', temaJuvenil);
