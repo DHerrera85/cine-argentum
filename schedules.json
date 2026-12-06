@@ -534,7 +534,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -1560,7 +1561,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2193,7 +2195,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2806,7 +2809,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -3449,7 +3453,8 @@
               "start": "15:00",
               "end": "16:00",
               "title": "Indiscreciones",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "days": [
@@ -4130,7 +4135,8 @@
               "start": "15:00",
               "end": "16:00",
               "title": "Indiscreciones",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "days": [
