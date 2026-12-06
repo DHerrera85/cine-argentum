@@ -1365,7 +1365,159 @@
       }
     }
 
-  </style>
+
+    /* JUVENILES THEME - PILOT */
+    #detail.show-redesign.theme-juveniles {
+      --juvenile-accent: #7655ad;
+      --juvenile-text: #2c3e50;
+      --juvenile-muted: #66758a;
+      background: linear-gradient(135deg, #dbefff, #f2eaff);
+      color: var(--juvenile-text);
+    }
+
+    .theme-juveniles .detail-hero::after {
+      background: linear-gradient(
+        to bottom, transparent 55%, #e6ecff 100%
+      );
+    }
+
+    .theme-juveniles .card {
+      background: rgba(255, 255, 255, .82);
+      border-color: rgba(118, 85, 173, .18);
+      box-shadow: 0 8px 24px rgba(92, 112, 170, .08);
+      color: var(--juvenile-text);
+    }
+
+    .theme-juveniles .meta h1,
+    .theme-juveniles .synopsis,
+    .theme-juveniles .meta dd,
+    .theme-juveniles .emision-tv-item dd,
+    .theme-juveniles .temporada-label,
+    .theme-juveniles .remake-title {
+      color: var(--juvenile-text);
+    }
+
+    .theme-juveniles .pilot-summary,
+    .theme-juveniles .meta dt,
+    .theme-juveniles .synopsis strong,
+    .theme-juveniles .temporadas-title,
+    .theme-juveniles .related-title,
+    .theme-juveniles .remakes-title,
+    .theme-juveniles .emisiones-tv-section h2,
+    .theme-juveniles .emision-tv-item dt,
+    .theme-juveniles .meta a,
+    .theme-juveniles .pilot-sections a {
+      color: var(--juvenile-accent);
+    }
+
+    .theme-juveniles .temporada-card,
+    .theme-juveniles .remake-card,
+    .theme-juveniles .emision-tv-item {
+      background: rgba(255, 255, 255, .85);
+      border-color: rgba(118, 85, 173, .18);
+      box-shadow: 0 4px 14px rgba(70, 75, 100, .06);
+    }
+
+    .theme-juveniles .temporada-date,
+    .theme-juveniles .remake-meta,
+    .theme-juveniles .related-meta {
+      color: var(--juvenile-muted);
+    }
+
+    .theme-juveniles .pilot-summary span + span::before {
+      color: #b6a6d0;
+    }
+
+
+    /* JUVENILES THEME - CONTRAST */
+
+    body:has(#detail.theme-juveniles) {
+      background: linear-gradient(135deg, #dbefff, #f2eaff) !important;
+    }
+
+    #detail.theme-juveniles .card {
+      background: #f0edf8;
+    }
+
+    #detail.theme-juveniles .synopsis,
+    #detail.theme-juveniles .meta > dl > dd,
+    #detail.theme-juveniles .meta > dl > dd a {
+      color: #202b3c !important;
+    }
+
+    #detail.theme-juveniles .synopsis strong,
+    #detail.theme-juveniles .meta > dl > dt,
+    #detail.theme-juveniles .pilot-summary {
+      color: #593b8b !important;
+    }
+
+    #detail.theme-juveniles .temporada-info,
+    #detail.theme-juveniles .remake-info {
+      background: #ded4f0;
+    }
+
+    #detail.theme-juveniles .temporada-label,
+    #detail.theme-juveniles .remake-title,
+    #detail.theme-juveniles .related-title {
+      color: #4f397a;
+    }
+
+    #detail.theme-juveniles .temporada-date,
+    #detail.theme-juveniles .remake-meta,
+    #detail.theme-juveniles .related-meta {
+      color: #39465a;
+    }
+
+    #detail.theme-juveniles .temporadas-title,
+    #detail.theme-juveniles .related-title,
+    #detail.theme-juveniles .remakes-title,
+    #detail.theme-juveniles .emisiones-tv-section h2 {
+      border-bottom-color: #c4b3df;
+    }
+
+    #detail.theme-juveniles .card .poster {
+      border-color: #c4b3df;
+      box-shadow: 0 8px 25px rgba(76, 57, 122, .16);
+    }
+
+
+    #detail.theme-juveniles .emision-tv-item {
+      background: #e7e0f4;
+      border: 1px solid #c4b3df;
+      box-shadow: 0 3px 10px rgba(89, 59, 139, .10);
+    }
+
+    #detail.theme-juveniles .emision-tv-item dt {
+      color: #593b8b;
+      font-weight: 600;
+    }
+
+    #detail.theme-juveniles .emision-tv-item dd {
+      color: #202b3c;
+    }
+
+    #detail.theme-juveniles .temporada-card,
+    #detail.theme-juveniles .remake-card {
+      background: #ded4f0;
+      border-color: #c4b3df;
+    }
+
+    #detail.theme-juveniles .temporadas-title,
+    #detail.theme-juveniles .related-title,
+    #detail.theme-juveniles .remakes-title,
+    #detail.theme-juveniles .emisiones-tv-section h2 {
+      color: #593b8b;
+    }
+
+
+    /* JUVENILES THEME - LOGOS */
+
+    #detail.theme-juveniles .canal-logo {
+      background: transparent !important;
+      box-shadow: none;
+    }
+
+</style>
 </head>
 
 <body>
@@ -1398,8 +1550,21 @@
         if (!item) { renderNotFound(); return; }
 
         // Rediseno experimental exclusivo para v109.
-        var nuevoDiseno = ['v109', 't0013'].includes(String(item.id).toLowerCase());
+        var juvenilesPilot = [
+          'v109',
+          't0019', 't0020', 't0021', 't0022', 't0023',
+          'v149', 'v144',
+          'v147', 'v145', 'v142', 'v155',
+          'v136', 'v134', 'v315',
+          'v133', 'v294', 'v130', 'v139'
+        ];
+
+        var detailId = String(item.id).toLowerCase();
+        var temaJuvenil = juvenilesPilot.includes(detailId);
+        var nuevoDiseno = temaJuvenil || detailId === 't0013';
+
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
+        $('#detail').toggleClass('theme-juveniles', temaJuvenil);
         document.title = item.title + ' — Series Argentinas';
         var actors = (item.actors && item.actors.join(', ')) || '';
         var placeholderV = 'images/verticals/placeholder-280x420.svg';
