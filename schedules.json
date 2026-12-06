@@ -60,7 +60,8 @@
                 "viernes"
               ],
               "start": "14:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -270,7 +271,7 @@
             },
             {
               "type": "program",
-              "title": "3.60 Todo para Ver",
+              "title": "360 Todo para Ver",
               "days": [
                 "lunes",
                 "martes",
@@ -279,7 +280,8 @@
                 "viernes"
               ],
               "start": "13:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "production",
@@ -1367,7 +1369,7 @@
             },
             {
               "type": "program",
-              "title": "360 todo para ver",
+              "title": "360 Todo para Ver",
               "days": [
                 "lunes",
                 "martes",
@@ -1376,7 +1378,8 @@
                 "viernes"
               ],
               "start": "13:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "production",
@@ -1911,7 +1914,8 @@
                 "viernes"
               ],
               "start": "14:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2033,7 +2037,7 @@
             },
             {
               "type": "program",
-              "title": "360 todo para ver",
+              "title": "360 Todo para Ver",
               "days": [
                 "lunes",
                 "martes",
@@ -2042,7 +2046,8 @@
                 "viernes"
               ],
               "start": "13:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "production",
@@ -2476,7 +2481,8 @@
                 "viernes"
               ],
               "start": "14:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2632,7 +2638,8 @@
                 "viernes"
               ],
               "start": "13:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -3145,7 +3152,8 @@
               "start": "20:00",
               "end": "21:00",
               "title": "Hola Susana",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "days": [
@@ -3245,8 +3253,9 @@
               ],
               "start": "13:00",
               "end": "15:00",
-              "title": "3-60, Todo para Ver",
-              "type": "program"
+              "title": "360 Todo para Ver",
+              "type": "program",
+              "image": "images/horizontals-1024x576/1994-1995-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "days": [
@@ -3823,7 +3832,8 @@
               "start": "20:00",
               "end": "21:00",
               "title": "Hola Susana",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "days": [
@@ -3923,8 +3933,9 @@
               ],
               "start": "13:00",
               "end": "15:00",
-              "title": "3-60, Todo para Ver",
-              "type": "program"
+              "title": "360 Todo para Ver",
+              "type": "program",
+              "image": "images/horizontals-1024x576/1994-1995-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "days": [
@@ -4514,7 +4525,8 @@
                 "viernes"
               ],
               "start": "20:00",
-              "end": "21:00"
+              "end": "21:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -4600,7 +4612,7 @@
             },
             {
               "type": "program",
-              "title": "3-60, Todo para Ver",
+              "title": "360 Todo para Ver",
               "days": [
                 "lunes",
                 "martes",
@@ -4609,7 +4621,8 @@
                 "viernes"
               ],
               "start": "13:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1994-1995-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -5265,7 +5278,8 @@
                 "viernes"
               ],
               "start": "20:00",
-              "end": "21:00"
+              "end": "21:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -5376,7 +5390,7 @@
             },
             {
               "type": "program",
-              "title": "3-60, Todo para Ver",
+              "title": "360 Todo para Ver",
               "days": [
                 "lunes",
                 "martes",
@@ -5385,7 +5399,8 @@
                 "viernes"
               ],
               "start": "13:00",
-              "end": "15:00"
+              "end": "15:00",
+              "image": "images/horizontals-1024x576/1994-1995-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -6035,7 +6050,8 @@
                 "viernes"
               ],
               "start": "20:00",
-              "end": "21:00"
+              "end": "21:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -6680,7 +6696,8 @@
                 "viernes"
               ],
               "start": "20:00",
-              "end": "21:00"
+              "end": "21:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
