@@ -104,7 +104,7 @@
             {
               "type": "program",
               "title": "Jugate Conmigo",
-              "image": "images/horizontals-1024x576/1992-jugate-conmigo-telefe-non-scripted-slide1024x576.webp",
+              "image": "images/horizontals-1024x576/1992-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -324,6 +324,7 @@
             {
               "type": "program",
               "title": "El Agujerito sin Fin",
+              "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -1954,7 +1955,7 @@
             {
               "type": "program",
               "title": "Jugate conmigo",
-              "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-slide1024x576.webp",
+              "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -2019,6 +2020,7 @@
             {
               "type": "program",
               "title": "El agujerito sin fin",
+              "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -2518,7 +2520,7 @@
             {
               "type": "program",
               "title": "Jugate Conmigo",
-              "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-slide1024x576.webp",
+              "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -2608,6 +2610,7 @@
             {
               "type": "program",
               "title": "El Agujerito sin Fin",
+              "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -3062,7 +3065,7 @@
               "start": "13:00",
               "end": "15:00",
               "title": "Fer Play",
-              "image": "images/horizontals-1024x576/1994-fer-play-telefe-non-scripted.webp",
+              "image": "images/horizontals-1024x576/1994-fer-play-telefe-non-scripted-entretenimiento-slide-1024x576.webp",
               "type": "program"
             },
             {
@@ -3739,7 +3742,7 @@
               "start": "13:00",
               "end": "15:00",
               "title": "Fer Play",
-              "image": "images/horizontals-1024x576/1994-fer-play-telefe-non-scripted.webp",
+              "image": "images/horizontals-1024x576/1994-fer-play-telefe-non-scripted-entretenimiento-slide-1024x576.webp",
               "type": "program"
             },
             {
@@ -8142,7 +8145,7 @@
               ],
               "start": "17:30",
               "end": "18:00",
-              "image": "images/horizontals-1024x576/2001-megatrix-telefe-antena3-non-scripted-slide1024x576.webp"
+              "image": "images/horizontals-1024x576/2001-megatrix-telefe-antena3-non-scripted-infantil-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -8577,7 +8580,7 @@
               ],
               "start": "21:00",
               "end": "22:30",
-              "image": "images/horizontals-1024x576/2001-popstars-azultv-disney-channel-non-scripted-horizontal1024x576.webp"
+              "image": "images/horizontals-1024x576/2001-popstars-azultv-disney-channel-non-scripted-reality-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -9796,7 +9799,7 @@
               ],
               "start": "14:30",
               "end": "16:00",
-              "image": "images/horizontals-1024x576/hoy-puede-ser-canal13-non-scripted-slide-1024x576.webp"
+              "image": "images/horizontals-1024x576/2009-hoy-puede-ser-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -10045,7 +10048,7 @@
               ],
               "start": "17:00",
               "end": "19:00",
-              "image": "images/horizontals-1024x576/los-profesionales-de-siempre-canal9-non-scripted-slide1024x576.webp"
+              "image": "images/horizontals-1024x576/2003-los-profesionales-de-siempre-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -10085,7 +10088,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "image": "images/horizontals-1024x576/bendita-tv-canal9-non-scripted-slide-1024x576.webp"
+              "image": "images/horizontals-1024x576/2006-bendita-tv-canal9-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -10572,7 +10575,7 @@
               ],
               "start": "14:30",
               "end": "16:30",
-              "image": "images/horizontals-1024x576/2009-canta-conmigo-argentina-canal13-non-scripted-slide1024x576.webp"
+              "image": "images/horizontals-1024x576/2009-canta-conmigo-argentina-canal13-non-scripted-entretenimiento-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -10811,7 +10814,7 @@
               ],
               "start": "17:00",
               "end": "19:00",
-              "image": "images/horizontals-1024x576/los-profesionales-de-siempre-canal9-non-scripted-slide1024x576.webp"
+              "image": "images/horizontals-1024x576/2003-los-profesionales-de-siempre-canal9-non-scripted-espectaculos-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -10851,7 +10854,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "image": "images/horizontals-1024x576/bendita-tv-canal9-non-scripted-slide-1024x576.webp"
+              "image": "images/horizontals-1024x576/2006-bendita-tv-canal9-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
