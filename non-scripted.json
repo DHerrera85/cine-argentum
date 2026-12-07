@@ -209,6 +209,18 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1992-1994-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0018",
+      "title": "Almorzando con Mirtha Legrand",
+      "year": "1992",
+      "end_year": "1994",
+      "channel": "Canal 9",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-1994-almorzando-mirtha-legrand-canal9-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-1994-almorzando-mirtha-legrand-canal9-non-scripted-magazine-slide-1024x576.webp"
     }
   ]
 }
