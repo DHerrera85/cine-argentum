@@ -447,6 +447,36 @@
       }
     }
 
+
+    /* tvguia-fiction-priority-1995-10-v1 */
+    if (currentPeriod.id === 'schedule-1995-10') {
+      const weekdays = [
+        'lunes', 'martes', 'mi\u00e9rcoles',
+        'jueves', 'viernes'
+      ];
+
+      const afternoon =
+        weekdays.includes(day) &&
+        now >= 17 * 60 && now < 18 * 60;
+
+      const tuesdayNight =
+        day === 'martes' &&
+        now >= 21 * 60 && now < 22 * 60;
+
+      if (afternoon || tuesdayNight) {
+        const channelOrder = [
+          'Canal 9', 'Canal 13', 'Telefe', 'Am\u00e9rica'
+        ];
+
+        const rank = item => {
+          const index = channelOrder.indexOf(item.channel.channel);
+          return index === -1 ? channelOrder.length : index;
+        };
+
+        cards.sort((a, b) => rank(a) - rank(b));
+      }
+    }
+
     cards.forEach(({ channel, entry }) => {
 
       const card = el('article', 'tvguia-card');
