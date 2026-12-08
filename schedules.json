@@ -5255,7 +5255,7 @@
             },
             {
               "type": "program",
-              "title": "El Paparazzi",
+              "title": "Celeste (repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -5264,7 +5264,9 @@
                 "viernes"
               ],
               "start": "17:00",
-              "end": "18:00"
+              "end": "18:00",
+              "production_id": "T0094",
+              "image": "images/horizontals-1024x576/1995-celeste-repeticion-telefe-slide-1024x576.webp"
             },
             {
               "type": "program",

@@ -16730,6 +16730,18 @@
       "productora": [
         "Raúl Lecouna",
         "Enrique Torres"
+      ],
+      "horizontal_gallery": [
+        "images/horizontals-1024x576/1991-celeste-canal13-slide-1024x576.webp",
+        "images/horizontals-1024x576/1995-celeste-repeticion-telefe-slide-1024x576.webp"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Telefe",
+          "horario": "17:00hs",
+          "tipo_emision": "Repetición - Octubre 1995",
+          "horizontal_image": "images/horizontals-1024x576/1995-celeste-repeticion-telefe-slide-1024x576.webp"
+        }
       ]
     },
     {
