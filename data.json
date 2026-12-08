@@ -17652,10 +17652,7 @@
       "orientation": "vertical",
       "image": "images/verticals/1993-dejatequerer-telefe-poster280x420.webp",
       "horizontal_image": "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576.webp",
-      "poster_gallery": [
-        "images/verticals/1993-dejatequerer-telefe-poster280x420.webp",
-        "images/verticals/1993-dejate-querer-telefe-poster280x420-v2.webp"
-      ],
+      "poster_gallery": ["images/verticals/1993-dejatequerer-telefe-poster280x420.webp", "images/verticals/1993-dejate-querer-telefe-poster280x420-v2.webp", "images/verticals/1993-dejate-querer-telefe-poster280x420-v1.webp"],
       "horizontal_gallery": [
         "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576.webp",
         "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576-v2.webp"
@@ -19031,7 +19028,7 @@
       "tiras_2010_rows": [
         "thrillers-dramas"
       ],
-      "image": "images/verticals/el-elegido-poster-280x420.png",
+      "image": "images/verticals/2011-el-elegido-telefe-poster-280x420-v2.webp",
       "subtitle": "Thriller",
       "horario": "22:45hs",
       "capitulos": 154,
@@ -19039,7 +19036,9 @@
       "sinopsis": "Andrés Bilbao, un abogado ambicioso, regresa de España y se ve envuelto en una logia masónica mientras disputa poder en un bufete corrupto. Su vínculo con Mariana, una abogada que busca justicia por el asesinato de su padre, lo enfrenta a intrigas, manipulación y sus propios límites morales.",
       "rating": "15",
       "productora": "El Árbol",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "horizontal_image": "images/horizontals-1024x576/2011-el-elegido-telefe-horizontal-slide-1024x576.webp",
+      "poster_gallery": ["images/verticals/2011-el-elegido-telefe-poster-280x420-v2.webp", "images/verticals/el-elegido-poster-280x420.png"]
     },
     {
       "id": "v16",
@@ -19057,7 +19056,7 @@
       "tiras_2010_rows": [
         "thrillers-dramas"
       ],
-      "image": "images/verticals/cain-abel-poster-280x420.png",
+      "image": "images/verticals/2010-cain-abel-telefe-poster280x420.webp",
       "subtitle": "Thriller",
       "horario": "22:30HS",
       "capitulos": 49,
@@ -19065,7 +19064,9 @@
       "sinopsis": "La historia retrata la feroz rivalidad entre los hermanos Vedia, Simón y Agustín, atravesada por ambición y secretos familiares. La disputa por la constructora y el amor de Valentina profundizan el conflicto entre ambos.",
       "rating": "9,4",
       "productora": "ON TV",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "horizontal_image": "images/horizontals-1024x576/2010-cain-abel-telefe-slide1024x576.webp",
+      "poster_gallery": ["images/verticals/2010-cain-abel-telefe-poster280x420.webp", "images/verticals/cain-abel-poster-280x420.png"]
     },
     {
       "id": "v17",
@@ -28634,7 +28635,8 @@
       "sinopsis": "Ana mata accidentalmente a su esposo y, de manera inexplicable, retrocede un año en el tiempo para intentar evitar la tragedia. Pero al alterar el pasado, descubre que cada cambio implica nuevos riesgos para su vida y su amor.",
       "rating": "14,6",
       "productora": "Underground Contenidos, Endemol",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "horizontal_image": "images/horizontals-1024x576/2011-un-ano-para-recordar-telefe-slide1024x576.webp"
     },
     {
       "id": "v58",
