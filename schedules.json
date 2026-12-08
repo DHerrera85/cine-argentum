@@ -2505,7 +2505,7 @@
             },
             {
               "type": "program",
-              "title": "Dibujos Animados",
+              "title": "Batman",
               "days": [
                 "lunes",
                 "martes",
@@ -2514,6 +2514,19 @@
                 "viernes"
               ],
               "start": "16:00",
+              "end": "16:30"
+            },
+            {
+              "type": "program",
+              "title": "Los Campeones",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:30",
               "end": "17:00"
             },
             {
@@ -2532,7 +2545,6 @@
             {
               "type": "program",
               "title": "Jugate Conmigo",
-              "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -2541,7 +2553,8 @@
                 "viernes"
               ],
               "start": "18:00",
-              "end": "19:00"
+              "end": "19:00",
+              "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2572,13 +2585,13 @@
             },
             {
               "type": "program",
-              "title": "Grande Pa!",
+              "title": "Brigada Cola",
               "days": [
-                "miércoles"
+                "lunes"
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0004"
+              "production_id": "T0007"
             },
             {
               "type": "program",
@@ -2591,9 +2604,28 @@
             },
             {
               "type": "program",
-              "title": "Mi Cuñado",
+              "title": "Grande Pa!",
+              "days": [
+                "miércoles"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0004"
+            },
+            {
+              "type": "program",
+              "title": "La Cueva (Periodístico)",
               "days": [
                 "jueves"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "Mi Cuñado",
+              "days": [
+                "viernes"
               ],
               "start": "21:00",
               "end": "22:00",
@@ -2601,13 +2633,12 @@
             },
             {
               "type": "program",
-              "title": "Un Hermano es un Hermano",
+              "title": "Lunes Espectaculares",
               "days": [
                 "lunes"
               ],
-              "start": "21:00",
-              "end": "22:00",
-              "production_id": "T0015"
+              "start": "22:00",
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -2616,7 +2647,57 @@
                 "martes"
               ],
               "start": "22:00",
-              "end": "23:00"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Jueves de Cine",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Dos al Toque",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "23:00",
+              "production_id": "T0011"
+            },
+            {
+              "type": "program",
+              "title": "El Show de Benny Hill",
+              "days": [
+                "viernes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Videomatch",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "00:30"
             }
           ]
         },
@@ -2626,7 +2707,6 @@
             {
               "type": "program",
               "title": "El Agujerito sin Fin",
-              "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp",
               "days": [
                 "lunes",
                 "martes",
@@ -2635,7 +2715,8 @@
                 "viernes"
               ],
               "start": "12:00",
-              "end": "13:00"
+              "end": "13:00",
+              "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2707,7 +2788,7 @@
             },
             {
               "type": "program",
-              "title": "La Banda del Golden Rocket",
+              "title": "La Banda del Golden Rocket (repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -2734,13 +2815,12 @@
             },
             {
               "type": "program",
-              "title": "Aprender a Volar",
+              "title": "La Aventura del Hombre",
               "days": [
-                "viernes"
+                "lunes"
               ],
               "start": "21:00",
-              "end": "22:00",
-              "production_id": "T0115"
+              "end": "22:00"
             },
             {
               "type": "program",
@@ -2754,9 +2834,9 @@
             },
             {
               "type": "program",
-              "title": "La Aventura del Hombre",
+              "title": "Beverly Hills 90210",
               "days": [
-                "lunes"
+                "miércoles"
               ],
               "start": "21:00",
               "end": "22:00"
@@ -2773,13 +2853,76 @@
             },
             {
               "type": "program",
-              "title": "Los Machos",
+              "title": "Uno Más Uno",
+              "days": [
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "El Mundo del Espectáculo",
+              "days": [
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine ATP",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine 13",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Peor es Nada",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Zona de Riesgo",
               "days": [
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:30",
-              "production_id": "T0110"
+              "end": "00:00",
+              "production_id": "T0098"
+            },
+            {
+              "type": "program",
+              "title": "Vivo con un Fantasma",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Contacto Con Tacto",
+              "days": [
+                "miércoles"
+              ],
+              "start": "23:00",
+              "end": "00:00"
             }
           ]
         },
@@ -2842,7 +2985,7 @@
             },
             {
               "type": "program",
-              "title": "Todos son mis Hijos",
+              "title": "Soledad",
               "days": [
                 "lunes",
                 "martes",
@@ -2869,7 +3012,7 @@
             },
             {
               "type": "program",
-              "title": "En Boca de Todos",
+              "title": "Socorro Quinto Año (repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -2878,7 +3021,8 @@
                 "viernes"
               ],
               "start": "19:00",
-              "end": "20:00"
+              "end": "20:00",
+              "production_id": "T0048"
             },
             {
               "type": "program",
@@ -2895,12 +3039,311 @@
             },
             {
               "type": "program",
+              "title": "María Sol",
+              "days": [
+                "lunes"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0057"
+            },
+            {
+              "type": "program",
+              "title": "Amigos son los Amigos ´93",
+              "days": [
+                "martes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "Kevin, Creciendo con Amor",
+              "days": [
+                "miércoles"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "Solo para Parejas",
+              "days": [
+                "jueves"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0104"
+            },
+            {
+              "type": "program",
+              "title": "Mi Mamá me Ama (de Alejandro Doria)",
+              "days": [
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "La Película de la Semana",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
               "title": "Hora Clave",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Viernes de Teatro",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Con Pecado Concebidas",
+              "days": [
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "23:00",
+              "production_id": "T0058"
+            },
+            {
+              "type": "program",
+              "title": "El Precio del Poder",
+              "production_id": "T0052",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine de Trasnoche",
+              "days": [
+                "lunes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine de Trasnoche",
+              "days": [
+                "martes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            }
+          ]
+        },
+        {
+          "channel": "ATC",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Reina en Colores",
               "days": [
                 "lunes",
                 "martes",
                 "miércoles",
                 "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "Sin Verguenza",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "14:00"
+            },
+            {
+              "type": "program",
+              "title": "Rosa de Lejos (repetición)",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "14:00",
+              "end": "15:00"
+            },
+            {
+              "type": "program",
+              "title": "Emperatriz",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "15:00",
+              "end": "16:00"
+            },
+            {
+              "type": "program",
+              "title": "Me gusta ser mujer",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:00",
+              "end": "17:00"
+            },
+            {
+              "type": "program",
+              "title": "No te quedes afuera",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "type": "program",
+              "title": "Robocopia III",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00"
+            },
+            {
+              "type": "program",
+              "title": "ATC 24",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "21:00"
+            },
+            {
+              "type": "program",
+              "title": "El Palacio de la Risa",
+              "days": [
+                "lunes"
+              ],
+              "start": "21:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Historias de la Argentina",
+              "days": [
+                "martes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "El Humor es mas fuerte",
+              "days": [
+                "miércoles"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "A Designar",
+              "days": [
+                "jueves",
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "Tribuna Caliente",
+              "days": [
+                "lunes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Viva el Cine",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "El Bueno y el Malo",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Festival Nacional de la Canción",
+              "days": [
+                "miércoles"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Visto y considerando",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "S.O.S. Vida",
+              "days": [
                 "viernes"
               ],
               "start": "22:00",
@@ -2908,17 +3351,12 @@
             },
             {
               "type": "program",
-              "title": "Esos que Dicen Amarse",
+              "title": "Cuenteros",
               "days": [
-                "lunes",
-                "martes",
-                "miércoles",
-                "jueves",
                 "viernes"
               ],
               "start": "23:00",
-              "end": "23:30",
-              "production_id": "T0059"
+              "end": "00:00"
             }
           ]
         },
@@ -3044,16 +3482,66 @@
             },
             {
               "type": "program",
-              "title": "Cha Cha Cha",
+              "title": "Hadad y Longobardi",
               "days": [
-                "lunes",
-                "martes",
-                "miércoles",
-                "jueves",
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "La Revista de los Viernes",
+              "days": [
                 "viernes"
               ],
               "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cops",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
               "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Cha Cha Cha",
+              "days": [
+                "miércoles"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Diosas y Reinas",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Contraataque (serie)",
+              "days": [
+                "jueves"
+              ],
+              "start": "23:00",
+              "end": "00:00"
             }
           ]
         }
