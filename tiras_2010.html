@@ -161,6 +161,7 @@
       object-fit: contain;
     }
   </style>
+  <link rel="stylesheet" href="css/tv2010-tvguia.css?v=1" />
 </head>
 
 <body>
@@ -344,6 +345,40 @@
       </section>
 
       <!-- Thrillers y Dramas (V) -->
+      <!-- TV GUIA HISTORICA 2010-2019 -->
+      <section id="tv2010-tv-guia" class="tiras-2000-section tv90s-genre-showcase">
+        <div class="tvguia-header">
+          <h2 class="latest-heading">TV GUÍA</h2>
+          <div class="tvguia-controls">
+            <select id="tv2010-guia-period" aria-label="Período histórico"></select>
+            <label class="tvguia-control-label" for="tv2010-guia-day">Día</label>
+            <select id="tv2010-guia-day"></select>
+            <label class="tvguia-control-label" for="tv2010-guia-time">Hora</label>
+            <div class="tvguia-time-navigation">
+              <button type="button" id="tv2010-guia-prev-hour" aria-label="Retroceder una hora">&#10094;</button>
+              <input id="tv2010-guia-time" type="time" step="1800">
+              <button type="button" id="tv2010-guia-next-hour" aria-label="Avanzar una hora">&#10095;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tvguia-carousel-shell">
+          <button type="button" id="tv2010-guia-scroll-prev"
+            class="tvguia-scroll-arrow tvguia-scroll-prev"
+            aria-label="Canales anteriores">&#10094;</button>
+          <div id="tv2010-guia-list" class="tvguia-list"
+            aria-label="Programas en competencia"></div>
+          <button type="button" id="tv2010-guia-scroll-next"
+            class="tvguia-scroll-arrow tvguia-scroll-next"
+            aria-label="Canales siguientes">&#10095;</button>
+        </div>
+
+        <p id="tv2010-guia-status" role="status"></p>
+        <a class="tvguia-more" href="schedules.html">
+          Ver programación histórica completa
+        </a>
+      </section>
+
       <section id="tiras-2010-thrillers-dramas" class="tiras-2000-section tiras-2000-vertical-showcase">
 
         <div class="tiras-2000-section-heading">
@@ -752,6 +787,7 @@
   <script src="js/lightslider.js"></script>
   <script src="js/script.js?v=20260226-1"></script>
   <script src="js/tiras-2010-autosync.js?v=20261010-2"></script>
+  <script src="js/tv2010-tvguia.js?v=1"></script>
 </body>
 
 </html>

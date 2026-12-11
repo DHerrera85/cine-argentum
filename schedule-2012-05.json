@@ -1,0 +1,722 @@
+{
+  "id": "schedule-2012-05",
+  "year": 2012,
+  "month": 5,
+  "label": "Mayo 2012",
+  "country": "Argentina",
+  "channels": [
+    {
+      "channel": "Telefe",
+      "entries": [
+        {
+          "type": "program",
+          "title": "ZTV",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "07:00",
+          "end": "08:00"
+        },
+        {
+          "type": "program",
+          "title": "Baires Directo",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "08:00",
+          "end": "10:00"
+        },
+        {
+          "type": "program",
+          "title": "AM",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "10:00",
+          "end": "12:00"
+        },
+        {
+          "type": "program",
+          "title": "La Pelu",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "Telefe Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "14:30"
+        },
+        {
+          "type": "production",
+          "title": "Casados con Hijos (Repetición)",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "14:30",
+          "end": "16:30",
+          "production_id": "h3"
+        },
+        {
+          "type": "program",
+          "title": "Cine en Telefe",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "16:30",
+          "end": "18:30"
+        },
+        {
+          "type": "production",
+          "title": "Floricienta (Repetición)",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "18:30",
+          "end": "20:00",
+          "production_id": "V145"
+        },
+        {
+          "type": "program",
+          "title": "Telefe Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:00",
+          "end": "21:30"
+        },
+        {
+          "type": "production",
+          "title": "Graduados",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves"
+          ],
+          "start": "21:30",
+          "end": "22:15",
+          "production_id": "h7"
+        },
+        {
+          "type": "program",
+          "title": "Minuto para Ganar",
+          "days": [
+            "lunes",
+            "jueves"
+          ],
+          "start": "22:15",
+          "end": "23:00"
+        },
+        {
+          "type": "production",
+          "title": "El Donante",
+          "days": [
+            "martes"
+          ],
+          "start": "22:15",
+          "end": "23:00",
+          "production_id": "V262"
+        },
+        {
+          "type": "production",
+          "title": "La Dueña",
+          "days": [
+            "miércoles"
+          ],
+          "start": "22:15",
+          "end": "23:00",
+          "production_id": "V293"
+        },
+        {
+          "type": "program",
+          "title": "Minuto para Ganar",
+          "days": [
+            "viernes"
+          ],
+          "start": "21:30",
+          "end": "23:00"
+        },
+        {
+          "type": "production",
+          "title": "Dulce Amor",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "23:00",
+          "end": "00:00",
+          "production_id": "v71"
+        }
+      ]
+    },
+    {
+      "channel": "Canal 13",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Arriba Argentinos",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "07:00",
+          "end": "09:30"
+        },
+        {
+          "type": "program",
+          "title": "Panam y Circo",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "09:30",
+          "end": "10:30"
+        },
+        {
+          "type": "program",
+          "title": "Piñón Fijo",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "10:30",
+          "end": "11:00"
+        },
+        {
+          "type": "program",
+          "title": "Hijitus",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "11:00",
+          "end": "11:30"
+        },
+        {
+          "type": "program",
+          "title": "El Zorro",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "11:30",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "Noticiero 13",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "14:30"
+        },
+        {
+          "type": "program",
+          "title": "Este es el Show",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "14:30",
+          "end": "17:30"
+        },
+        {
+          "type": "program",
+          "title": "Cuestión de Peso",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:30",
+          "end": "19:00"
+        },
+        {
+          "type": "program",
+          "title": "A Todo o Nada",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:00"
+        },
+        {
+          "type": "program",
+          "title": "Telenoche",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:00",
+          "end": "21:30"
+        },
+        {
+          "type": "program",
+          "title": "Soñando por Cantar",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "21:30",
+          "end": "22:15"
+        },
+        {
+          "type": "program",
+          "title": "Showmatch",
+          "days": [
+            "lunes"
+          ],
+          "start": "22:15",
+          "end": "00:00"
+        },
+        {
+          "type": "program",
+          "title": "Showmatch",
+          "days": [
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "22:15",
+          "end": "23:00"
+        },
+        {
+          "type": "program",
+          "title": "La Biblia y el Calefón",
+          "days": [
+            "martes",
+            "jueves"
+          ],
+          "start": "23:00",
+          "end": "00:00"
+        },
+        {
+          "type": "production",
+          "title": "Condicionados",
+          "days": [
+            "miércoles"
+          ],
+          "start": "23:00",
+          "end": "00:00",
+          "production_id": "V249"
+        },
+        {
+          "type": "program",
+          "title": "Policías en Acción",
+          "days": [
+            "viernes"
+          ],
+          "start": "23:00",
+          "end": "00:00"
+        }
+      ]
+    },
+    {
+      "channel": "América",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Animérica",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "07:00",
+          "end": "08:00"
+        },
+        {
+          "type": "program",
+          "title": "Mauro 360",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "08:00",
+          "end": "09:30"
+        },
+        {
+          "type": "program",
+          "title": "Desayuno Americano",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "09:30",
+          "end": "12:00"
+        },
+        {
+          "type": "program",
+          "title": "América Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "Intrusos",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "15:30"
+        },
+        {
+          "type": "program",
+          "title": "Los Unos y los Otros",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "15:30",
+          "end": "17:00",
+          "image": "images/horizontals-1024x576/2014-los-unos-y-los-otros-america-non-scripted-talk-show-slide-1024x576.webp"
+        },
+        {
+          "type": "program",
+          "title": "Infama",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        },
+        {
+          "type": "program",
+          "title": "América Noticias",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:30"
+        },
+        {
+          "type": "program",
+          "title": "Antes que Sea Tarde",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:30",
+          "end": "22:00",
+          "image": "images/horizontals-1024x576/2012-antes-que-sea-tarde-america-non-scripted-magazine-slide-1024x576.webp"
+        },
+        {
+          "type": "program",
+          "title": "Cámaras de Seguridad",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Animales Sueltos",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "23:30",
+          "end": "00:00"
+        }
+      ]
+    },
+    {
+      "channel": "Canal 9",
+      "entries": [
+        {
+          "type": "program",
+          "title": "Paka Paka",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "07:00",
+          "end": "08:30"
+        },
+        {
+          "type": "program",
+          "title": "Telenueve",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "08:30",
+          "end": "11:00"
+        },
+        {
+          "type": "program",
+          "title": "La Cocina del 9",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "11:00",
+          "end": "12:00"
+        },
+        {
+          "type": "program",
+          "title": "Telenueve",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "12:00",
+          "end": "13:00"
+        },
+        {
+          "type": "program",
+          "title": "María Mercedes",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "13:00",
+          "end": "14:00"
+        },
+        {
+          "type": "program",
+          "title": "Amorcito Corazón",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "14:00",
+          "end": "15:00"
+        },
+        {
+          "type": "program",
+          "title": "La Que No Podía Amar",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "15:00",
+          "end": "16:00"
+        },
+        {
+          "type": "program",
+          "title": "Yo soy Betty, la Fea",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "16:00",
+          "end": "17:00"
+        },
+        {
+          "type": "program",
+          "title": "Más Viviana",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        },
+        {
+          "type": "program",
+          "title": "Telenueve",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "19:00",
+          "end": "20:30"
+        },
+        {
+          "type": "program",
+          "title": "Bendita",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "20:30",
+          "end": "22:00",
+          "image": "images/horizontals-1024x576/2006-bendita-tv-canal9-non-scripted-magazine-slide-1024x576.webp"
+        },
+        {
+          "type": "program",
+          "title": "Duro de Domar 2012",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        },
+        {
+          "type": "program",
+          "title": "Telenueve",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "23:30",
+          "end": "00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -221,6 +221,17 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1992-1994-almorzando-mirtha-legrand-canal9-non-scripted-magazine-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1992-1994-almorzando-mirtha-legrand-canal9-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0019",
+      "title": "Los Unos y los Otros",
+      "year": "2014",
+      "channel": "América",
+      "genre": "Talk Show",
+      "subtitle": "Talk Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2014-los-unos-y-los-otros-america-non-scripted-talk-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2014-los-unos-y-los-otros-america-non-scripted-talk-show-slide-1024x576.webp"
     }
   ]
 }
