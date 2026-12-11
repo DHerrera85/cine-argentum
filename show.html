@@ -1535,6 +1535,55 @@
       }
     }
 
+
+    /* FIX: mobile remakes horizontal scroll */
+    @media (max-width: 760px) {
+
+      #detail .remakes-section,
+      #detail .remakes-section .mobile-gallery-wrap {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+      }
+
+      #detail .remakes-section .remakes-grid {
+        display: grid;
+        grid-template-columns: none;
+        grid-template-rows: auto;
+        grid-auto-flow: column;
+        grid-auto-columns: calc((100% - 12px) / 2);
+        gap: 12px;
+        justify-content: start;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        touch-action: pan-x pan-y;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+      }
+
+      #detail .remakes-section .remakes-grid > * {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        scroll-snap-align: start;
+      }
+
+      #detail .remakes-section .remakes-grid::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
 </style>
 </head>
 
