@@ -18027,7 +18027,8 @@
       "year": "2015",
       "channel": "Telefe",
       "air_channels": [
-        "Telefe"
+        "Telefe",
+        "Monte Carlo TV"
       ],
       "cable_channels": [
         "Fox Life"
@@ -18036,21 +18037,49 @@
       "actors": [
         "Natalia Oreiro",
         "Benjamín Vicuña",
-        "Joaquín Furriel"
+        "Joaquín Furriel",
+        "Natalia Lobo",
+        "Gabriel Gallicchio",
+        "Mario Alarcón",
+        "Gerardo Chendo",
+        "Eduardo Blanco",
+        "Danny Pardo",
+        "Santiago Ramundo"
       ],
       "orientation": "vertical",
       "tiras_2010_rows": [
         "thrillers-dramas"
       ],
-      "image": "images/verticals/entre-canibales-poster-280x420.webp",
+      "image": "images/verticals/2015-entre-canibales-telefe-montecarlo-uruguay-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2015-entre-canibales-telefe-montecarlo-uruguay-slide1024x576.webp",
+      "poster_gallery": [
+        "images/verticals/2015-entre-canibales-telefe-montecarlo-uruguay-poster280x420.webp",
+        "images/verticals/entre-canibales-poster-280x420.webp"
+      ],
+      "horizontal_gallery": [
+        "images/horizontals-1024x576/2015-entre-canibales-telefe-montecarlo-uruguay-slide1024x576.webp"
+      ],
       "subtitle": "Thriller",
-      "horario": "23hs",
+      "horario": "23hs (luego 23:30hs)",
       "capitulos": 60,
-      "sinopsis": "Ariana busca justicia veinte años después de haber sido brutalmente atacada por un grupo de jóvenes poderosos. Su lucha la enfrenta a uno de ellos, hoy convertido en candidato a presidente.",
+      "sinopsis": "Veinte años después de sufrir una agresión sexual, Ariana regresa decidida a vengarse de quienes destruyeron su vida. Su búsqueda de justicia la enfrenta a Rafael Valmora, un intendente con aspiraciones presidenciales, mientras su relación con Agustín Larralde pone a prueba sus planes.",
       "rating": "8,3",
-      "fecha_estreno": "20/05/2015",
-      "productora": "100 Bares, Montecarlo TV",
-      "tipo_emision": "Tira Diaria"
+      "fecha_estreno": "2015-05-20",
+      "productora": "Telefe, 100 Bares, Monte Carlo Televisión y Fox International Channels Latin America",
+      "tipo_emision": "Tira Diaria",
+      "seasons": 1,
+      "remakes": [],
+      "director": "Juan José Campanella, Miguel Colom, Pablo Vásquez, Diego Sánchez",
+      "guion": [
+        "Juan José Campanella",
+        "Gustavo Belatti",
+        "Emanuel Diez",
+        "Angie Menéndez",
+        "Ignacio Gaggero",
+        "Alberto Rojas Apel",
+        "Alejandro Ibarra",
+        "Juan Pablo Domenech"
+      ]
     },
     {
       "id": "h1",

@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', async function() {
         'Supertorpe|2011': 'images/verticals/supertorpe-poster-280x420.webp',
         'Mi Amor Mi Amor|2012': 'images/verticals/mi-amor-mi-amor-poster-280x420.webp',
         'Taxxi Amores Cruzados|2013': 'images/verticals/taxxi-amores-cruzados-280x420.webp',
-        'Entre Canibales|2015': 'images/verticals/entre-canibales-poster-280x420.webp',
+        'Entre Canibales|2015': 'images/verticals/2015-entre-canibales-telefe-montecarlo-uruguay-poster280x420.webp',
         'Loco x Vos|2016': 'images/verticals/loco-por-vos-poster-280x420.webp',
         'Por Amarte Asi|2016': 'images/verticals/por-amarte-asi-poster-280x420.webp',
         'El Regreso de Lucas|2017': 'images/verticals/el-regreso-de-lucas-poster-280x420.webp',
