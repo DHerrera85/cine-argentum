@@ -18346,26 +18346,44 @@
       "genre": "Thriller",
       "actors": [
         "Mirtha Legrand",
-        "Benjamín Vicuña",
         "Florencia Bertotti",
+        "Benjamín Vicuña",
+        "Fabián Vena",
+        "Federico D'Elía",
+        "Andrea Frigerio",
         "Peter Lanzani",
-        "Raúl Taibo",
+        "Brenda Gandini",
+        "Carlos Portaluppi",
+        "Jorgelina Aruzzi",
+        "Manuela Pal",
+        "Juan Gil Navarro",
         "Claudia Lapacó",
-        "Fabián Vena"
+        "Raúl Taibo"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/la-duena-poster-280x420.png",
+      "image": "images/verticals/2012-la-duena-telefe-poster280x420.webp",
       "subtitle": "Thriller",
-      "horario": "21:45hs",
+      "horario": "Miércoles 21:45hs",
       "capitulos": 32,
       "fecha_estreno": "18/04/2012",
-      "sinopsis": "Sofía Ponte, una exitosa y fría empresaria de cosméticos,  desconfía de sus herederos y trama un complot para evaluar sus verdaderas intenciones, mientras su nieta Amparo se enamora de Félix, quien investiga en secreto un accidente aéreo familiar",
-      "rating": "18",
+      "sinopsis": "Sofía Ponte, una poderosa empresaria de la industria cosmética, pone en marcha un plan para descubrir los verdaderos intereses de sus familiares y futuros herederos. Su estrategia despierta antiguas rivalidades y revela secretos familiares. Paralelamente, su nieta Amparo conoce a Félix, un joven que oculta su identidad para investigar las circunstancias de la muerte de su padre en un accidente aéreo.",
+      "rating": "18,1",
       "productora": "Endemol",
       "tipo_emision": "Semanal",
       "unitarios_rows": [
         "suspenso-crimen"
-      ]
+      ],
+      "horizontal_image": "images/horizontals-1024x576/2012-la-duena-telefe-poster-1024x576.webp",
+      "director": "Diego Palacio, Mariano Ardanaz, Jesús Braceras",
+      "creadores": [
+        "Martín Kweller",
+        "Nacho Viale"
+      ],
+      "guion": [
+        "Marcelo Camaño"
+      ],
+      "fuente": "Wikipedia - La dueña (serie de televisión argentina)",
+      "fuente_url": "https://es.wikipedia.org/wiki/La_due%C3%B1a_(serie_de_televisi%C3%B3n_argentina)"
     },
     {
       "id": "V294",
@@ -20300,21 +20318,47 @@
       "genre": "Comedia",
       "actors": [
         "Oscar Martínez",
-        "Catherine Fulop"
+        "Catherine Fulop",
+        "Julieta Díaz",
+        "Juan Darthés",
+        "Beatriz Bonnet",
+        "Nicolás Cabré",
+        "Elsa Berenguer",
+        "Marita Ballesteros",
+        "Patricia Palmer",
+        "Patricio Contreras",
+        "Tomás Fonzi",
+        "Marcela Kloosterboer",
+        "Matías Santoianni",
+        "Natalia Lobo",
+        "Jorge Suárez",
+        "Gogó Andreu",
+        "Adolfo Cubas"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/ilusiones-poster-280x420.png",
+      "image": "images/verticals/2000-ilusiones-compartidas-canal13-poster280x420.webp",
       "tiras_2000_rows": [
         "comedias-estelares"
       ],
       "subtitle": "Comedia",
       "horario": "22hs",
       "capitulos": 138,
-      "fecha_estreno": "4/12/2000",
-      "sinopsis": "Félix Figueroa, un mago talentoso pero frustrado, actúa en un restaurante mientras enfrenta desamores y busca una segunda oportunidad. La llegada de Laura Grimaldi, nueva dueña del lugar, desata un conflicto que deriva en un romance inesperado.",
+      "fecha_estreno": "04/12/2000",
+      "sinopsis": "Félix Figueroa es un talentoso mago que actúa en una cantina porteña, pero cuyas obsesiones dificultan su desarrollo profesional y sentimental. Su vida cambia cuando conoce a Maia, una representante de artistas, y a Caridad, una venezolana que busca trabajo en el establecimiento. Mientras Félix se debate entre ambas mujeres, la nueva propietaria de la cantina, Laura Grimaldi, intenta recuperar la prosperidad del negocio.",
       "rating": "11",
       "productora": "Pol-Ka",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "horizontal_image": "images/horizontals-1024x576/2000-ilusiones-compartidas-canal-13-horizontal-1024x576.webp",
+      "director": "Rodolfo Antúnez, Jorge Nisco, Daniel De Felippo",
+      "creadores": [
+        "Adrián Suar"
+      ],
+      "guion": [
+        "Gabriela Fiore",
+        "Marcos Carnevale"
+      ],
+      "fuente": "Wikipedia - Ilusiones (telenovela argentina)",
+      "fuente_url": "https://es.wikipedia.org/wiki/Ilusiones_(telenovela_argentina)"
     },
     {
       "id": "v92",
