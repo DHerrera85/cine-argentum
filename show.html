@@ -1628,7 +1628,7 @@
 
         var detailId = String(item.id).toLowerCase();
         var temaJuvenil = juvenilesPilot.includes(detailId);
-        var nuevoDiseno = temaJuvenil || ['t0013', 't0055', 't0094', 'v91', 'v293'].includes(detailId);
+        var nuevoDiseno = temaJuvenil || ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12'].includes(detailId);
 
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
         $('#detail').toggleClass('theme-juveniles', temaJuvenil);
@@ -2954,6 +2954,12 @@
           ],
           'hbo': [
             { desde: 1990, hasta: 9999, archivo: 'HBO.webp' }
+          ],
+          'fox life': [
+            { desde: 2015, hasta: 2015, archivo: 'Fox_Life.webp' }
+          ],
+          'monte carlo tv': [
+            { desde: 2015, hasta: 2015, archivo: 'Canal4_11.webp' }
           ],
           'universal tv': [
             { desde: 1990, hasta: 9999, archivo: 'Universal_TV_logo.svg' }
