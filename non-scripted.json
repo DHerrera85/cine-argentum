@@ -232,6 +232,62 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/2014-los-unos-y-los-otros-america-non-scripted-talk-show-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/2014-los-unos-y-los-otros-america-non-scripted-talk-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0020",
+      "title": "Utilísima",
+      "year": "1992",
+      "end_year": "1993",
+      "channel": "Telefe",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0021",
+      "title": "Utilísima",
+      "year": "1994",
+      "channel": "Telefe",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1994-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1994-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0022",
+      "title": "Utilísima",
+      "year": "1995",
+      "channel": "Telefe",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0023",
+      "title": "Utilísima",
+      "year": "1996",
+      "channel": "Canal 9",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1996-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1996-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0024",
+      "title": "Utilísima",
+      "year": "1997",
+      "channel": "Canal 9",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1997-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1997-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp"
     }
   ]
 }

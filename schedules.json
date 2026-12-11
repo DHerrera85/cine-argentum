@@ -65,7 +65,7 @@
             },
             {
               "type": "program",
-              "title": "Utilisima",
+              "title": "Utilísima",
               "days": [
                 "lunes",
                 "martes",
@@ -74,7 +74,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -1932,7 +1933,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2501,7 +2503,8 @@
                 "viernes"
               ],
               "start": "15:00",
-              "end": "16:00"
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -3609,7 +3612,8 @@
               "start": "16:00",
               "end": "17:00",
               "title": "Utilísima",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1994-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "days": [
@@ -4290,7 +4294,8 @@
               "start": "16:00",
               "end": "17:00",
               "title": "Utilísima",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1994-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "days": [
@@ -4911,7 +4916,7 @@
           "entries": [
             {
               "type": "program",
-              "title": "Utilisima",
+              "title": "Utilísima",
               "days": [
                 "lunes",
                 "martes",
@@ -4920,7 +4925,8 @@
                 "viernes"
               ],
               "start": "11:00",
-              "end": "12:00"
+              "end": "12:00",
+              "image": "images/horizontals-1024x576/1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -5678,7 +5684,7 @@
           "entries": [
             {
               "type": "program",
-              "title": "Utilisima",
+              "title": "Utilísima",
               "days": [
                 "lunes",
                 "martes",
@@ -5687,7 +5693,8 @@
                 "viernes"
               ],
               "start": "11:00",
-              "end": "12:00"
+              "end": "12:00",
+              "image": "images/horizontals-1024x576/1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -6973,7 +6980,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1996-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -7624,7 +7632,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1996-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
