@@ -207,6 +207,7 @@
 
   let productionTitles = new Map();
   let productionImages = new Map();
+  let productionFallbackImages = new Map();
 
   function minutes(value) {
     const parts = value.split(':').map(Number);
@@ -572,6 +573,42 @@
       }
     }
 
+
+    /* tvguia-fiction-priority-1993-05-v2 */
+    if (currentPeriod.id === 'schedule-1993-05') {
+
+      const priority = [
+        'apasionada',
+        'primer amor',
+        'el arbol azul',
+        'jugate conmigo'
+      ];
+
+      const rank = item => {
+        if (!item.entry) return -1;
+
+        const title = titleFor(item.entry)
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .toLowerCase()
+          .trim();
+
+        return priority.indexOf(title);
+      };
+
+      const ranks = cards.map(rank);
+
+      if (priority.every((_, index) => ranks.includes(index))) {
+        cards.sort((a, b) => {
+          const ra = rank(a);
+          const rb = rank(b);
+
+          return (ra < 0 ? priority.length : ra) -
+                 (rb < 0 ? priority.length : rb);
+        });
+      }
+    }
+
     cards.forEach(({ channel, entry }) => {
 
       const card = el('article', 'tvguia-card');
@@ -584,8 +621,12 @@
       const file = entry && thumbs[entry.production_id];
       const directImage = entry && entry.image;
       const catalogImage = entry && productionImages.get(entry.production_id);
+      const fallbackImage = entry &&
+        productionFallbackImages.get(entry.production_id);
+
       const imagePath = directImage || catalogImage ||
-        (file ? 'images/schedules-thumbnails/' + file : '');
+        (file ? 'images/schedules-thumbnails/' + file : '') ||
+        fallbackImage;
 
       if (imagePath) {
         const img = el('img');
@@ -692,6 +733,12 @@
       productionData.items
         .filter(item => item.horizontal_image)
         .map(item => [item.id, item.horizontal_image])
+    );
+
+    productionFallbackImages = new Map(
+      productionData.items
+        .filter(item => item.image)
+        .map(item => [item.id, item.image])
     );
     const periods = scheduleData.schedules.filter(period =>
     period.year >= 1990 && period.year <= 1999
