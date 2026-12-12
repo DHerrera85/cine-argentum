@@ -1598,6 +1598,23 @@
       height: 62px !important;
     }
 
+
+    /* AMERICA 2000-2019 - DARK THEME */
+    #detail.show-redesign:not(.theme-juveniles)
+    img[src$="america-logo-120x120.png"] {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+
+    /* CANAL 9 - DARK THEME TRANSPARENT */
+    #detail.show-redesign:not(.theme-juveniles) .canal-logo[src*="canal-9-logo" i],
+    #detail.show-redesign:not(.theme-juveniles) .canal-logo[src*="Canal_9_Argentina" i] {
+      background: transparent !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+    }
+
 </style>
 </head>
 
@@ -1655,7 +1672,22 @@
           (Array.isArray(item.juveniles_rows) &&
             item.juveniles_rows.length > 0)
         );
-        var nuevoDiseno = temaJuvenil || ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12'].includes(detailId);
+        var temaTiras = !themeIsMovie &&
+          !temaJuvenil &&
+          !(Array.isArray(item.unitarios_rows) &&
+            item.unitarios_rows.length > 0) &&
+          !item.streaming_row && (
+            themeGenre === 'telenovela' ||
+            normalizeThemeText(item.tipo_emision) === 'tira diaria' ||
+            (Array.isArray(item.tiras_2000_rows) &&
+              item.tiras_2000_rows.length > 0) ||
+            (Array.isArray(item.tiras_2010_rows) &&
+              item.tiras_2010_rows.length > 0)
+          );
+
+        var nuevoDiseno = temaJuvenil || temaTiras ||
+          ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12']
+            .includes(detailId);
 
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
         $('#detail').toggleClass('theme-juveniles', temaJuvenil);
@@ -2939,6 +2971,7 @@
           ],
           america: [
             { desde: 1990, hasta: 1999, archivo: 'america-1990-120x120px.png' },
+            { desde: 2000, hasta: 2019, archivo: 'america-logo-120x120.png' },
             { desde: 2020, hasta: 9999, archivo: 'america-2020-logo-white-transparent.png' }
           ],
           'tv publica': [
