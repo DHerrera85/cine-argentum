@@ -12439,7 +12439,8 @@
               ],
               "start": "18:30",
               "end": "20:00",
-              "production_id": "V145"
+              "production_id": "V145",
+              "image": "images/horizontals-1024x576/2012-floricienta-telefe-repeticion-slide-1024x576.webp"
             },
             {
               "type": "program",
