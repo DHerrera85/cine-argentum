@@ -1685,7 +1685,18 @@
               item.tiras_2010_rows.length > 0)
           );
 
-        var nuevoDiseno = temaJuvenil || temaTiras ||
+        var temaUnitarios = !themeIsMovie &&
+          !temaJuvenil &&
+          !temaTiras &&
+          !item.streaming_row && (
+            (Array.isArray(item.unitarios_rows) &&
+              item.unitarios_rows.length > 0) ||
+            ['semanal', 'serie semanal'].includes(
+              normalizeThemeText(item.tipo_emision)
+            )
+          );
+
+        var nuevoDiseno = temaJuvenil || temaTiras || temaUnitarios ||
           ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12']
             .includes(detailId);
 
