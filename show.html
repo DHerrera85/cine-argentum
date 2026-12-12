@@ -3064,6 +3064,11 @@
 
           if (partes) return Number(partes[0]);
 
+          var anioRepeticion = String(emision.tipo_emision || '')
+            .match(/^repetici[o\u00f3]n\b.*?((?:19|20)\d{2})/i);
+
+          if (anioRepeticion) return Number(anioRepeticion[1]);
+
           var anio = Number(emision.year);
           return Number.isInteger(anio) && anio >= 1900 ? anio : null;
         }
@@ -3347,6 +3352,147 @@
             '</dl></div>';
         }
 
+        /* AUTOMATIC TV REPEATS */
+        function normalizarRepeticion(valor) {
+          return String(valor || '').trim().toLowerCase()
+            .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function normalizarHorarioRepeticion(valor) {
+          var texto = String(valor || '').trim();
+          var partes = texto.match(/^(\d{1,2})(?::(\d{2}))?\s*(?:hs?)?$/i);
+
+          if (!partes) return normalizarRepeticion(texto);
+
+          return partes[1].padStart(2, '0') + ':' +
+            (partes[2] || '00');
+        }
+
+        function obtenerRepeticionesAutomaticas() {
+          var periodos = window.__showSchedules || [];
+          var manuales = Array.isArray(item.air_broadcasts)
+            ? item.air_broadcasts : [];
+
+          var meses = [
+            'Enero', 'Febrero', 'Marzo', 'Abril',
+            'Mayo', 'Junio', 'Julio', 'Agosto',
+            'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'
+          ];
+
+          var grupos = new Map();
+          var idProduccion = normalizarRepeticion(item.id);
+
+          function etiquetaPeriodo(indice) {
+            return meses[indice % 12] + ' ' + Math.floor(indice / 12);
+          }
+
+          function coincideManual(canal, horario, indice) {
+            return manuales.some(function (manual) {
+              if (!manual || typeof manual !== 'object') return false;
+
+              var tipo = normalizarRepeticion(manual.tipo_emision);
+
+              return /^repeticion\b/.test(tipo) &&
+                normalizarCanal(manual.channel) === normalizarCanal(canal) &&
+                normalizarHorarioRepeticion(manual.horario) === horario &&
+                tipo === 'repeticion - ' +
+                  normalizarRepeticion(etiquetaPeriodo(indice));
+            });
+          }
+
+          periodos.forEach(function (periodo) {
+            if (!periodo) return;
+
+            var anio = Number(periodo.year);
+            var mes = Number(periodo.month);
+
+            if (!Number.isInteger(anio) || anio < 1900 ||
+                !Number.isInteger(mes) || mes < 1 || mes > 12) return;
+
+            var indice = anio * 12 + mes - 1;
+
+            (Array.isArray(periodo.channels) ? periodo.channels : [])
+              .forEach(function (canal) {
+                if (!canal || !canal.channel) return;
+
+                (Array.isArray(canal.entries) ? canal.entries : [])
+                  .forEach(function (entrada) {
+                    if (!entrada || !entrada.production_id) return;
+
+                    if (normalizarRepeticion(entrada.production_id) !==
+                        idProduccion) return;
+
+                    if (!/\(\s*repeticion\s*\)/.test(
+                        normalizarRepeticion(entrada.title))) return;
+
+                    var horario = normalizarHorarioRepeticion(entrada.start);
+
+                    if (!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(horario)) return;
+
+                    if (coincideManual(canal.channel, horario, indice)) return;
+
+                    var clave = JSON.stringify([
+                      normalizarCanal(canal.channel), horario
+                    ]);
+
+                    if (!grupos.has(clave)) {
+                      grupos.set(clave, {
+                        channel: canal.channel,
+                        horario: horario,
+                        periodos: new Set()
+                      });
+                    }
+
+                    grupos.get(clave).periodos.add(indice);
+                  });
+              });
+          });
+
+          var resultado = [];
+
+          grupos.forEach(function (grupo) {
+            var fechas = Array.from(grupo.periodos)
+              .sort(function (a, b) { return a - b; });
+
+            function agregar(desde, hasta) {
+              var etiqueta = etiquetaPeriodo(desde);
+
+              if (hasta !== desde) {
+                etiqueta += ' a ' + etiquetaPeriodo(hasta);
+              }
+
+              resultado.push({
+                indice: desde,
+                emision: {
+                  channel: grupo.channel,
+                  horario: grupo.horario + 'hs',
+                  tipo_emision: 'Repetici\u00f3n - ' + etiqueta
+                }
+              });
+            }
+
+            var desde = fechas[0];
+            var hasta = desde;
+
+            fechas.slice(1).forEach(function (fecha) {
+              if (fecha === hasta + 1) {
+                hasta = fecha;
+              } else {
+                agregar(desde, hasta);
+                desde = hasta = fecha;
+              }
+            });
+
+            if (fechas.length) agregar(desde, hasta);
+          });
+
+          return resultado.sort(function (a, b) {
+            return a.indice - b.indice;
+          }).map(function (registro) {
+            return registro.emision;
+          });
+        }
+
         var emisionesTV = '';
 
         if (Array.isArray(item.air_broadcasts)) {
@@ -3354,6 +3500,11 @@
             return renderEmisionTV(emision, 'Televisión abierta');
           }).filter(Boolean).join('');
         }
+
+        emisionesTV += obtenerRepeticionesAutomaticas()
+          .map(function (emision) {
+            return renderEmisionTV(emision, 'Televisi\u00f3n abierta');
+          }).filter(Boolean).join('');
 
         if (Array.isArray(item.cable_broadcasts)) {
           emisionesTV += item.cable_broadcasts.map(function (emision) {
@@ -3886,7 +4037,27 @@
         }
 
         try {
-          renderItem(item, items);
+          fetch('schedules.json', { cache: 'no-cache' })
+            .then(function (respuesta) {
+              if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
+              return respuesta.json();
+            })
+            .then(function (programacion) {
+              window.__showSchedules = Array.isArray(
+                programacion && programacion.schedules
+              ) ? programacion.schedules : [];
+            })
+            .catch(function (error) {
+              window.__showSchedules = [];
+              console.warn('[show.html] Programacion no disponible:', error);
+            })
+            .then(function () {
+              renderItem(item, items);
+            })
+            .catch(function (error) {
+              console.error('[show.html] Error al renderizar:', error);
+              $('#detail').html('<p>No se pudo mostrar la ficha.</p>');
+            });
         } catch (error) {
           console.error('[show.html] Error al renderizar la ficha:', error);
           $('#detail').html(
