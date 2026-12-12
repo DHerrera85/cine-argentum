@@ -1584,6 +1584,19 @@
       }
     }
 
+
+    /* DISNEY PLUS - JUVENILES CONTRAST */
+    #detail.theme-juveniles img[src*="disney-plus" i],
+    #detail.theme-juveniles img[src*="disneyplus" i] {
+      background: #071b36 !important;
+      border-radius: 8px;
+      padding: 5px;
+      box-sizing: border-box;
+      object-fit: contain;
+      width: 78px !important;
+      height: 62px !important;
+    }
+
 </style>
 </head>
 
@@ -1616,18 +1629,31 @@
       function renderItem(item, allItems) {
         if (!item) { renderNotFound(); return; }
 
-        // Rediseno experimental exclusivo para v109.
-        var juvenilesPilot = [
-          'v109',
-          't0019', 't0020', 't0021', 't0022', 't0023',
-          'v149', 'v144',
-          'v147', 'v145', 'v142', 'v155',
-          'v136', 'v134', 'v315',
-          'v133', 'v294', 'v130', 'v139'
-        ];
-
+        // Tema juvenil e infantil automatico.
         var detailId = String(item.id).toLowerCase();
-        var temaJuvenil = juvenilesPilot.includes(detailId);
+
+        function normalizeThemeText(value) {
+          return String(value || '')
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .toLowerCase().trim();
+        }
+
+        var themeType = normalizeThemeText(item.type);
+        var themeGenre = normalizeThemeText(
+          item.genre || item.subtitle
+        );
+
+        var themeIsMovie =
+          themeType === 'pelicula' ||
+          themeType === 'movie';
+
+        var temaJuvenil = !themeIsMovie && (
+          themeGenre.includes('juvenil') ||
+          themeGenre.includes('infantil') ||
+          (Array.isArray(item.juveniles_rows) &&
+            item.juveniles_rows.length > 0)
+        );
         var nuevoDiseno = temaJuvenil || ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12'].includes(detailId);
 
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
