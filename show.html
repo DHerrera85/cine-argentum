@@ -1615,6 +1615,46 @@
       box-shadow: none !important;
     }
 
+
+    /* AZUL TV AND TV PUBLICA - HISTORIC LOGOS */
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="azul" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="television-argentina-2017-white" i] {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    #detail.theme-juveniles img.canal-logo[src*="television-argentina-2017-white" i] {
+      background: #071b36 !important;
+      border-radius: 8px;
+      padding: 5px;
+      width: 78px !important;
+      height: 62px !important;
+      box-sizing: border-box;
+      object-fit: contain;
+    }
+
+
+    /* CONTAR - LOGO CONTRAST */
+    #detail.show-redesign:not(.theme-juveniles)
+    img.canal-logo[src*="contar-logo"] {
+      background: #f5f5f5 !important;
+      object-fit: contain;
+    }
+
+    #detail.theme-juveniles
+    img.canal-logo[src*="contar-logo"] {
+      background: transparent !important;
+    }
+
+
+    /* CONTAR AND TELEFE - DARK THEME TRANSPARENT */
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="contar-logo" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="telefe" i] {
+      background: transparent !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+    }
+
 </style>
 </head>
 
@@ -2731,6 +2771,13 @@
         var airValues = uniqueStrings(toArray(item.air_channels));
         var cableValues = uniqueStrings(toArray(item.cable_channels));
         var plataformaValues = uniqueStrings(toArray(item.platforms).concat(toArray(item.platform)));
+        if (Array.isArray(item.unitarios_rows) &&
+            item.unitarios_rows.includes('ficciones-contar') &&
+            !plataformaValues.some(function (nombre) {
+              return String(nombre).trim().toLowerCase() === 'contar';
+            })) {
+          plataformaValues.push('Contar');
+        }
         var legacyChannels = uniqueStrings(toArray(item.channels).concat(toArray(item.channel)));
 
         legacyChannels.forEach(function (channelName) {
@@ -2972,13 +3019,16 @@
           ],
           'canal 9': [
             { desde: 1990, hasta: 1998, archivo: 'canal9-1990-120x120.png' },
+            { desde: 1999, hasta: 2000, archivo: 'azul-tv-logo-transparent.png' },
+            { desde: 2001, hasta: 2001, archivo: 'azul-tv-2001-logo.webp' },
             { desde: 2002, hasta: 2003, archivo: 'Canal_9_Argentina_2002-2003.webp' },
             { desde: 2004, hasta: 2006, archivo: 'canal-9-logo-120x120 - 2004-2006.png' },
             { desde: 2007, hasta: 2017, archivo: 'Canal_9_Argentina_2007-2017.webp' },
             { desde: 2018, hasta: 9999, archivo: 'canal-9-logo-2018-present.png' }
           ],
           'azul tv': [
-            { desde: 1999, hasta: 2002, archivo: 'azul-tv-logo-transparent.png' }
+            { desde: 1999, hasta: 2000, archivo: 'azul-tv-logo-transparent.png' },
+            { desde: 2001, hasta: 2002, archivo: 'azul-tv-2001-logo.webp' }
           ],
           america: [
             { desde: 1990, hasta: 1999, archivo: 'america-1990-120x120px.png' },
@@ -2989,7 +3039,8 @@
             { desde: 1990, hasta: 1999, archivo: 'ATC_logo_120x120_transparente.png' },
             { desde: 2000, hasta: 2002, archivo: 'Logotipo_de_Canal_7_Argentina_(2000-2002).png' },
             { desde: 2009, hasta: 2015, archivo: 'tv-publica-color-2009-2015.png' },
-            { desde: 2016, hasta: 9999, archivo: 'television-argentina-2016-color-logo.png' }
+            { desde: 2016, hasta: 2016, archivo: 'television-argentina-2016-color-logo.png' },
+            { desde: 2017, hasta: 9999, archivo: 'television-argentina-2017-white-logo-transparent-preview.png' }
           ],
 
           // Señales de televisión por cable.
@@ -3061,6 +3112,9 @@
           ],
 
           // Plataformas de streaming.
+          'contar': [
+            { desde: 1900, hasta: 9999, archivo: 'contar-logo-negro-transparent.webp' }
+          ],
           'netflix': [
             { desde: 2011, hasta: 9999, archivo: 'netflix-logo-normalized.png' }
           ],
@@ -3098,6 +3152,7 @@
           'america tv': 'america',
           'america 2': 'america',
           'canal 7': 'tv publica',
+          'canal 7/tv publica': 'tv publica',
           'television publica': 'tv publica',
           'atc': 'tv publica',
 
@@ -3165,11 +3220,16 @@
 
           if (anio === null) return '';
 
+          if (clave === 'canal 9' && anio === 2002 &&
+              ['v97'].includes(String(item.id).toLowerCase())) {
+            variantes = logosCanales['azul tv'];
+          }
+
           var variante = variantes.find(function (logo) {
             return anio >= logo.desde && anio <= logo.hasta;
           });
 
-          return variante ? 'images/logos/' + variante.archivo : '';
+          return variante ? 'images/logos/' + encodeURIComponent(variante.archivo) : '';
         }
 
         var canalPrincipal = hasValue(item.channel)
