@@ -115,7 +115,7 @@
             return '';
         }
 
-        if (entry.image) {
+        if (entry.image && !/schedules-thumbnails/i.test(entry.image)) {
             return entry.image;
         }
 
@@ -133,30 +133,10 @@
         }
 
         // Miniaturas específicas para la programación histórica
-        const scheduleThumbnails = {
-            T0007: 'images/schedules-thumbnails/1992-brigada-cola.webp',
-            T0001: 'images/schedules-thumbnails/1992-amigos-son-los-amigos.webp',
-            T0004: 'images/schedules-thumbnails/1992-grande-pa.webp',
-            T0006: 'images/schedules-thumbnails/1992-el-gordo-y-el-flaco.webp',
-            T0008: 'images/schedules-thumbnails/1992-amores.webp',
-            T0097: 'images/schedules-thumbnails/1992-soy-gina.webp',
-            T0093: 'images/schedules-thumbnails/1992-la-banda-del-golden-rocket.webp',
-            T0098: 'images/schedules-thumbnails/1992-zona-de-riesgo.webp',
-            T0096: 'images/schedules-thumbnails/1992-son-de-diez.webp',
-            T0055: 'images/schedules-thumbnails/1992-princesa.webp',
-            T0054: 'images/schedules-thumbnails/1992-flavia-corazon-de-tiza.webp',
-            T0108: 'images/schedules-thumbnails/1992-los-libonatti.webp',
-            T0151: 'images/schedules-thumbnails/1992-corazones-de-fuego.webp',
-            T0040: 'images/schedules-thumbnails/1996-mi-familia-es-un-dibujo.webp',
-            T0009: 'images/schedules-thumbnails/1996-mi-cunado.webp',
-            T0020: 'images/schedules-thumbnails/1996-chiquititas.webp',
-            T0068: 'images/schedules-thumbnails/1996-por-siempre-mujercitas.webp',
-            T0024: 'images/schedules-thumbnails/1996-zingara.webp'
-        };
+
 
         return (
             production.horizontal_image ||
-            scheduleThumbnails[production.id] ||
             production.image ||
             ''
         );
@@ -493,7 +473,11 @@
 
                             (
                                 entryImage
-                                    ? '<img class="schedule-competition-image" src="' +
+                                    ? '<img class="schedule-competition-image' +
+                                      (/\/verticals\//i.test(entryImage) ||
+                                       /280x420/i.test(entryImage)
+                                          ? ' schedule-vertical-image' : '') +
+                                      '" src="' +
                                     entryImage +
                                     '" alt="' +
                                     title +
@@ -812,7 +796,11 @@
 
                             (
                                 entryImage
-                                    ? '<img class="schedule-competition-image" src="' +
+                                    ? '<img class="schedule-competition-image' +
+                                      (/\/verticals\//i.test(entryImage) ||
+                                       /280x420/i.test(entryImage)
+                                          ? ' schedule-vertical-image' : '') +
+                                      '" src="' +
                                     entryImage +
                                     '" alt="' +
                                     title +

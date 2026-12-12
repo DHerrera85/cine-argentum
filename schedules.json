@@ -151,8 +151,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0001"
-            },
+              "production_id": "T0001"},
             {
               "type": "production",
               "title": "Brigada Cola",
@@ -161,8 +160,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0007"
-            },
+              "production_id": "T0007"},
             {
               "type": "production",
               "title": "El Gordo y el Flaco",
@@ -181,8 +179,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0004"
-            },
+              "production_id": "T0004"},
             {
               "type": "program",
               "title": "Los Simpsons",
@@ -381,8 +378,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0093"
-            },
+              "production_id": "T0093"},
             {
               "type": "program",
               "title": "McGyver",
@@ -409,8 +405,7 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0096"
-            },
+              "production_id": "T0096"},
             {
               "type": "program",
               "title": "Cine",
@@ -577,8 +572,7 @@
               ],
               "start": "18:00",
               "end": "19:00",
-              "production_id": "T0055"
-            },
+              "production_id": "T0055"},
             {
               "type": "production",
               "title": "Flavia, Corazón de Tiza",
@@ -591,8 +585,7 @@
               ],
               "start": "19:00",
               "end": "20:00",
-              "production_id": "T0054"
-            },
+              "production_id": "T0054"},
             {
               "type": "program",
               "title": "Nuevediario",
@@ -4198,6 +4191,15 @@
             },
             {
               "days": [
+                "miércoles"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "title": "Sin programación asignada",
+              "type": "program"
+            },
+            {
+              "days": [
                 "lunes"
               ],
               "start": "21:00",
@@ -4878,6 +4880,15 @@
               "start": "20:00",
               "end": "21:00",
               "title": "Telenoche 13",
+              "type": "program"
+            },
+            {
+              "days": [
+                "miércoles"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "title": "Sin programación asignada",
               "type": "program"
             },
             {
@@ -9465,7 +9476,7 @@
             },
             {
               "type": "program",
-              "title": "Chiquititas, la historia",
+              "title": "Chiquititas (Repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -10127,7 +10138,7 @@
             },
             {
               "type": "program",
-              "title": "Muñeca Brava",
+              "title": "Muñeca Brava (Repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -10901,7 +10912,7 @@
             },
             {
               "type": "program",
-              "title": "Casados con Hijos",
+              "title": "Casados con Hijos (Repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -10942,7 +10953,7 @@
             },
             {
               "type": "program",
-              "title": "Amor en Custodia",
+              "title": "Amor en Custodia (Repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -11133,7 +11144,7 @@
             },
             {
               "type": "program",
-              "title": "Una Familia Especial",
+              "title": "Una Familia Especial (Repetición)",
               "days": [
                 "lunes",
                 "martes",

@@ -168,7 +168,8 @@
     'schedule-1996-04': {
       'Telefe': 'telefe-1990-120x120.png',
       'Canal 13': 'canal13-1990-120x120.png',
-      'Canal 9': 'Canal_9_Argentina_1995-1998.webp'
+      'Canal 9': 'Canal_9_Argentina_1995-1998.webp',
+      'América': 'america-2-1993-logo.webp'
     },
     'schedule-1996-08': {
       'Telefe': 'telefe-1990-120x120.png',
@@ -184,26 +185,7 @@
     }
   };
 
-  const thumbs = {
-    T0007: '1992-brigada-cola.webp',
-    T0001: '1992-amigos-son-los-amigos.webp',
-    T0004: '1992-grande-pa.webp',
-    T0006: '1992-el-gordo-y-el-flaco.webp',
-    T0008: '1992-amores.webp',
-    T0097: '1992-soy-gina.webp',
-    T0093: '1992-la-banda-del-golden-rocket.webp',
-    T0098: '1992-zona-de-riesgo.webp',
-    T0096: '1992-son-de-diez.webp',
-    T0055: '1992-princesa.webp',
-    T0054: '1992-flavia-corazon-de-tiza.webp',
-    T0108: '1992-los-libonatti.webp',
-    T0151: '1992-corazones-de-fuego.webp',
-    T0009: '1996-mi-cunado.webp',
-    T0020: '1996-chiquititas.webp',
-    T0024: '1996-zingara.webp',
-    T0040: '1996-mi-familia-es-un-dibujo.webp',
-    T0068: '1996-por-siempre-mujercitas.webp'
-  };
+
 
   let productionTitles = new Map();
   let productionImages = new Map();
@@ -618,17 +600,23 @@
       const logoPath = logoName
         ? 'images/logos/' + logoName : '';
 
-      const file = entry && thumbs[entry.production_id];
+      const validImage = value =>
+        value && !/schedules-thumbnails/i.test(value);
+
       const directImage = entry && entry.image;
-      const catalogImage = entry && productionImages.get(entry.production_id);
+      const catalogImage = entry &&
+        productionImages.get(entry.production_id);
       const fallbackImage = entry &&
         productionFallbackImages.get(entry.production_id);
 
-      const imagePath = directImage || catalogImage ||
-        (file ? 'images/schedules-thumbnails/' + file : '') ||
-        fallbackImage;
+      const imagePath =
+        [directImage, catalogImage, fallbackImage]
+          .find(validImage);
 
       if (imagePath) {
+        if (/verticals|280x420/i.test(imagePath)) {
+          picture.classList.add('tvguia-vertical-clean');
+        }
         const img = el('img');
         img.src = imagePath;
         img.alt = titleFor(entry);

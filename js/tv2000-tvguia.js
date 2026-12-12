@@ -142,26 +142,7 @@
     }
   };
 
-  const thumbs = {
-    T0007: '1992-brigada-cola.webp',
-    T0001: '1992-amigos-son-los-amigos.webp',
-    T0004: '1992-grande-pa.webp',
-    T0006: '1992-el-gordo-y-el-flaco.webp',
-    T0008: '1992-amores.webp',
-    T0097: '1992-soy-gina.webp',
-    T0093: '1992-la-banda-del-golden-rocket.webp',
-    T0098: '1992-zona-de-riesgo.webp',
-    T0096: '1992-son-de-diez.webp',
-    T0055: '1992-princesa.webp',
-    T0054: '1992-flavia-corazon-de-tiza.webp',
-    T0108: '1992-los-libonatti.webp',
-    T0151: '1992-corazones-de-fuego.webp',
-    T0009: '1996-mi-cunado.webp',
-    T0020: '1996-chiquititas.webp',
-    T0024: '1996-zingara.webp',
-    T0040: '1996-mi-familia-es-un-dibujo.webp',
-    T0068: '1996-por-siempre-mujercitas.webp'
-  };
+
 
   let productionImages = new Map();
   let productionTitles = new Map();
@@ -341,12 +322,22 @@
       const logoPath = logoName
         ? 'images/logos/' + encodeURIComponent(logoName) : '';
 
-      const file = entry && thumbs[entry.production_id];
+      const validImage = value =>
+        value && !/schedules-thumbnails/i.test(value);
+
       const directImage = entry && entry.image;
-      const catalogImage = entry && productionImages.get(entry.production_id);
-      if (directImage || catalogImage || file) {
+      const catalogImage = entry &&
+        productionImages.get(entry.production_id);
+
+      const imagePath =
+        [directImage, catalogImage].find(validImage);
+
+      if (imagePath) {
+        if (/verticals|280x420/i.test(imagePath)) {
+          picture.classList.add('tvguia-vertical-clean');
+        }
         const img = el('img');
-        img.src = directImage || catalogImage || 'images/schedules-thumbnails/' + file;
+        img.src = imagePath;
         img.alt = titleFor(entry);
         img.loading = 'lazy';
         picture.append(img);
@@ -449,8 +440,8 @@
     );
     productionImages = new Map(
       productionData.items
-        .filter(item => item.horizontal_image)
-        .map(item => [item.id, item.horizontal_image])
+        .filter(item => item.horizontal_image || item.image)
+        .map(item => [item.id, item.horizontal_image || item.image])
     );
     const periods = scheduleData.schedules.filter(period =>
       period.year >= 2000 && period.year <= 2009
