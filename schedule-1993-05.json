@@ -91,6 +91,7 @@
         {
           "type": "program",
           "title": "Jugate conmigo",
+          "image": "images/horizontals-1024x576/1993-jugate-conmigo-telefe-non-scripted-juvenil-slide-1024x576.webp",
           "days": [
             "lunes",
             "martes",
@@ -115,7 +116,7 @@
           "end": "20:00"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "Amigos son los Amigos",
           "days": [
             "lunes",
@@ -125,16 +126,18 @@
             "viernes"
           ],
           "start": "20:00",
-          "end": "21:00"
+          "end": "21:00",
+          "production_id": "T0001"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "Brigada Cola",
           "days": [
             "lunes"
           ],
           "start": "21:00",
-          "end": "22:00"
+          "end": "22:00",
+          "production_id": "T0007"
         },
         {
           "type": "program",
@@ -153,6 +156,7 @@
         {
           "type": "program",
           "title": "El agujerito sin fin",
+          "image": "images/horizontals-1024x576/1992-el-agujerito-sin-fin-canal13-non-scripted-infantil-slide-1024x576.webp",
           "days": [
             "lunes",
             "martes",
@@ -178,7 +182,7 @@
           "image": "images/horizontals-1024x576/1992-1993-360-todo-para-ver-canal13-non-scripted-magazine-slide-1024x576.webp"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "Casi todo, casi nada",
           "days": [
             "lunes",
@@ -188,7 +192,8 @@
             "viernes"
           ],
           "start": "15:00",
-          "end": "16:00"
+          "end": "16:00",
+          "production_id": "T0102"
         },
         {
           "type": "program",
@@ -217,7 +222,7 @@
           "end": "18:00"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "Apasionada",
           "days": [
             "lunes",
@@ -227,7 +232,8 @@
             "viernes"
           ],
           "start": "18:00",
-          "end": "19:00"
+          "end": "19:00",
+          "production_id": "T0101"
         },
         {
           "type": "program",
@@ -350,7 +356,7 @@
           "end": "18:00"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "Primer amor",
           "days": [
             "lunes",
@@ -360,7 +366,8 @@
             "viernes"
           ],
           "start": "18:00",
-          "end": "19:00"
+          "end": "19:00",
+          "production_id": "T0056"
         },
         {
           "type": "program",
@@ -389,22 +396,24 @@
           "end": "21:00"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "María Sol",
           "days": [
             "lunes"
           ],
           "start": "21:00",
-          "end": "22:00"
+          "end": "22:00",
+          "production_id": "T0057"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "Con pecado concebidas",
           "days": [
             "lunes"
           ],
           "start": "22:00",
-          "end": "23:00"
+          "end": "23:00",
+          "production_id": "T0058"
         },
         {
           "type": "program",
@@ -490,7 +499,7 @@
           "end": "18:00"
         },
         {
-          "type": "program",
+          "type": "production",
           "title": "El Árbol Azul",
           "days": [
             "lunes",
@@ -500,7 +509,8 @@
             "viernes"
           ],
           "start": "18:00",
-          "end": "19:00"
+          "end": "19:00",
+          "production_id": "T0145"
         },
         {
           "type": "program",
