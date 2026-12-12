@@ -6931,7 +6931,7 @@
                 "lunes"
               ],
               "start": "21:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "production",
@@ -6970,14 +6970,6 @@
               "end": "22:00"
             },
             {
-              "type": "production",
-              "production_id": "T0015",
-              "days": [
-                "sábado"
-              ],
-              "start": "21:00"
-            },
-            {
               "type": "program",
               "title": "Tiempo Nuevo",
               "days": [
@@ -6988,21 +6980,21 @@
             },
             {
               "type": "program",
-              "title": "Cine",
+              "title": "Especial de Alejandro Doria",
               "days": [
                 "miércoles"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "program",
-              "title": "Videomatch",
+              "title": "El Show de Videomatch",
               "days": [
                 "jueves"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -7011,7 +7003,7 @@
                 "viernes"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -7020,7 +7012,20 @@
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:59"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Beavis & Butthead",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "00:30"
             }
           ]
         },
@@ -7038,6 +7043,19 @@
                 "viernes"
               ],
               "start": "12:00",
+              "end": "12:30"
+            },
+            {
+              "type": "program",
+              "title": "Super Agente 86",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:30",
               "end": "13:00"
             },
             {
@@ -7197,7 +7215,7 @@
                 "lunes"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "production",
@@ -7215,7 +7233,7 @@
                 "miércoles"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -7224,7 +7242,7 @@
                 "jueves"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -7233,7 +7251,7 @@
                 "viernes"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "production",
@@ -7242,7 +7260,20 @@
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:59"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "En Síntesis",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "00:30"
             }
           ]
         },
@@ -7396,13 +7427,13 @@
             },
             {
               "type": "production",
-              "title": "Sin Condena",
-              "production_id": "T0063",
+              "title": "Alta Comedia",
               "days": [
                 "lunes"
               ],
               "start": "22:00",
-              "end": "23:00"
+              "end": "00:00",
+              "production_id": "T0046"
             },
             {
               "type": "program",
@@ -7415,12 +7446,12 @@
             },
             {
               "type": "program",
-              "title": "Memoria",
+              "title": "Cine",
               "days": [
                 "miércoles"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -7429,7 +7460,16 @@
                 "jueves"
               ],
               "start": "22:00",
-              "end": "23:59"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Memoria",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
             },
             {
               "type": "production",
@@ -7438,7 +7478,275 @@
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:59"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Brigada Central",
+              "days": [
+                "viernes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "El Reporter Esso",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "00:30"
+            }
+          ]
+        },
+        {
+          "channel": "América",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Mork & Mindy",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "12:30"
+            },
+            {
+              "type": "program",
+              "title": "Lazos Familiares",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:30",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "América Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "14:00"
+            },
+            {
+              "type": "program",
+              "title": "Vivir Mejor",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "14:00",
+              "end": "15:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "15:00",
+              "end": "16:30"
+            },
+            {
+              "type": "program",
+              "title": "Yo Amo a Lucy",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:30",
+              "end": "17:00"
+            },
+            {
+              "type": "program",
+              "title": "Magic en América",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "17:30"
+            },
+            {
+              "type": "program",
+              "title": "Fuera de Serie",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:30",
+              "end": "18:00"
+            },
+            {
+              "type": "program",
+              "title": "Sin Vueltas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00"
+            },
+            {
+              "type": "program",
+              "title": "El Periscopio",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "20:00"
+            },
+            {
+              "type": "program",
+              "title": "Viaje a las Estrellas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "20:00",
+              "end": "21:00"
+            },
+            {
+              "type": "program",
+              "title": "América Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "El Primero de la Semana",
+              "days": [
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Caiga quien Caiga",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Eliminatorias",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "América en Acción",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Programa Deportivo",
+              "days": [
+                "lunes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cha Cha Cha",
+              "days": [
+                "martes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Viva la Patria",
+              "days": [
+                "miércoles"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "América Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "00:30"
             }
           ]
         }
