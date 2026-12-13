@@ -944,6 +944,7 @@
 
       return Boolean(
         getHorizontalImage(item) &&
+        !belongsToCategory(item, 'no-emitidos') &&
         !isContarFiction(item) &&
           !isAcquisition(item)
       );
