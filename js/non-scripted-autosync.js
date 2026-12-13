@@ -93,12 +93,13 @@
       const items = data.items
         .filter(function (item) {
           const year = Number(item.year);
+          const lastYear = Number(item.end_year || item.year);
 
           return item.id &&
             item.horizontal_image &&
             normalizeChannel(item.channel) === channel &&
-            year >= startYear &&
-            year <= endYear;
+            year <= endYear &&
+            lastYear >= startYear;
         })
         .sort(function (a, b) {
           return Number(a.year) - Number(b.year) ||
