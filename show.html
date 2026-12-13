@@ -1857,12 +1857,13 @@
             ].includes(normalizeThemeText(item.channel))
           );
 
-        var nuevoDiseno = temaJuvenil || temaTiras || temaUnitarios || temaStreaming ||
+        var nuevoDiseno = themeIsMovie || temaJuvenil || temaTiras || temaUnitarios || temaStreaming ||
           ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12']
             .includes(detailId);
 
         $('#detail').toggleClass('show-redesign', nuevoDiseno);
         $('#detail').toggleClass('theme-juveniles', temaJuvenil);
+        $('#detail').toggleClass('theme-cinema', themeIsMovie);
         document.title = item.title + ' — Series Argentinas';
         var actors = (item.actors && item.actors.join(', ')) || '';
         var placeholderV = 'images/verticals/placeholder-280x420.svg';
@@ -2803,7 +2804,7 @@
         }
         var productoraRow = '';
         if (item.productora) {
-          productoraRow = '<dt>Productora</dt><dd>' + item.productora + '</dd>';
+          productoraRow = '<dt>Productora</dt><dd>' + escapeDetailText(Array.isArray(item.productora) ? item.productora.join(', ') : item.productora) + '</dd>';
         }
 
 
@@ -3915,7 +3916,7 @@
             + canalPrincipalRow
             + plataformaRow
             + '<dt>Género</dt><dd>' + (item.genre || '') + '</dd>')
-          + '<dt>Actores</dt><dd>' + actors + '</dd>'
+          + (themeIsMovie && !actors ? '' : '<dt>Actores</dt><dd>' + actors + '</dd>')
           + netflixMetricsRow
           + horarioRow
           + (nuevoDiseno ? '' : capitulosRow)
