@@ -1748,6 +1748,18 @@
       transform-origin: center;
     }
 
+
+    /* HULU AND STAR PLUS - DARK THEME */
+    #detail.show-redesign:not(.theme-juveniles)
+    img.canal-logo[src*="hulu-color-transparent" i],
+    #detail.show-redesign:not(.theme-juveniles)
+    img.canal-logo[src*="star-plus-white-transparent" i] {
+      background: transparent !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+      object-fit: contain;
+    }
+
 </style>
 </head>
 
@@ -2880,6 +2892,39 @@
         var airValues = uniqueStrings(toArray(item.air_channels));
         var cableValues = uniqueStrings(toArray(item.cable_channels));
         var plataformaValues = uniqueStrings(toArray(item.platforms).concat(toArray(item.platform)));
+        var plataformasHistoricas = {
+          "p2046": ["Hulu"],
+          "p2047": ["Hulu"],
+          "p2050": ["Hulu"],
+          "v204": ["Hulu"],
+          "v313": ["Hulu"],
+          "p2052": ["Hulu"],
+          "p2045": ["Hulu"],
+          "v167": ["Hulu"],
+          "v170": ["Hulu"],
+          "v197": ["Hulu"],
+          "v282": ["Hulu"],
+          "v199": ["Hulu"],
+          "v173": ["Hulu", "Star+"],
+          "v174": ["Hulu", "Star+"],
+          "v171": ["Hulu", "Star+"],
+          "v177": ["Hulu", "Star+"],
+          "v208": ["Hulu", "Star+"],
+          "v213": ["Hulu", "Star+"],
+          "v212": ["Hulu", "Star+"],
+          "v198": ["Hulu", "Star+"],
+          "v193": ["Hulu", "Star+"],
+          "v202": ["Hulu", "Star+"],
+          "v300": ["Hulu", "Star+"],
+          "v299": ["Star+"],
+        };
+        (plataformasHistoricas[detailId] || []).forEach(function (nombre) {
+          if (!plataformaValues.some(function (actual) {
+            return normalizeThemeText(actual) === normalizeThemeText(nombre);
+          })) {
+            plataformaValues.push(nombre);
+          }
+        });
         if (Array.isArray(item.unitarios_rows) &&
             item.unitarios_rows.includes('ficciones-contar') &&
             !plataformaValues.some(function (nombre) {
@@ -3243,7 +3288,7 @@
             { desde: 2007, hasta: 9999, archivo: 'hulu-color-transparent.png' }
           ],
           'star+': [
-            { desde: 2021, hasta: 2024, archivo: 'star-plus-white-transparent.png' }
+            { desde: 2021, hasta: 9999, archivo: 'star-plus-white-transparent.png' }
           ],
           'hbo max': [
             { desde: 2020, hasta: 9999, archivo: 'HBO-Max-logo-120x120.png' }
