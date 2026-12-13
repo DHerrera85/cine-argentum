@@ -3183,7 +3183,8 @@
             { desde: 2010, hasta: 9999, archivo: 'canal-13-logo-2010-present.png' }
           ],
           'canal 9': [
-            { desde: 1990, hasta: 1998, archivo: 'canal9-1990-120x120.png' },
+            { desde: 1990, hasta: 1994, archivo: 'canal9-1990-120x120.png' },
+            { desde: 1995, hasta: 1998, archivo: 'Canal_9_Argentina_1995-1998.webp' },
             { desde: 1999, hasta: 2000, archivo: 'azul-tv-logo-transparent.png' },
             { desde: 2001, hasta: 2001, archivo: 'azul-tv-2001-logo.webp' },
             { desde: 2002, hasta: 2003, archivo: 'Canal_9_Argentina_2002-2003.webp' },
@@ -3384,6 +3385,11 @@
             if (Number.isInteger(anioProduccion) && anioProduccion >= 1900) {
               anio = anioProduccion;
             }
+          }
+
+          if (clave === 'canal 9' &&
+              String(item.id).toLowerCase() === 't0045') {
+            return 'images/logos/canal9-1990-120x120.png';
           }
 
           if (anio === null) return '';
