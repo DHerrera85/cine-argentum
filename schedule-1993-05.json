@@ -308,7 +308,7 @@
         },
         {
           "type": "program",
-          "title": "El show de Xuxa",
+          "title": "El Show de Xuxa",
           "days": [
             "lunes",
             "martes",
@@ -317,7 +317,8 @@
             "viernes"
           ],
           "start": "17:00",
-          "end": "18:00"
+          "end": "18:00",
+          "image": "images/horizontals-1024x576/1993-el-show-de-xuxa-canal13-non-scripted-infantil-slide-1024x576.webp"
         },
         {
           "type": "production",
