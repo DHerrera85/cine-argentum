@@ -1655,6 +1655,99 @@
       box-shadow: none !important;
     }
 
+
+    /* REDESIGN - MOBILE GALLERY UNIFORM CARDS */
+    @media (max-width: 760px) {
+
+      #detail.show-redesign .remakes-grid,
+      #detail.show-redesign .related-grid,
+      #detail.show-redesign .temporadas-grid {
+        display: grid;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: calc((100% - 12px) / 2);
+        gap: 12px;
+        justify-content: start;
+        align-items: stretch;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        box-sizing: border-box;
+      }
+
+      #detail.show-redesign .remakes-grid > *,
+      #detail.show-redesign .related-grid > *,
+      #detail.show-redesign .temporadas-grid > * {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        scroll-snap-align: start;
+      }
+
+      #detail.show-redesign .remake-card,
+      #detail.show-redesign .temporada-card {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+      }
+
+      #detail.show-redesign .remake-card img,
+      #detail.show-redesign .temporada-card img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
+        object-fit: contain;
+      }
+
+      #detail.show-redesign .remakes-grid::-webkit-scrollbar,
+      #detail.show-redesign .related-grid::-webkit-scrollbar,
+      #detail.show-redesign .temporadas-grid::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+
+    /* DISNEY PLUS, EL TRECE AND STAR CHANNEL - DARK THEME */
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="disney" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="canal-13" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="canal13" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="trece" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="Star_Channel" i] {
+      background: transparent !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+    }
+
+
+    /* STAR CHANNEL - WHITE LETTERS DARK THEME */
+    #detail.show-redesign:not(.theme-juveniles)
+    img.canal-logo[src*="Star_Channel_2023.webp"] {
+      content: url("images/logos/Star_Channel_2023_white.webp");
+      background: transparent !important;
+    }
+
+
+    /* SHORTA - DARK THEME TRANSPARENT */
+    #detail.show-redesign:not(.theme-juveniles)
+    img.canal-logo[src*="shorta-logo" i] {
+      background: transparent !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+      object-fit: contain;
+    }
+
+
+    /* SHORTA - LOGO SIZE */
+    #detail.show-redesign img.canal-logo[src*="shorta-logo" i] {
+      transform: scale(1.4);
+      transform-origin: center;
+    }
+
 </style>
 </head>
 
@@ -1736,7 +1829,23 @@
             )
           );
 
-        var nuevoDiseno = temaJuvenil || temaTiras || temaUnitarios ||
+        var temaStreaming = !themeIsMovie &&
+          !temaJuvenil &&
+          !temaTiras &&
+          !temaUnitarios && (
+            Boolean(item.streaming_row) ||
+            Boolean(item.platform) ||
+            (Array.isArray(item.platforms) &&
+              item.platforms.length > 0) ||
+            [
+              'netflix', 'disney+', 'prime video',
+              'hbo max', 'max', 'flow', 'paramount+',
+              'shorta', 'reelshort', 'streaming',
+              'contar', 'cont.ar', 'star+'
+            ].includes(normalizeThemeText(item.channel))
+          );
+
+        var nuevoDiseno = temaJuvenil || temaTiras || temaUnitarios || temaStreaming ||
           ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12']
             .includes(detailId);
 
@@ -3102,7 +3211,7 @@
             { desde: 1990, hasta: 9999, archivo: 'sonychannel-logo.png' }
           ],
           'star channel': [
-            { desde: 2023, hasta: 9999, archivo: 'Star_Channel_2023.webp' }
+            { desde: 2022, hasta: 9999, archivo: 'Star_Channel_2023.webp' }
           ],
           'disney xd': [
             { desde: 2009, hasta: 2022, archivo: 'disney-xd-logo.png' }
@@ -3112,6 +3221,9 @@
           ],
 
           // Plataformas de streaming.
+          'shorta': [
+            { desde: 1900, hasta: 9999, archivo: 'shorta-logo-transparent.webp' }
+          ],
           'contar': [
             { desde: 1900, hasta: 9999, archivo: 'contar-logo-negro-transparent.webp' }
           ],
