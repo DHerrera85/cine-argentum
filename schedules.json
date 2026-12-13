@@ -10032,6 +10032,1206 @@
       ]
     },
     {
+      "id": "schedule-1997-12",
+      "year": 1997,
+      "month": 12,
+      "label": "Diciembre 1997",
+      "country": "Argentina",
+      "channels": [
+        {
+          "channel": "Telefe",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Mac Gyver",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "11:00",
+              "end": "12:00"
+            },
+            {
+              "type": "program",
+              "title": "Telefe Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "María Mercedes",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "14:00"
+            },
+            {
+              "type": "program",
+              "title": "Mi Cuñado (repetición)",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "14:00",
+              "end": "15:00",
+              "production_id": "T0009",
+              "image": "images/horizontals-1024x576/1992-micunado-telefe-poster1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "La Niñera",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "15:00",
+              "end": "16:00"
+            },
+            {
+              "type": "production",
+              "title": "Amor Sagrado",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:00",
+              "end": "17:00",
+              "production_id": "T0031",
+              "image": "images/verticals/1997-amorsagrado-poster-telefe280x420.webp"
+            },
+            {
+              "type": "production",
+              "title": "Cebollitas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "18:00",
+              "production_id": "T0029",
+              "image": "images/horizontals-1024x576/1997-cebollitas-telefe-poster1024x570.webp"
+            },
+            {
+              "type": "production",
+              "title": "Chiquititas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00",
+              "production_id": "T0021",
+              "image": "images/verticals/1997-chiquititas-poster280x420.webp"
+            },
+            {
+              "type": "program",
+              "title": "Telefe Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "20:00"
+            },
+            {
+              "type": "program",
+              "title": "Susana Giménez",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "20:00",
+              "end": "21:00",
+              "image": "images/horizontals-1024x576/1992-1997-hola-susana-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "El Show de Videomatch",
+              "days": [
+                "lunes"
+              ],
+              "start": "21:00",
+              "end": "00:00"
+            },
+            {
+              "type": "production",
+              "title": "Milady, la historia continúa",
+              "days": [
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0032",
+              "image": "images/verticals/1997-milady-lahistoriacontinua-telefe-poster280x420.webp"
+            },
+            {
+              "type": "production",
+              "title": "El Signo",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:00",
+              "production_id": "T0027",
+              "image": "images/verticals/1997-elsigno-poster-telefe280x420.webp"
+            },
+            {
+              "type": "program",
+              "title": "El Equipo de Primera",
+              "days": [
+                "martes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "El Show de Videomatch",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine Fantástico",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Duro de Acostar",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00"
+            }
+          ]
+        },
+        {
+          "channel": "Canal 13",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Caramelito en Barra",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "11:30",
+              "end": "12:00"
+            },
+            {
+              "type": "program",
+              "title": "Síntesis del Mediodía",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "12:30"
+            },
+            {
+              "type": "program",
+              "title": "Karlos Arguiñano en tu Cocina",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:30",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "Fórum, la Corte del Pueblo",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "14:00"
+            },
+            {
+              "type": "production",
+              "title": "Como Pan Caliente",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "14:00",
+              "end": "15:00",
+              "production_id": "T0126",
+              "image": "images/verticals/1996-comopancaliente-canal13-poster280x420.webp"
+            },
+            {
+              "type": "production",
+              "title": "De Corazón",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "15:00",
+              "end": "16:00",
+              "production_id": "T0128",
+              "image": "images/verticals/1996-decorazon-canal13-poster280x420.webp"
+            },
+            {
+              "type": "program",
+              "title": "Causa Común",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:00",
+              "end": "17:00"
+            },
+            {
+              "type": "program",
+              "title": "La Banda del Golden Rocket (repetición)",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "18:00",
+              "production_id": "T0093",
+              "image": "images/horizontals-1024x576/1991-labandadelgoldenrocket-canal13-1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "Beverly Hills 902010",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00"
+            },
+            {
+              "type": "program",
+              "title": "Las Juanas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "20:00"
+            },
+            {
+              "type": "program",
+              "title": "Telenoche",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "20:00",
+              "end": "21:00"
+            },
+            {
+              "type": "program",
+              "title": "La Aventura del Hombre",
+              "days": [
+                "lunes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "production",
+              "title": "Carola Casini",
+              "days": [
+                "martes"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0129",
+              "image": "images/verticals/1997-carolacasini-canal13-poster280x420.webp"
+            },
+            {
+              "type": "production",
+              "title": "Socios y Más",
+              "days": [
+                "miércoles"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0132",
+              "image": "images/verticals/1997-sociosymas-canal13-poster280x420.webp"
+            },
+            {
+              "type": "program",
+              "title": "Rodolfo Rojas DT",
+              "days": [
+                "jueves"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "Doctora Quinn",
+              "days": [
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "El Mundo del Espectáculo",
+              "days": [
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Perdona Nuestros Pecados",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "production",
+              "title": "Verdad Consecuencia",
+              "days": [
+                "martes"
+              ],
+              "start": "23:00",
+              "end": "00:00",
+              "production_id": "T0127",
+              "image": "images/horizontals-1024x576/1996-verdadconsecuencia-canal13-poster1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "La Noche Top",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Cine",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Clásicos del Humor Nacional",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "En Síntesis",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00"
+            }
+          ]
+        },
+        {
+          "channel": "Canal 9",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Utilísima",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "11:00",
+              "end": "12:00",
+              "image": "images/horizontals-1024x576/1997-utilisima-canal9-non-scripted-magazine-slide-1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "24 Horas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "12:30"
+            },
+            {
+              "type": "program",
+              "title": "Spin City",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:30",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "Almorzando con Mirtha Legrand",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "14:30"
+            },
+            {
+              "type": "program",
+              "title": "Indiscreciones",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "14:30",
+              "end": "16:00",
+              "image": "images/horizontals-1024x576/1995-1997-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "Hablemos Claro",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:00",
+              "end": "17:00"
+            },
+            {
+              "type": "program",
+              "title": "C.N.L. (Lo que se viene)",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "type": "production",
+              "title": "Los Hermanos Pérez Conde",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00",
+              "production_id": "T0080",
+              "image": "images/verticals/1997-loshermanosperezconde-canal9-poster280x420.webp"
+            },
+            {
+              "type": "production",
+              "title": "Aprender a Vivir",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "20:00",
+              "production_id": "T0081",
+              "image": "images/verticals/1997-aprenderavivir-canal9-280x420.webp"
+            },
+            {
+              "type": "program",
+              "title": "24 Horas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "20:00",
+              "end": "21:00"
+            },
+            {
+              "type": "production",
+              "title": "Ricos y Famosos",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00",
+              "production_id": "T0077",
+              "image": "images/horizontals-1024x576/1997-ricos-y-famosos-canal9-poster1024x576.webp"
+            },
+            {
+              "type": "program",
+              "title": "Dos en la Noticia",
+              "days": [
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Memoria",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Ciudad Prohibida",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Secretos de Familia",
+              "days": [
+                "miércoles"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Hora Clave",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Gasalla en Libertad",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Te Juego lo que Quieras",
+              "days": [
+                "viernes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "El Reporter Esso",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "00:30"
+            },
+            {
+              "type": "program",
+              "title": "Lo Mejor de Jaime Bayly",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:30",
+              "end": "01:00"
+            }
+          ]
+        },
+        {
+          "channel": "América",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Impacto a las 7",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "07:00",
+              "end": "09:00"
+            },
+            {
+              "type": "program",
+              "title": "Movete con Georgina",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "09:00",
+              "end": "12:00"
+            },
+            {
+              "type": "program",
+              "title": "América Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "Mediodías con Mauro",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "15:00"
+            },
+            {
+              "type": "program",
+              "title": "Sin Vueltas",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "15:00",
+              "end": "16:00"
+            },
+            {
+              "type": "program",
+              "title": "Frente a Frente",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:00",
+              "end": "17:00"
+            },
+            {
+              "type": "program",
+              "title": "Amor y Moria",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "type": "program",
+              "title": "Gente que Busca Gente",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00"
+            },
+            {
+              "type": "program",
+              "title": "América Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "20:00"
+            },
+            {
+              "type": "program",
+              "title": "Fenómeno Real",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "20:00",
+              "end": "21:00"
+            },
+            {
+              "type": "program",
+              "title": "América Noticias",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "22:00"
+            },
+            {
+              "type": "program",
+              "title": "Tiempo Nuevo",
+              "days": [
+                "lunes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Palo y Palo",
+              "days": [
+                "lunes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Caiga quien Caiga",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:30"
+            },
+            {
+              "type": "program",
+              "title": "El Rayo",
+              "days": [
+                "martes"
+              ],
+              "start": "23:30",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Locas por Ellos",
+              "days": [
+                "miércoles"
+              ],
+              "start": "22:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "CinePasión",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "23:30"
+            },
+            {
+              "type": "program",
+              "title": "El Abogado del Diablo",
+              "days": [
+                "jueves"
+              ],
+              "start": "23:30",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "La Biblia y el Calefón",
+              "days": [
+                "viernes"
+              ],
+              "start": "22:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Las Patas de la Mentira",
+              "days": [
+                "viernes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Atorrantes",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00"
+            }
+          ]
+        },
+        {
+          "channel": "ATC",
+          "entries": [
+            {
+              "type": "program",
+              "title": "Las 3 Marías",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "12:00",
+              "end": "13:00"
+            },
+            {
+              "type": "program",
+              "title": "Rumores en el Espectáculo",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "13:00",
+              "end": "14:00"
+            },
+            {
+              "type": "program",
+              "title": "Abriendo el Juego",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "14:00",
+              "end": "15:00"
+            },
+            {
+              "type": "program",
+              "title": "Buenas Tardes, Salud",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "15:00",
+              "end": "16:00"
+            },
+            {
+              "type": "program",
+              "title": "Dale Lita",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:00",
+              "end": "16:30"
+            },
+            {
+              "type": "program",
+              "title": "Vivir Mejor",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "16:30",
+              "end": "17:00"
+            },
+            {
+              "type": "program",
+              "title": "Haciendo Escuela",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "type": "program",
+              "title": "Taller Arte",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "18:00",
+              "end": "19:00"
+            },
+            {
+              "type": "program",
+              "title": "La Red Deportiva TV",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "19:00",
+              "end": "20:00"
+            },
+            {
+              "type": "program",
+              "title": "Telegaceta",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "20:00",
+              "end": "21:00"
+            },
+            {
+              "type": "program",
+              "title": "Días de Cine",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "viernes"
+              ],
+              "start": "21:00",
+              "end": "23:00"
+            },
+            {
+              "type": "program",
+              "title": "Días de Cine",
+              "days": [
+                "jueves"
+              ],
+              "start": "21:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Los Espectaculares de la BBC",
+              "days": [
+                "lunes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Primero lo Nuestro",
+              "days": [
+                "martes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Contragolpe",
+              "days": [
+                "miércoles"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Caloi en su Tinta",
+              "days": [
+                "viernes"
+              ],
+              "start": "23:00",
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Telegaceta",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "schedule-1999-04",
       "year": 1999,
       "month": 4,

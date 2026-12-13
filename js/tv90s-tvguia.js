@@ -184,6 +184,13 @@
       'América': 'america-2-1993-logo.webp',
       'ATC': 'ATC_logo_120x120_transparente.png'
     },
+    'schedule-1997-12': {
+      'Telefe': 'telefe-1990-120x120.png',
+      'Canal 13': 'canal13-1990-120x120.png',
+      'Canal 9': 'Canal_9_Argentina_1995-1998.webp',
+      'América': 'america-2-1993-logo.webp',
+      'ATC': 'ATC_logo_120x120_transparente.png'
+    },
     'schedule-1999-04': {
       'Telefe': 'telefe-1999-logo.webp',
       'Canal 13': 'canal13-1990-120x120.png',
@@ -674,6 +681,28 @@
           (a, b) => rank1997(a) - rank1997(b)
         );
       }
+    }
+
+
+    /* tvguia-fiction-priority-1997-12-v1 */
+    if (currentPeriod.id === 'schedule-1997-12') {
+      function rankDecember1997(card) {
+        const entry = card.entry || {};
+
+        const hasImage =
+          entry.image ||
+          productionImages.get(entry.production_id) ||
+          productionFallbackImages.get(entry.production_id);
+
+        if (entry.production_id && hasImage) return 0;
+        if (entry.production_id) return 1;
+        if (hasImage) return 2;
+        return 3;
+      }
+
+      cards.sort(
+        (a, b) => rankDecember1997(a) - rankDecember1997(b)
+      );
     }
 
     cards.forEach(({ channel, entry }) => {
