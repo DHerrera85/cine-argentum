@@ -141,7 +141,8 @@
                 "viernes"
               ],
               "start": "20:00",
-              "end": "21:00"
+              "end": "21:00",
+              "image": "images/horizontals-1024x576/1992-1993-el-mundo-de-disney-telefe-non-scripted-infantil-slide-1024x576.webp"
             },
             {
               "type": "production",
@@ -151,7 +152,8 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0001"},
+              "production_id": "T0001"
+            },
             {
               "type": "production",
               "title": "Brigada Cola",
@@ -160,7 +162,8 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0007"},
+              "production_id": "T0007"
+            },
             {
               "type": "production",
               "title": "El Gordo y el Flaco",
@@ -179,7 +182,8 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0004"},
+              "production_id": "T0004"
+            },
             {
               "type": "program",
               "title": "Los Simpsons",
@@ -378,7 +382,8 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0093"},
+              "production_id": "T0093"
+            },
             {
               "type": "program",
               "title": "McGyver",
@@ -405,7 +410,8 @@
               ],
               "start": "21:00",
               "end": "22:00",
-              "production_id": "T0096"},
+              "production_id": "T0096"
+            },
             {
               "type": "program",
               "title": "Cine",
@@ -572,7 +578,8 @@
               ],
               "start": "18:00",
               "end": "19:00",
-              "production_id": "T0055"},
+              "production_id": "T0055"
+            },
             {
               "type": "production",
               "title": "Flavia, Corazón de Tiza",
@@ -585,7 +592,8 @@
               ],
               "start": "19:00",
               "end": "20:00",
-              "production_id": "T0054"},
+              "production_id": "T0054"
+            },
             {
               "type": "program",
               "title": "Nuevediario",
@@ -1944,7 +1952,7 @@
             },
             {
               "type": "program",
-              "title": "El mundo de Disney",
+              "title": "El Mundo de Disney",
               "days": [
                 "lunes",
                 "martes",
@@ -1953,7 +1961,8 @@
                 "viernes"
               ],
               "start": "17:00",
-              "end": "18:00"
+              "end": "18:00",
+              "image": "images/horizontals-1024x576/1992-1993-el-mundo-de-disney-telefe-non-scripted-infantil-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2882,7 +2891,8 @@
                 "viernes"
               ],
               "start": "17:00",
-              "end": "18:00"
+              "end": "18:00",
+              "image": "images/horizontals-1024x576/1992-1993-el-mundo-de-disney-telefe-non-scripted-infantil-slide-1024x576.webp"
             },
             {
               "type": "program",
