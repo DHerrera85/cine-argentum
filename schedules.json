@@ -21,7 +21,8 @@
                 "viernes"
               ],
               "start": "00:00",
-              "end": "00:30"
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -2120,7 +2121,8 @@
                 "viernes"
               ],
               "start": "00:00",
-              "end": "00:30"
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             }
           ]
         },
@@ -3051,7 +3053,8 @@
                 "viernes"
               ],
               "start": "00:00",
-              "end": "00:30"
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             }
           ]
         },
@@ -4089,6 +4092,20 @@
               "end": "00:00",
               "title": "Tiempo Nuevo",
               "type": "program"
+            },
+            {
+              "type": "program",
+              "title": "Videomatch",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             }
           ]
         },
@@ -4781,6 +4798,20 @@
               "end": "00:00",
               "title": "Tiempo Nuevo",
               "type": "program"
+            },
+            {
+              "type": "program",
+              "title": "Videomatch",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             }
           ]
         },
@@ -5467,6 +5498,20 @@
               ],
               "start": "22:00",
               "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Videomatch",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             }
           ]
         },
@@ -6231,7 +6276,7 @@
                 "viernes"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6240,7 +6285,7 @@
                 "martes"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6249,7 +6294,21 @@
                 "jueves"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "Videomatch",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00",
+              "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
             }
           ]
         },
@@ -6434,7 +6493,7 @@
                 "jueves"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6453,7 +6512,7 @@
                 "viernes"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6462,7 +6521,20 @@
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:30"
+              "end": "00:00"
+            },
+            {
+              "type": "program",
+              "title": "En Síntesis",
+              "days": [
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes"
+              ],
+              "start": "00:00",
+              "end": "01:00"
             }
           ]
         },
@@ -6610,7 +6682,7 @@
                 "lunes"
               ],
               "start": "22:00",
-              "end": "23:30",
+              "end": "00:00",
               "production_id": "T0063"
             },
             {
@@ -6629,7 +6701,7 @@
                 "miércoles"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6638,7 +6710,7 @@
                 "jueves"
               ],
               "start": "22:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6647,7 +6719,7 @@
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:30",
+              "end": "00:00",
               "production_id": "T0069"
             }
           ]
@@ -6805,7 +6877,7 @@
                 "martes"
               ],
               "start": "23:00",
-              "end": "23:30"
+              "end": "00:00"
             },
             {
               "type": "program",
@@ -6814,7 +6886,7 @@
                 "miércoles"
               ],
               "start": "23:00",
-              "end": "23:30"
+              "end": "00:00"
             }
           ]
         }

@@ -191,6 +191,20 @@
           ],
           "start": "22:00",
           "end": "00:00"
+        },
+        {
+          "type": "program",
+          "title": "Videomatch",
+          "days": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes"
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
         }
       ]
     },

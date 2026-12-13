@@ -323,6 +323,18 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1993-el-show-de-xuxa-canal13-non-scripted-infantil-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1993-el-show-de-xuxa-canal13-non-scripted-infantil-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0028",
+      "title": "Videomatch",
+      "year": "1989",
+      "end_year": "1995",
+      "channel": "Telefe",
+      "genre": "Humor",
+      "subtitle": "Humor",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
     }
   ]
 }
