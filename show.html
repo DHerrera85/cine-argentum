@@ -1520,7 +1520,7 @@
 
     /* HISTORIC CANAL 9 LIBERTAD - DARK THEME */
     #detail.show-redesign:not(.theme-juveniles) .canal-logo[src$="canal9-1990-120x120.png"] {
-      background: #a5a9b0 !important;
+      background: transparent !important;
       width: 64px;
       height: 54px;
       padding: 0; box-sizing: border-box; width: 74px; height: 60px;
@@ -1857,7 +1857,17 @@
             ].includes(normalizeThemeText(item.channel))
           );
 
-        var nuevoDiseno = themeIsMovie || temaJuvenil || temaTiras || temaUnitarios || temaStreaming ||
+        var temaEspecial = [
+          't0003', 't0043', 't0044', 't0098',
+          't0109', 't0110', 't0112', 't0121',
+          't0122', 't0127', 't0129', 't0131',
+          't0133', 't0134', 't0138', 't0142',
+          't0143', 't0149', 't0157', 't0046',
+          't0052', 't0087', 't0063', 't0069',
+          't0076', 't0008',
+        ].includes(detailId);
+
+        var nuevoDiseno = temaEspecial || themeIsMovie || temaJuvenil || temaTiras || temaUnitarios || temaStreaming ||
           ['t0013', 't0055', 't0094', 'v91', 'v293', 'v12']
             .includes(detailId);
 
