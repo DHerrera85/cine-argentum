@@ -177,6 +177,13 @@
       'Canal 9': 'Canal_9_Argentina_1995-1998.webp',
       'América': 'america-2-1993-logo.webp'
     },
+    'schedule-1997-05': {
+      'Telefe': 'telefe-1990-120x120.png',
+      'Canal 13': 'canal13-1990-120x120.png',
+      'Canal 9': 'Canal_9_Argentina_1995-1998.webp',
+      'América': 'america-2-1993-logo.webp',
+      'ATC': 'ATC_logo_120x120_transparente.png'
+    },
     'schedule-1999-04': {
       'Telefe': 'telefe-1999-logo.webp',
       'Canal 13': 'canal13-1990-120x120.png',
@@ -588,6 +595,84 @@
           return (ra < 0 ? priority.length : ra) -
                  (rb < 0 ? priority.length : rb);
         });
+      }
+    }
+
+
+    /* tvguia-fiction-priority-1997-05-v1 */
+    if (currentPeriod.id === 'schedule-1997-05') {
+
+      const weekdays = [
+        'lunes', 'martes', 'mi\u00e9rcoles',
+        'jueves', 'viernes'
+      ];
+
+      if (weekdays.includes(day)) {
+
+        let order = [];
+
+        // 14hs: Como Pan Caliente, Adivina Adivinador
+        if (now >= 14 * 60 && now < 15 * 60) {
+          order = ['Canal 13', 'Telefe'];
+        }
+
+        // 15hs: De Corazon, La Ninera / Loco por Ti
+        else if (now >= 15 * 60 && now < 16 * 60) {
+          order = ['Canal 13', 'Telefe'];
+        }
+
+        // 16hs: Causa Comun, Hablemos Claro, Luz Clarita
+        else if (now >= 16 * 60 && now < 17 * 60) {
+          order = ['Canal 13', 'Canal 9', 'Telefe'];
+        }
+
+        // 17hs: Cebollitas, De la Nuca
+        else if (now >= 17 * 60 && now < 18 * 60) {
+          order = ['Telefe', 'Canal 9'];
+        }
+
+        // 18hs: Chiquititas, 90-60-90, Gente que Busca Gente
+        else if (now >= 18 * 60 && now < 19 * 60) {
+          order = ['Telefe', 'Canal 9', 'Am\u00e9rica'];
+        }
+
+        // 19hs: Hombre de Mar, Herederos, Telefe Noticias
+        else if (now >= 19 * 60 && now < 20 * 60) {
+          order = ['Canal 13', 'Canal 9', 'Telefe'];
+        }
+
+        // Martes, miercoles y jueves a las 21hs
+        else if (
+          now >= 21 * 60 && now < 22 * 60 &&
+          ['martes', 'mi\u00e9rcoles', 'jueves'].includes(day)
+        ) {
+          order = ['Telefe', 'Canal 13', 'Canal 9'];
+        }
+
+        function rank1997(card) {
+
+          const index = order.indexOf(card.channel.channel);
+
+          if (index !== -1) {
+            return index;
+          }
+
+          const entry = card.entry || {};
+
+          const hasFictionImage =
+            entry.production_id &&
+            (
+              entry.image ||
+              productionImages.get(entry.production_id) ||
+              productionFallbackImages.get(entry.production_id)
+            );
+
+          return hasFictionImage ? 100 : 101;
+        }
+
+        cards.sort(
+          (a, b) => rank1997(a) - rank1997(b)
+        );
       }
     }
 
