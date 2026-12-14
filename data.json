@@ -338,7 +338,10 @@
       "viewers": 73384,
       "producer": "MyS Producción, Cindy Teperman, Telefe, Non Stop, Buena Vista Distribution",
       "director": "Nicolás Gil Lavedra",
-      "release_date": "2018-01-18"
+      "release_date": "2018-01-18",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Parking",
@@ -360,7 +363,10 @@
       "viewers": 0,
       "producer": "Disney+, Bourke Films, La Productora Films",
       "director": "Agustín Rolandelli",
-      "release_date": "17/10/2025"
+      "release_date": "17/10/2025",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "El Duelo",
@@ -380,7 +386,10 @@
       "viewers": 16429,
       "producer": "Bourke Films, Star Distribution",
       "director": "Augusto Tejada",
-      "release_date": "12/10/2023"
+      "release_date": "12/10/2023",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Plata quemada",
@@ -1810,7 +1819,10 @@
       "viewers": 116700,
       "producer": "Buena Vista International, Gloriamundi Producciones, The Walt Disney Company Argentina",
       "release_date": "2/6/2016",
-      "director": "Juan Pablo Buscarini"
+      "director": "Juan Pablo Buscarini",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Cien años de perdón",
@@ -2053,7 +2065,10 @@
         "national_rank": 2,
         "overall_rank": 13,
         "updated_at": "2026-10-31"
-      }
+      },
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Perdida",
@@ -2587,7 +2602,10 @@
       "viewers": 1656,
       "producer": "Crep Films, Lahaye Media",
       "release_date": "9/9/2021",
-      "director": "Mariano Cattaneo"
+      "director": "Mariano Cattaneo",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "La Noche Mágica",
@@ -2715,7 +2733,10 @@
       },
       "producer": "Pampa Films, Gloriamundi Producciones, Star Distribution",
       "release_date": "8/9/2022",
-      "director": "Marcos Carnevale"
+      "director": "Marcos Carnevale",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "30 Noches con mi Ex",
@@ -2743,7 +2764,10 @@
       },
       "producer": "Patagonik, Star Distribution",
       "release_date": "11/8/2022",
-      "director": "Adrián Suar"
+      "director": "Adrián Suar",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Blondi",
@@ -2976,7 +3000,10 @@
       },
       "producer": "Pampa Films, Star Distribution",
       "release_date": "8/8/2024",
-      "director": "Valeria Bertuccelli"
+      "director": "Valeria Bertuccelli",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Gigantes",
@@ -3444,7 +3471,10 @@
       },
       "producer": "Pampa Films",
       "release_date": "14/08/2025",
-      "director": "Mariano Cohn, Gastón Duprat"
+      "director": "Mariano Cohn, Gastón Duprat",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Kóblic",
@@ -4244,7 +4274,10 @@
       },
       "producer": "Star Distribution",
       "release_date": "17/04/2025",
-      "director": "Adrián Suar"
+      "director": "Adrián Suar",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "High School Musical: El Desafío",
@@ -4266,7 +4299,10 @@
       "viewers": 477125,
       "producer": "Patagonik Film Group, Buena Vista International, Artear",
       "release_date": "17/07/2008",
-      "director": "Jorge Nisco"
+      "director": "Jorge Nisco",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "El Novio de Mamá",
@@ -4296,7 +4332,10 @@
       },
       "producer": "Star Distribution",
       "release_date": "17/07/2025",
-      "director": "Nicolás Silbert, Leandro Mark"
+      "director": "Nicolás Silbert, Leandro Mark",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Tesis sobre un homicidio",
@@ -4967,7 +5006,10 @@
       },
       "producer": "Pampa Films, Star Distribution, Gloriamundi Producciones",
       "release_date": "19/9/2024",
-      "director": "Mariana Wainstein"
+      "director": "Mariana Wainstein",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Luna de Avellaneda",
@@ -5850,7 +5892,10 @@
       },
       "producer": "Caramel Films",
       "release_date": "26/09/2024",
-      "director": "Luis Ortega"
+      "director": "Luis Ortega",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Peter Capusoto y sus 3 dimensiones",
@@ -6212,7 +6257,10 @@
       },
       "producer": "Patagonik",
       "release_date": "27/9/2018",
-      "director": "Juan Vera"
+      "director": "Juan Vera",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "Hermanas",
@@ -6312,7 +6360,10 @@
       "viewers": 6451,
       "producer": "Lahaye Media, Buen Destino Films Star Distribution",
       "release_date": "28/09/2023",
-      "director": "Nicolás Tuozzo"
+      "director": "Nicolás Tuozzo",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "title": "No Sos Vos, Soy Yo",
@@ -7287,7 +7338,10 @@
       "producer": "Content Studios, Pampa Films, Star Distribution",
       "director": "Sebastián Schindel",
       "release_date": "9/1/2025",
-      "subtitle": "Policial"
+      "subtitle": "Policial",
+      "platforms": [
+        "Disney+"
+      ]
     },
     {
       "id": "P2028",
@@ -7777,7 +7831,13 @@
       "producer": "Buena Vista International",
       "director": "Adrián Suar",
       "release_date": "13/08/2026",
-      "subtitle": "Romance"
+      "subtitle": "Romance",
+      "platforms": [
+        "Disney+"
+      ],
+      "platform_release_dates": {
+        "Disney+": "08/01/2027"
+      }
     },
     {
       "id": "V309",
@@ -11275,7 +11335,13 @@
       "producer": "Buena Vista International, Pampa Films, Zeppelin Studios",
       "director": "Lucía Puenzo",
       "release_date": "03/09/2026",
-      "subtitle": "Policial"
+      "subtitle": "Policial",
+      "platforms": [
+        "Disney+"
+      ],
+      "platform_release_dates": {
+        "Disney+": "23/12/2026"
+      }
     },
     {
       "id": "P2054",

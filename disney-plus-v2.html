@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Series de Disney+ - Cine Argentum</title>
+  <title>Series y Películas de Disney+ - Cine Argentum</title>
   <link rel="stylesheet" href="css/style.css?v=2.0">
   <link rel="stylesheet" href="css/lightslider.css?v=2.0">
   <link rel="stylesheet" href="css/disney-plus.css?v=20261021-b7">
@@ -19,7 +19,7 @@
         <div class="actor-badge"><img class="disney-logo" src="images/logos/disney+-logo-120x120.png" alt="Disney+">
         </div>
         <div class="actor-info">
-          <h1>Series de Disney+</h1>
+          <h1>Series y Películas de Disney+</h1>
           <p id="actor-movie-count">Cargando series...</p>
         </div>
       </header>
@@ -82,6 +82,30 @@
 
       </section>
 
+
+      <!-- Disney+ movies -->
+      <section class="disney-section"
+        id="disney-upcoming-movies" hidden>
+        <h2 class="disney-section-title">
+          Próximamente en Disney+ &mdash; Películas
+        </h2>
+        <p class="disney-section-sub"
+          id="disney-upcoming-movies-list-count"></p>
+        <div class="actor-movies-grid disney-tv-grid"
+          id="disney-upcoming-movies-list"></div>
+      </section>
+
+      <section class="disney-section"
+        id="disney-available-movies" hidden>
+        <h2 class="disney-section-title">
+          Películas disponibles en Disney+
+        </h2>
+        <p class="disney-section-sub"
+          id="disney-available-movies-list-count"></p>
+        <div class="actor-movies-grid disney-tv-grid"
+          id="disney-available-movies-list"></div>
+      </section>
+
     </main>
   </div>
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
@@ -89,6 +113,7 @@
   <script src="js/script.js?v=20260219-1"></script>
   <script src="js/disney-plus-catalog.js?v=20261012-b3"></script>
   <script src="js/disney-plus-b2.js?v=20261012-b3"></script>
+  <script src="js/disney-plus-movies.js?v=20261214-1"></script>
 </body>
 
 </html>
