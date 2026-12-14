@@ -41,11 +41,11 @@
       "genre": "Comedia",
       "actors": [
         "Tomás Limansky",
-        "Sofi Morandi",
-        "Flor Jazmín",
+        "Sofía Morandi",
+        "Flor Jazmín Peña",
         "Lautaro Bakir",
         "Barbarroja",
-        "Cami Peralta",
+        "Camila Peralta",
         "Tatu Glikman",
         "Caro Domenech",
         "Ana Devin",
@@ -54,7 +54,8 @@
         "Gustavo Bonfigli"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/2026-siete-citas-flow-personal-poster280x420.webp",
+      "image": "images/verticals/2026-7-citas-personal-flow-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2026-7-citas-personal-flow-slide1024x576.webp",
       "subtitle": "Comedia",
       "release_date": "17/12/2026",
       "capitulos": 10,
@@ -71,8 +72,8 @@
       "sinopsis": "Alina, una reconocida adivina que nunca ha fallado una predicción, le anuncia a Nico, un escéptico dueño de un bar, que conocerá a siete mujeres en siete días y que una de ellas será la más importante de su vida. Sus amigos organizan una maratón de citas, pero cuando la profecía se vuelve viral, el futuro profesional de Alina comienza a depender de su cumplimiento.",
       "fuentes": [
         {
-          "nombre": "TodoTV News",
-          "url": "https://www.todotvnews.com/flow-anuncia-el-estreno-de-su-nueva-serie-corta-original-7-citas/",
+          "nombre": "Personal",
+          "url": "https://institucional.personal.com.ar/prensa/noticias/nota/null/1102",
           "tipo": "Anuncio de estreno"
         }
       ]
