@@ -70,13 +70,8 @@
       "produccion_general": "Pol Fernández",
       "produccion_ejecutiva": "Rafa de las Carreras",
       "sinopsis": "Alina, una reconocida adivina que nunca ha fallado una predicción, le anuncia a Nico, un escéptico dueño de un bar, que conocerá a siete mujeres en siete días y que una de ellas será la más importante de su vida. Sus amigos organizan una maratón de citas, pero cuando la profecía se vuelve viral, el futuro profesional de Alina comienza a depender de su cumplimiento.",
-      "fuentes": [
-        {
-          "nombre": "Personal",
-          "url": "https://institucional.personal.com.ar/prensa/noticias/nota/null/1102",
-          "tipo": "Anuncio de estreno"
-        }
-      ]
+      "fuente": "Personal — Anuncio de estreno",
+      "fuente_url": "https://institucional.personal.com.ar/prensa/noticias/nota/null/1102"
     },
     {
       "id": "V285",
