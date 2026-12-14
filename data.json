@@ -30,6 +30,54 @@
   },
   "items": [
     {
+      "id": "V363",
+      "title": "7 Citas",
+      "type": "serie",
+      "year": "2026",
+      "channel": "Flow",
+      "platforms": [
+        "Flow"
+      ],
+      "genre": "Comedia",
+      "actors": [
+        "Tomás Limansky",
+        "Sofi Morandi",
+        "Flor Jazmín",
+        "Lautaro Bakir",
+        "Barbarroja",
+        "Cami Peralta",
+        "Tatu Glikman",
+        "Caro Domenech",
+        "Ana Devin",
+        "Martu Morales",
+        "Rodrigo Jara",
+        "Gustavo Bonfigli"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2026-siete-citas-flow-personal-poster280x420.webp",
+      "subtitle": "Comedia",
+      "release_date": "17/12/2026",
+      "capitulos": 10,
+      "tipo_emision": "Serie",
+      "duracion": "10 minutos",
+      "productora": "Naiz Films",
+      "director": [
+        "Pol Fernández",
+        "Maximiliano Rodríguez Michea"
+      ],
+      "guion": "Maximiliano Rodríguez Michea",
+      "produccion_general": "Pol Fernández",
+      "produccion_ejecutiva": "Rafa de las Carreras",
+      "sinopsis": "Alina, una reconocida adivina que nunca ha fallado una predicción, le anuncia a Nico, un escéptico dueño de un bar, que conocerá a siete mujeres en siete días y que una de ellas será la más importante de su vida. Sus amigos organizan una maratón de citas, pero cuando la profecía se vuelve viral, el futuro profesional de Alina comienza a depender de su cumplimiento.",
+      "fuentes": [
+        {
+          "nombre": "TodoTV News",
+          "url": "https://www.todotvnews.com/flow-anuncia-el-estreno-de-su-nueva-serie-corta-original-7-citas/",
+          "tipo": "Anuncio de estreno"
+        }
+      ]
+    },
+    {
       "id": "V285",
       "title": "Verano del '98 - Tercera Temporada",
       "year": "2000",
