@@ -346,6 +346,29 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/2024-survivor-expedicion-robinson-telefe-disneyplus-non-scripted-reality-show-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/2024-survivor-expedicion-robinson-telefe-disneyplus-non-scripted-reality-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0030",
+      "title": "Yo me Quiero Casar, ¿Y Usted?",
+      "year": "1992",
+      "end_year": "1994",
+      "channel": "Canal 9",
+      "genre": "Dating Show",
+      "subtitle": "Dating Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-1994-yo-me-quiero-casar-y-usted-canal9-non-scripted-dating-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-1994-yo-me-quiero-casar-y-usted-canal9-non-scripted-dating-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0031",
+      "title": "El Referí del Matrimonio",
+      "year": "2011",
+      "channel": "Telefe",
+      "genre": "Dating Show",
+      "subtitle": "Dating Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2011-el-referi-del-matrimonio-telefe-non-scripted-dating-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2011-el-referi-del-matrimonio-telefe-non-scripted-dating-show-slide-1024x576.webp"
     }
   ]
 }
