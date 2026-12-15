@@ -335,6 +335,17 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1989-1995-videomatch-telefe-non-scripted-humor-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0029",
+      "title": "Survivor Expedición Robinson",
+      "year": "2024",
+      "channel": "Telefe",
+      "genre": "Reality Show",
+      "subtitle": "Reality Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2024-survivor-expedicion-robinson-telefe-disneyplus-non-scripted-reality-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2024-survivor-expedicion-robinson-telefe-disneyplus-non-scripted-reality-show-slide-1024x576.webp"
     }
   ]
 }

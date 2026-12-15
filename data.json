@@ -14710,7 +14710,7 @@
       ],
       "orientation": "vertical",
       "image": "images/verticals/1993-apasionada-canal13-poster-280x420.webp",
-      "horizontal_image": "",
+      "horizontal_image": "images/horizontals-1024x576/1993-apasionada-canal13-televisa-argentina-slide-1024x576.webp",
       "subtitle": "",
       "horario": "18:00hs",
       "capitulos": 65,
@@ -16461,7 +16461,7 @@
       ],
       "orientation": "vertical",
       "image": "images/verticals/1997-delanunca-canal9-poster280x420-v2.webp",
-      "horizontal_image": "",
+      "horizontal_image": "images/horizontals-1024x576/1997-de-la-nuca-canal9-slide-1024x576.webp",
       "subtitle": "",
       "horario": "17:00hs",
       "capitulos": "",
@@ -17774,7 +17774,11 @@
       "orientation": "vertical",
       "image": "images/verticals/1993-dejatequerer-telefe-poster280x420.webp",
       "horizontal_image": "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576.webp",
-      "poster_gallery": ["images/verticals/1993-dejatequerer-telefe-poster280x420.webp", "images/verticals/1993-dejate-querer-telefe-poster280x420-v2.webp", "images/verticals/1993-dejate-querer-telefe-poster280x420-v1.webp"],
+      "poster_gallery": [
+        "images/verticals/1993-dejatequerer-telefe-poster280x420.webp",
+        "images/verticals/1993-dejate-querer-telefe-poster280x420-v2.webp",
+        "images/verticals/1993-dejate-querer-telefe-poster280x420-v1.webp"
+      ],
       "horizontal_gallery": [
         "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576.webp",
         "images/horizontals-1024x576/1993-dejate-querer-telefe-slide-1024x576-v2.webp"
@@ -19207,7 +19211,10 @@
       "productora": "El Árbol",
       "tipo_emision": "Tira Diaria",
       "horizontal_image": "images/horizontals-1024x576/2011-el-elegido-telefe-horizontal-slide-1024x576.webp",
-      "poster_gallery": ["images/verticals/2011-el-elegido-telefe-poster-280x420-v2.webp", "images/verticals/el-elegido-poster-280x420.webp"]
+      "poster_gallery": [
+        "images/verticals/2011-el-elegido-telefe-poster-280x420-v2.webp",
+        "images/verticals/el-elegido-poster-280x420.webp"
+      ]
     },
     {
       "id": "v16",
@@ -19235,7 +19242,10 @@
       "productora": "ON TV",
       "tipo_emision": "Tira Diaria",
       "horizontal_image": "images/horizontals-1024x576/2010-cain-abel-telefe-slide1024x576.webp",
-      "poster_gallery": ["images/verticals/2010-cain-abel-telefe-poster280x420.webp", "images/verticals/cain-abel-poster-280x420.webp"]
+      "poster_gallery": [
+        "images/verticals/2010-cain-abel-telefe-poster280x420.webp",
+        "images/verticals/cain-abel-poster-280x420.webp"
+      ]
     },
     {
       "id": "v17",
