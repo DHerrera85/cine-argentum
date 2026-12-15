@@ -17245,7 +17245,7 @@
       ],
       "orientation": "vertical",
       "image": "images/verticals/1996-lanena-canal9-posterv2-280x420.webp",
-      "horizontal_image": "",
+      "horizontal_image": "images/horizontals-1024x576/1996-la-nena-canal9-slide-1024x576.webp",
       "subtitle": "",
       "horario": "14:00hs",
       "capitulos": 120,
@@ -17253,7 +17253,13 @@
       "fecha_estreno": "1996-01-01",
       "sinopsis": "Maggie, una joven pícara e ingeniosa, vive junto a su padre viudo, Jerónimo, a quien involucra constantemente en divertidos enredos. Entre situaciones disparatadas y conflictos cotidianos, ambos fortalecen su vínculo mientras intentan salir airosos de cada aventura.",
       "remakes": [],
-      "productora": "Hugo Móser"
+      "productora": "Hugo Móser",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/1996-la-nena-canal9-poster-280x420-v2.webp",
+          "label": "Póster alternativo"
+        }
+      ]
     },
     {
       "id": "T0074",

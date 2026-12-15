@@ -730,6 +730,43 @@
       cards.sort((a, b) => rank199804(a) - rank199804(b));
     }
 
+
+    /* tvguia-fiction-priority-1996-04-v1 */
+    if (currentPeriod.id === 'schedule-1996-04') {
+      const priority = [
+        'la nena',
+        'montana rusa otra vuelta',
+        'telefe noticias',
+        'el periscopio'
+      ];
+
+      const rank = item => {
+        if (!item.entry) return -1;
+
+        const title = titleFor(item.entry)
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/[,]/g, '')
+          .toLowerCase()
+          .replace(/\s+/g, ' ')
+          .trim();
+
+        return priority.indexOf(title);
+      };
+
+      const ranks = cards.map(rank);
+
+      if (priority.every((_, index) => ranks.includes(index))) {
+        cards.sort((a, b) => {
+          const ra = rank(a);
+          const rb = rank(b);
+
+          return (ra < 0 ? priority.length : ra)
+               - (rb < 0 ? priority.length : rb);
+        });
+      }
+    }
+
     cards.forEach(({ channel, entry }) => {
 
       const card = el('article', 'tvguia-card');
