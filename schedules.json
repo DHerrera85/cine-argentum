@@ -352,7 +352,8 @@
                 "viernes"
               ],
               "start": "19:00",
-              "end": "20:00"
+              "end": "20:00",
+              "image": "images/horizontals-1024x576/1992-fax-canal13-non-scripted-magazine-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -3117,7 +3118,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1993-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -4167,7 +4169,8 @@
               "start": "16:00",
               "end": "17:00",
               "title": "Causa Común",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "days": [
@@ -4875,7 +4878,8 @@
               "start": "16:00",
               "end": "17:00",
               "title": "Causa Común",
-              "type": "program"
+              "type": "program",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "days": [
@@ -5589,7 +5593,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -6386,7 +6391,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -7213,7 +7219,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -8169,7 +8176,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -9117,7 +9125,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -10374,7 +10383,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -11577,7 +11587,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -12774,7 +12785,8 @@
                 "viernes"
               ],
               "start": "16:00",
-              "end": "17:00"
+              "end": "17:00",
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",
@@ -13982,7 +13994,8 @@
               ],
               "start": "19:00",
               "end": "20:00",
-              "end_inferred": true
+              "end_inferred": true,
+              "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
             },
             {
               "type": "program",

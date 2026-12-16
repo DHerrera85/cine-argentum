@@ -427,6 +427,40 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1998-yo-me-quiero-casar-y-usted-america-non-scripted-dating-show-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1998-yo-me-quiero-casar-y-usted-america-non-scripted-dating-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0037",
+      "title": "Fax",
+      "year": "1992",
+      "channel": "Canal 13",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-fax-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-fax-canal13-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0038",
+      "title": "Causa Común",
+      "year": "1993",
+      "channel": "Canal 13",
+      "genre": "Talk Show",
+      "subtitle": "Talk Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1993-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1993-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0039",
+      "title": "Causa Común",
+      "year": "1994",
+      "end_year": "1999",
+      "channel": "Canal 13",
+      "genre": "Talk Show",
+      "subtitle": "Talk Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
     }
   ]
 }
