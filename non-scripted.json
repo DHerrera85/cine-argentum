@@ -190,13 +190,13 @@
       "id": "NS0016",
       "title": "Indiscreciones",
       "year": "1995",
-      "end_year": "1997",
+      "end_year": "1998",
       "channel": "Canal 9",
       "genre": "Espectáculos",
       "subtitle": "Espectáculos",
       "orientation": "horizontal",
-      "image": "images/horizontals-1024x576/1995-1997-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp",
-      "horizontal_image": "images/horizontals-1024x576/1995-1997-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
+      "image": "images/horizontals-1024x576/1995-1998-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1995-1998-indiscreciones-canal9-non-scripted-espectaculos-slide-1024x576.webp"
     },
     {
       "id": "NS0017",
@@ -369,6 +369,64 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/2011-el-referi-del-matrimonio-telefe-non-scripted-dating-show-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/2011-el-referi-del-matrimonio-telefe-non-scripted-dating-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0032",
+      "title": "Yo me Quiero Casar, ¿Y Usted?",
+      "year": "1995",
+      "end_year": "1996",
+      "channel": "Canal 9",
+      "genre": "Dating Show",
+      "subtitle": "Dating Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1995-1996-yo-me-quiero-casar-y-usted-canal9-non-scripted-dating-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1995-1996-yo-me-quiero-casar-y-usted-canal9-non-scripted-dating-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0033",
+      "title": "Amor y Moria",
+      "year": "1997",
+      "end_year": "1998",
+      "channel": "América",
+      "genre": "Talk Show",
+      "subtitle": "Talk Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1997-1998-amor-y-moria-america-non-scripted-talk-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1997-1998-amor-y-moria-america-non-scripted-talk-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0034",
+      "title": "Gente que Busca Gente",
+      "year": "1997",
+      "end_year": "2001",
+      "channel": "América",
+      "genre": "Talk Show",
+      "subtitle": "Talk Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1997-2001-gente-que-busca-gente-america-non-scripted-talk-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1997-2001-gente-que-busca-gente-america-non-scripted-talk-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0035",
+      "title": "Locas por Ellos",
+      "year": "1997",
+      "channel": "América",
+      "genre": "Humor",
+      "subtitle": "Humor",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1997-locas-por-ellos-america-non-scripted-humor-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1997-locas-por-ellos-america-non-scripted-humor-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0036",
+      "title": "Yo me Quiero Casar, ¿Y Usted?",
+      "year": "1998",
+      "channel": "América",
+      "genre": "Dating Show",
+      "subtitle": "Dating Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1998-yo-me-quiero-casar-y-usted-america-non-scripted-dating-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1998-yo-me-quiero-casar-y-usted-america-non-scripted-dating-show-slide-1024x576.webp"
     }
   ]
 }
