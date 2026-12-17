@@ -11854,6 +11854,81 @@
       "fuente_url": "https://www.argentina.gob.ar/noticias/television-publica-estrena-la-serie-condor-uno-cero-cinco"
     },
     {
+      "id": "V378",
+      "title": "Los Médicos de Hoy 2",
+      "year": "2001",
+      "channel": "Canal 13",
+      "genre": "Telenovela",
+      "actors": [
+        "Luisa Kuliok",
+        "Jorge Marrale",
+        "Diego Ramos",
+        "Eleonora Wexler",
+        "Luisina Brando",
+        "Mónica Galán",
+        "Horacio Peña",
+        "Julieta Cardinali",
+        "Pepe Monje",
+        "Mariano Bertolini",
+        "María Ibarreta",
+        "Pablo Brichta",
+        "Jorge García Marino",
+        "Florencia Ortiz",
+        "Claudia de la Calle",
+        "Celeste Pisapia",
+        "Juan Gil Navarro",
+        "Esteban Pérez",
+        "Katja Alemann",
+        "Hilda Bernard",
+        "Harry Havilio",
+        "Roberto Ibáñez",
+        "Mónica Villa",
+        "Ernesto Larrese"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2001-losmedicosdehoy-canal13-poster280x420v2.webp",
+      "tiras_2000_rows": [
+        "ficciones-tarde"
+      ],
+      "subtitle": "Telenovela",
+      "horario": "14hs",
+      "fecha_estreno": "16/04/2001",
+      "duracion": "60 minutos",
+      "sinopsis": "Ignacio y Lucía son dos hermanos médicos que encuentran nuevas oportunidades amorosas tras perder a sus parejas. Sus conflictos sentimentales y profesionales se entrecruzan con las historias del personal y los pacientes de un hospital.",
+      "productora": "Estevanez Producciones",
+      "tipo_emision": "Tira Diaria",
+      "director": [
+        "Fernando Espinosa"
+      ],
+      "guion": [
+        "Enrique Estevanez",
+        "Ricardo Altman",
+        "Marisela Lloberas"
+      ],
+      "air_channels": [
+        "Canal 13"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Canal 13",
+          "premiere_date": "16/04/2001",
+          "end_date": "13/07/2001",
+          "horario": "Lunes a viernes 14hs",
+          "tipo_emision": "Tira Diaria"
+        }
+      ],
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Los_m%C3%A9dicos_de_hoy_2",
+      "producciones_relacionadas": [
+        {
+          "id": "v74",
+          "title": "Los Médicos de Hoy",
+          "meta": "Producción original · 2000",
+          "image": "images/verticals/los-medicos-de-hoy-poster-280x420.webp"
+        }
+      ]
+    },
+    {
       "id": "P2045",
       "title": "Gutiérrez is Mai Nem",
       "type": "serie",
@@ -20884,7 +20959,15 @@
       "sinopsis": "Dos hermanos médicos de origen humilde enfrentan romances prohibidos que ponen en riesgo sus carreras en un hospital de alta exigencia. La serie cruza amor, ambición y conflicto de clases en la vida cotidiana del personal de salud.",
       "rating": "13",
       "productora": "Estevanez Producciones",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "producciones_relacionadas": [
+        {
+          "id": "V378",
+          "title": "Los Médicos de Hoy 2",
+          "meta": "Continuación · 2001",
+          "image": "images/verticals/2001-losmedicosdehoy-canal13-poster280x420v2.webp"
+        }
+      ]
     },
     {
       "id": "v75",
