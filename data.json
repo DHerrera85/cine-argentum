@@ -11416,6 +11416,294 @@
       "fuente_url": "https://es.wikipedia.org/wiki/La_celebraci%C3%B3n_(serie_de_televisi%C3%B3n)"
     },
     {
+      "id": "V370",
+      "title": "Mis noches sin ti",
+      "type": "serie",
+      "year": "2017",
+      "channel": "TV Pública",
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [
+        "Arnaldo André",
+        "María Onetto",
+        "Paula Sartor",
+        "Juan Grandinetti",
+        "Miguel Franchi",
+        "Éstel Gómez",
+        "Adriana Aizemberg",
+        "Lorenzo Quinteros",
+        "Víctor Laplace",
+        "Gustavo Berger",
+        "Luciano Cazaux",
+        "Jorge Suligoy",
+        "Atilio Pozzobón",
+        "María Ucedo",
+        "Tamara Garzón"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2017-mis-noches-sin-ti-tv-publica-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "capitulos": 13,
+      "duracion": "47-48 minutos",
+      "productora": "Valga Producciones",
+      "director": [
+        "Maximiliano González"
+      ],
+      "guion": "Maximiliano González y Luigi Serradori",
+      "musica": "Damián Laplace",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Mis_noches_sin_ti",
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "30/01/2017",
+          "horario": "Lunes a viernes 18:00hs",
+          "tipo_emision": "Diaria"
+        }
+      ],
+      "fecha_estreno": "30/01/2017",
+      "fecha_finalizacion": "16/02/2017",
+      "horario": "Lunes a viernes 18:00hs",
+      "tipo_emision": "Diaria"
+    },
+    {
+      "id": "V371",
+      "title": "Las palomas y las bombas",
+      "type": "serie",
+      "year": "2016",
+      "channel": "TV Pública",
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Histórica",
+      "actors": [
+        "Luis Machín",
+        "Violeta Urtizberea",
+        "Martín Slipak",
+        "Arturo Bonín",
+        "Osvaldo Santoro",
+        "Luis Carnaghi",
+        "Atilio Pozzobón",
+        "Adriana Aizemberg",
+        "Mónica Lairana",
+        "Ariel Núñez",
+        "Juan Grandinetti",
+        "Thomas Lepera",
+        "Eduardo Majdalani",
+        "Roberto Blanzaco"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2016-las-palomas-y-las-bombas-tv-publica-canal-7-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "capitulos": 5,
+      "duracion": "45 minutos",
+      "productora": "5411",
+      "director": [
+        "Maximiliano González"
+      ],
+      "guion": "Jorge Coscia",
+      "fuente": "Observatorio de Ficción Televisiva - UNQ",
+      "fuente_url": "https://observatorioficcion.web.unq.edu.ar/2017/03/29/las-palomas-y-las-bombas/",
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "26/06/2016",
+          "horario": "Domingos",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "fecha_estreno": "26/06/2016",
+      "fecha_finalizacion": "24/07/2016",
+      "horario": "Domingos",
+      "tipo_emision": "Semanal"
+    },
+    {
+      "id": "V372",
+      "title": "Vida política",
+      "type": "serie",
+      "year": "2015",
+      "channel": "TV Pública",
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [],
+      "orientation": "vertical",
+      "image": "images/verticals/2015-vida-politica-tv-publica-canal-7-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "capitulos": 13,
+      "duracion": "48 minutos promedio",
+      "productora": "Professio",
+      "director": [
+        "Pablo Faro"
+      ],
+      "sinopsis": "Un intendente que aspira a la reelección recibe el diagnóstico de una enfermedad terminal y procura conservar su poder político mediante la candidatura de su hijo.",
+      "fuente": "Bafilma",
+      "fuente_url": "https://bafilma.gba.gob.ar/audiovisuales/series/vida-politica"
+    },
+    {
+      "id": "V373",
+      "title": "La caída",
+      "type": "serie",
+      "year": "2018",
+      "channel": "TV Pública",
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [
+        "Julieta Díaz",
+        "Juan Leyrado",
+        "Gabriel Corrado",
+        "Claudia Lapacó",
+        "Jorge Suárez",
+        "Maité Zumelzú",
+        "Pedro Tolchinsky",
+        "María Abadi",
+        "Marcos Montes",
+        "Vivian El Jaber",
+        "Nicolás Pauls",
+        "Nelly Prince",
+        "Julián Kartún"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2018-la-caida-tv-publica-argentina-canal-7-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "capitulos": 9,
+      "duracion": "45 minutos",
+      "productora": "Azteka Film y SFMyCP",
+      "director": [
+        "Mario Segade"
+      ],
+      "guion": "Mario Segade y Virginia Martínez",
+      "fuente": "Observatorio de Ficción Televisiva - UNQ",
+      "fuente_url": "https://observatorioficcion.web.unq.edu.ar/2019/02/21/la-caida/",
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "04/09/2018",
+          "horario": "Martes",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "fecha_estreno": "04/09/2018",
+      "fecha_finalizacion": "30/10/2018",
+      "horario": "Martes",
+      "tipo_emision": "Semanal"
+    },
+    {
+      "id": "V374",
+      "title": "Derecho viejo",
+      "type": "serie",
+      "year": "2019",
+      "channel": "TV Pública",
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [
+        "Luis Brandoni",
+        "Victorio D'Alessandro",
+        "Florencia Torrente",
+        "Martín Soler Pujol",
+        "Natalia D'Alena",
+        "Roberto Trucco",
+        "Camilo Céspedes",
+        "Jorge Ricci"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2019-derecho-viejo-television-publica-argentina-canal-7-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "capitulos": 4,
+      "duracion": "48 minutos",
+      "productora": "Universidad Nacional del Litoral, TV Pública y Focus Productora",
+      "director": [
+        "Pablo Giorgelli"
+      ],
+      "guion": "Luciano Saracino",
+      "fuente": "Observatorio de Ficción Televisiva - UNQ",
+      "fuente_url": "https://observatorioficcion.web.unq.edu.ar/2020/02/13/derecho-viejo/",
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "21/11/2019",
+          "horario": "Jueves",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "fecha_estreno": "21/11/2019",
+      "fecha_finalizacion": "12/12/2019",
+      "horario": "Jueves",
+      "tipo_emision": "Semanal"
+    },
+    {
+      "id": "V375",
+      "title": "Mirándote",
+      "type": "serie",
+      "year": "2019",
+      "channel": "TV Pública",
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Biográficas",
+      "actors": [
+        "Sofía Gala Castiglione",
+        "Patricia Palmer",
+        "Víctor Laplace"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2019-mirandote-tv-publica-argentina-canal-7-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "capitulos": 8,
+      "duracion": "24 minutos",
+      "productora": "Nativa Contenidos e INCAA",
+      "director": [
+        "Helen Roca"
+      ],
+      "creador": "Liliana Viola",
+      "guion": "Liliana Viola",
+      "musica": "Picky Taboada",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Mir%C3%A1ndote",
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "22/06/2019"
+        }
+      ],
+      "fecha_estreno": "22/06/2019",
+      "fecha_finalizacion": "20/07/2019"
+    },
+    {
       "id": "P2045",
       "title": "Gutiérrez is Mai Nem",
       "type": "serie",
