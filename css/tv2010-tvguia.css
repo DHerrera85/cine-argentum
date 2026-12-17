@@ -283,7 +283,7 @@
   }
 
   #tv2010-tv-guia .tvguia-card {
-    flex: 0 0 calc((100% - 8px) / 2);
+    flex: 0 0 calc((100% - 16px) / 3);
   }
 
   #tv2010-tv-guia .tvguia-info {
@@ -343,5 +343,27 @@
   #tv2010-tv-guia .tvguia-time-navigation {
     grid-column: 1 / -1;
     justify-self: center;
+  }
+}
+
+/* tvguia-unified-cards-v1 */
+
+#tv2010-tv-guia .tvguia-list {
+  gap: 18px;
+}
+
+#tv2010-tv-guia .tvguia-card {
+  box-sizing: border-box;
+  flex: 0 0 calc((100% - 54px) / 4);
+  min-width: 0;
+}
+
+@media (max-width: 767px) {
+  #tv2010-tv-guia .tvguia-list {
+    gap: 8px;
+  }
+
+  #tv2010-tv-guia .tvguia-card {
+    flex: 0 0 calc((100% - 16px) / 3);
   }
 }

@@ -362,3 +362,25 @@
     background: transparent !important;
     border-radius: 8px;
 }
+
+/* tvguia-unified-cards-v1 */
+
+#tv2000-tv-guia .tvguia-list {
+  gap: 18px;
+}
+
+#tv2000-tv-guia .tvguia-card {
+  box-sizing: border-box;
+  flex: 0 0 calc((100% - 54px) / 4);
+  min-width: 0;
+}
+
+@media (max-width: 767px) {
+  #tv2000-tv-guia .tvguia-list {
+    gap: 8px;
+  }
+
+  #tv2000-tv-guia .tvguia-card {
+    flex: 0 0 calc((100% - 16px) / 3);
+  }
+}
