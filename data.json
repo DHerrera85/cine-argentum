@@ -19110,7 +19110,76 @@
           "year": "2014",
           "image": "images/verticals/los-garcia-ecuador-2014.webp"
         }
+      ],
+      "seasons": 1,
+      "temporadas": [
+        {
+          "numero": 1,
+          "year": "2004"
+        }
+      ],
+      "producciones_relacionadas": [
+        {
+          "id": "V364",
+          "title": "Los Roldán - Segunda temporada",
+          "meta": "Continuación en Canal 9 (2005)",
+          "image": "images/verticals/2005-los-roldan-segunda-temporada-canal-9-poster280x420.webp"
+        }
       ]
+    },
+    {
+      "id": "V364",
+      "title": "Los Roldán - Segunda temporada",
+      "year": "2005",
+      "channel": "Canal 9",
+      "genre": "Comedia",
+      "actors": [
+        "Miguel Ángel Rodríguez",
+        "Claribel Medina",
+        "Gabriel Goity",
+        "Florencia de la V",
+        "Andrea Frigerio",
+        "Andrea Bonelli",
+        "Araceli González",
+        "Antonio Gasalla",
+        "Enrique Pinti",
+        "Mónica Cahen D'Anvers",
+        "Agustina Córdoba",
+        "China Zorrilla",
+        "Juan Manuel Tenuta"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2005-los-roldan-segunda-temporada-canal-9-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2005-los-roldan-segunda-temporada-canal-9-poster-1024x576.webp",
+      "tiras_2000_rows": [
+        "comedias-estelares"
+      ],
+      "subtitle": "Comedia",
+      "horario": "21 hs (estreno)",
+      "fecha_estreno": "21/03/2005",
+      "sinopsis": "En su segunda temporada, las familias Roldán y Uriarte retoman sus rivalidades tras unas vacaciones en la costa. La llegada de nuevos personajes y las ambiciones políticas de Tito Roldán y Emilio Uriarte profundizan los conflictos familiares, sentimentales y sociales, manteniendo el humor y el enfrentamiento entre dos mundos opuestos.",
+      "productora": "Ideas del Sur, Sebastián Ortega",
+      "tipo_emision": "Tira Diaria",
+      "seasons": 1,
+      "temporadas": [
+        {
+          "numero": 2,
+          "year": "2005"
+        }
+      ],
+      "remakes": [],
+      "fuente": "Infobae",
+      "fuente_url": "https://www.infobae.com/2005/03/22/173489-los-roldan-volvieron-todo-y-ganaron-la-noche-la-tv/",
+      "producciones_relacionadas": [
+        {
+          "id": "h8",
+          "title": "Los Roldán",
+          "meta": "Primera temporada en Telefe (2004)",
+          "image": "images/verticals/los-roldan-poster-280x-420.webp"
+        }
+      ],
+      "fecha_finalizacion": "Noviembre de 2005",
+      "rating": "11,1"
     },
     {
       "id": "v13",
