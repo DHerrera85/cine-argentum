@@ -11608,7 +11608,8 @@
       "fecha_estreno": "04/09/2018",
       "fecha_finalizacion": "30/10/2018",
       "horario": "Martes",
-      "tipo_emision": "Semanal"
+      "tipo_emision": "Semanal",
+      "horizontal_image": "images/horizontals-1024x576/2018-la-caida-television-publica-argentina-canal-7-contar-slide1024x576.webp"
     },
     {
       "id": "V374",
@@ -11702,6 +11703,155 @@
       ],
       "fecha_estreno": "22/06/2019",
       "fecha_finalizacion": "20/07/2019"
+    },
+    {
+      "id": "V376",
+      "title": "Dos 20",
+      "type": "serie",
+      "year": "2022",
+      "channel": "TV Pública",
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "19/05/2022",
+          "horario": "Jueves 23:00hs",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Comedia",
+      "actors": [
+        "Federico Marrale",
+        "Luis Machín",
+        "Favio Posca",
+        "Carlos Belloso",
+        "Marcela Kloosterboer",
+        "Patricia Echegoyen",
+        "Luisa Kuliok",
+        "Laura Novoa",
+        "Romina Gaetani",
+        "Mariano Martínez",
+        "Nicolás Cabré",
+        "Mónica Antonópulos",
+        "Luciano Cáceres",
+        "Andrea Rincón",
+        "Benjamín Rojas",
+        "Thelma Fardin",
+        "Jorge Marrale",
+        "Fabián Vena",
+        "Eleonora Wexler",
+        "Esther Goris",
+        "Selva Alemán",
+        "Brenda Gandini",
+        "Esteban Meloni",
+        "Julieta Nair Calvo",
+        "Tomás Fonzi",
+        "Juan Gil Navarro",
+        "Romina Ricci",
+        "Daryna Butryk",
+        "Paco Fernández de Rosa",
+        "Alberto Ajaka",
+        "Tomás Kirzner",
+        "Mariana Genesio Peña",
+        "Muriel Santa Ana",
+        "Arturo Puig",
+        "Leticia Brédice",
+        "Luciano Castro"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2022-dos-20-tv-publica-contar-poster280x420.webp",
+      "subtitle": "Unitario con elenco rotativo",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Jueves 23:00hs",
+      "capitulos": 18,
+      "duracion": "20 minutos aprox.",
+      "fecha_estreno": "19/05/2022",
+      "sinopsis": "Historias independientes protagonizadas por dos personajes que atraviesan situaciones cotidianas, conflictos familiares, relaciones amorosas y vínculos de amistad, combinando humor y drama.",
+      "productora": "Televisión Pública",
+      "director": [
+        "Martín Russo"
+      ],
+      "creador": "Federico Marrale",
+      "guion": "Ignacio Apolo",
+      "tipo_emision": "Semanal",
+      "fuente": "Televisión Pública",
+      "fuente_url": "https://www.tvpublica.com.ar/programa/220-dos-veinte/"
+    },
+    {
+      "id": "V377",
+      "title": "Cóndor Uno Cero Cinco",
+      "type": "serie",
+      "year": "2023",
+      "channel": "TV Pública",
+      "air_channels": [
+        "TV Pública",
+        "Encuentro"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "04/05/2023",
+          "horario": "Jueves 22:30hs",
+          "tipo_emision": "Semanal"
+        },
+        {
+          "channel": "Encuentro",
+          "premiere_date": "11/08/2023",
+          "horario": "Viernes 21:00hs",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Histórica",
+      "actors": [
+        "María Abadi",
+        "Nicolás Mateo",
+        "Julián Tello",
+        "Julián Larquier",
+        "Fernando Contigiani",
+        "Diego Gentile",
+        "Gustavo Pardi",
+        "Heinz K. Krattiger",
+        "Edward Green",
+        "Raymond E. Lee",
+        "Valentina Cottet",
+        "Lucas Stoessel",
+        "Bruno Alcón",
+        "Franco Camilato",
+        "Jorge Ojeda"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2023-condor-uno-cero-cinco-tv-publica-contar-poster280x420.webp",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Jueves 22:30hs",
+      "capitulos": 8,
+      "duracion": "24 minutos aprox.",
+      "fecha_estreno": "04/05/2023",
+      "fecha_finalizacion": "29/06/2023",
+      "sinopsis": "Ficción histórica inspirada en el Operativo Cóndor de 1966, centrada en un grupo de jóvenes argentinos que busca reivindicar la soberanía nacional sobre las Islas Malvinas.",
+      "productora": "Labhouse y BdeBueno",
+      "director": [
+        "Federico Suárez",
+        "Nano Garay Santaló"
+      ],
+      "creador": "Agustín Ortiz Byrne y Nati Holland",
+      "guion": "Nati Holland y Paula Marotta",
+      "produccion_ejecutiva": "Flora Fernández Marengo",
+      "musica": "Nati Holland, Poltamento y One Sound",
+      "tipo_emision": "Semanal",
+      "fuente": "Argentina.gob.ar",
+      "fuente_url": "https://www.argentina.gob.ar/noticias/television-publica-estrena-la-serie-condor-uno-cero-cinco"
     },
     {
       "id": "P2045",
@@ -19987,8 +20137,8 @@
         "thrillers-dramas",
         "historias-epoca"
       ],
-      "image": "images/verticals/cuentame-como-paso-poster-280x420.png",
-      "horizontal_image": "images/horizontals-1024x576/cuentame-como-paso-slide-1024x576.webp",
+      "image": "images/verticals/2017-cuentame-como-paso-tv-publica-argentina-contar-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2017-cuentame-como-paso-television-publica-argentina-canal-7-contar-slide1024x576.webp",
       "subtitle": "Drama",
       "horario": "22:30HS",
       "capitulos": 71,
@@ -19996,7 +20146,13 @@
       "sinopsis": "Los Martínez es una familia de clase media que vive en los suburbios de Buenos Aires entre 1974 y 1983. A través de las vivencias de los personajes y de un vasto archivo histórico audiovisual, retrata la vida cotidiana de ese entonces, la moda, la publicidad, un modo de ser y el acontecer político de ese momento en la Argentina.",
       "rating": "1,5",
       "productora": "Televisión Pública",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ]
     },
     {
       "id": "v18",
