@@ -2489,13 +2489,15 @@
               "production_id": "T0057"
             },
             {
-              "type": "program",
+              "type": "production",
               "title": "Amigos son los Amigos '93",
               "days": [
                 "martes"
               ],
               "start": "21:00",
-              "end": "22:00"
+              "end": "22:00",
+              "production_id": "T0158",
+              "image": "images/horizontals-1024x576/1993-amigos-son-los-amigos-93-canal-9-poster1024x576.webp"
             },
             {
               "type": "program",
@@ -3412,13 +3414,15 @@
               "production_id": "T0057"
             },
             {
-              "type": "program",
-              "title": "Amigos son los Amigos ´93",
+              "type": "production",
+              "title": "Amigos son los Amigos '93",
               "days": [
                 "martes"
               ],
               "start": "21:00",
-              "end": "22:00"
+              "end": "22:00",
+              "production_id": "T0158",
+              "image": "images/horizontals-1024x576/1993-amigos-son-los-amigos-93-canal-9-poster1024x576.webp"
             },
             {
               "type": "program",
