@@ -11057,6 +11057,88 @@
       ]
     },
     {
+      "id": "V365",
+      "title": "Guita fácil",
+      "type": "serie",
+      "year": "2014",
+      "channel": "ACUA Mayor",
+      "air_channels": [
+        "ACUA Mayor"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "ACUA Mayor",
+          "premiere_date": "27/08/2014",
+          "horario": "Miércoles 21:00hs",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Comedia",
+      "actors": [
+        "Carlos Portaluppi",
+        "Malena Solda",
+        "Alejandro Awada",
+        "María Fernanda Callejón",
+        "Mabel Manzotti",
+        "Graciela Stéfani",
+        "Gabo Correa",
+        "José María Muscari",
+        "Marcos Montes",
+        "Norberto Díaz",
+        "Ernesto Larrese",
+        "Laura Cymer",
+        "Esteban Coletti",
+        "Chela Cardalda",
+        "Carlos Nieto",
+        "Mariano Flax",
+        "Luis Montanari",
+        "Carolina Valsagna",
+        "Yanina Gruden",
+        "Roberto Catarineu",
+        "Roly Serrano",
+        "Sebastián Borrás",
+        "Mirta Wons",
+        "Rodolfo Ranni",
+        "Alberto Podestá",
+        "Raúl Lavié",
+        "Guillermo Fernández",
+        "Juan Darthés",
+        "Sebastián Wainraich",
+        "Carla Czudnowsky",
+        "Víctor Laplace",
+        "Virginia Lombardo",
+        "Marcelo Mazzarello",
+        "Ricardo Bauleo",
+        "Gabriel Rolón"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2014-guita-facil-acua-mayor-contar-poster280x420.webp",
+      "subtitle": "Comedia romántica musical",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Miércoles 21:00hs",
+      "capitulos": 13,
+      "duracion": "46-51 minutos",
+      "fecha_estreno": "27/08/2014",
+      "fecha_finalizacion": "19/11/2014",
+      "sinopsis": "Rolo Barón atraviesa una difícil situación económica y familiar. Tras perder su empleo en un restaurante de tango, comienza a trabajar como guardia de seguridad en una empresa de perfumes, donde descubre una fragancia capaz de transformar su vida. Mientras intenta resolver sus problemas y conquistar a Mina, una cantante de tango, deberá enfrentarse a quienes buscan apropiarse de la fórmula secreta.",
+      "productora": "Hibou Producciones",
+      "director": [
+        "Edgardo Kawior"
+      ],
+      "guion": "Marcelo Camaño y Martín Méndez",
+      "creador": "Marcelo Camaño y Edgardo Kawior",
+      "produccion_ejecutiva": "Gustavo Rodero y Susana Rudni",
+      "musica": "Gabriel Mores",
+      "tipo_emision": "Semanal",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Guita_f%C3%A1cil"
+    },
+    {
       "id": "P2045",
       "title": "Gutiérrez is Mai Nem",
       "type": "serie",
