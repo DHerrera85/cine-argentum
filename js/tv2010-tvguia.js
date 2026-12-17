@@ -119,7 +119,14 @@
     "Canal 13": "canal-13-logo-2010-present.png",
     "Canal 9": "Canal_9_Argentina_2007-2017.webp",
     "Am\u00e9rica": "america-logo-120x120.png"
-  }
+  },
+  "schedule-2016-05": {
+    "Telefe": "telefe-logo-2010-present.png",
+    "Canal 13": "canal-13-logo-2010-present.png",
+    "Canal 9": "Canal_9_Argentina_2007-2017.webp",
+    "Am\u00e9rica": "america-logo-120x120.png",
+    "TV P\u00fablica": "television-argentina-2017-white-logo-transparent-preview.webp"
+}
 };
 
   const thumbs = {};
