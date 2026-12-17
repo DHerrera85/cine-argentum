@@ -1649,6 +1649,9 @@
 
     /* CONTAR AND TELEFE - DARK THEME TRANSPARENT */
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="contar-logo" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="tv-publica-white-transparent" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="television-argentina-2016-white-transparent" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="canal-10-cordoba-logo" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="telefe" i] {
       background: transparent !important;
       background-color: transparent !important;
@@ -3201,11 +3204,14 @@
             { desde: 2000, hasta: 2019, archivo: 'america-logo-120x120.png' },
             { desde: 2020, hasta: 9999, archivo: 'america-2020-logo-white-transparent.png' }
           ],
+          'canal 10 de cordoba': [
+            { desde: 2009, hasta: 2011, archivo: 'canal-10-cordoba-logo-2009.webp' }
+          ],
           'tv publica': [
             { desde: 1990, hasta: 1999, archivo: 'ATC_logo_120x120_transparente.png' },
             { desde: 2000, hasta: 2002, archivo: 'Logotipo_de_Canal_7_Argentina_(2000-2002).png' },
-            { desde: 2009, hasta: 2015, archivo: 'tv-publica-color-2009-2015.png' },
-            { desde: 2016, hasta: 2016, archivo: 'television-argentina-2016-color-logo.png' },
+            { desde: 2009, hasta: 2015, archivo: 'tv-publica-white-transparent.png' },
+            { desde: 2016, hasta: 2016, archivo: 'television-argentina-2016-white-transparent.png' },
             { desde: 2017, hasta: 9999, archivo: 'television-argentina-2017-white-logo-transparent-preview.webp' }
           ],
 
@@ -3320,6 +3326,7 @@
           'azul television': 'azul tv',
           'america tv': 'america',
           'america 2': 'america',
+          'canal 10 cordoba': 'canal 10 de cordoba',
           'canal 7': 'tv publica',
           'canal 7/tv publica': 'tv publica',
           'television publica': 'tv publica',
@@ -3869,7 +3876,33 @@
             if (canalesVistos[key]) return '';
             canalesVistos[key] = true;
 
-            var logo = obtenerLogoCanal(nombre, { year: item.year });
+            // Select the historical logo for each channel broadcast.
+            var emisionLogo = null;
+
+            var emisionesCanal = []
+              .concat(
+                Array.isArray(item.air_broadcasts)
+                  ? item.air_broadcasts : [],
+                Array.isArray(item.cable_broadcasts)
+                  ? item.cable_broadcasts : []
+              )
+              .filter(function (emision) {
+                return emision &&
+                  normalizarCanal(emision.channel) === key &&
+                  obtenerAnioEmision(emision) !== null;
+              });
+
+            if (emisionesCanal.length) {
+              emisionesCanal.sort(function (a, b) {
+                return obtenerAnioEmision(a) - obtenerAnioEmision(b);
+              });
+              emisionLogo = emisionesCanal[0];
+            }
+
+            var logo = obtenerLogoCanal(
+              nombre,
+              emisionLogo || { year: item.year }
+            );
             var nombreSeguro = escapeDetailText(nombre);
 
             return '<span class="pilot-logo-item" title="' +

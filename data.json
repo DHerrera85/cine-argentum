@@ -11139,6 +11139,283 @@
       "fuente_url": "https://es.wikipedia.org/wiki/Guita_f%C3%A1cil"
     },
     {
+      "id": "V366",
+      "title": "Edén",
+      "type": "serie",
+      "year": "2011",
+      "channel": "Canal 10 de Córdoba",
+      "air_channels": [
+        "Canal 10 de Córdoba"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Canal 10 de Córdoba",
+          "premiere_date": "03/10/2011",
+          "horario": "Lunes 23:30hs",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Thriller",
+      "actors": [
+        "Francisco Nápoli",
+        "Santiago Zapata",
+        "Sandra Criolani",
+        "Marcelo Melingo",
+        "Viviana Suraniti",
+        "Iván Ezquerré",
+        "Luis Machín",
+        "Mariano Fabricante",
+        "Gervasio Usaj"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2011-eden-canal-10-cordoba-contar-poster280x420.webp",
+      "subtitle": "Thriller histórico",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Lunes 23:30hs",
+      "capitulos": 13,
+      "duracion": "26 minutos",
+      "fecha_estreno": "03/10/2011",
+      "fecha_finalizacion": "26/12/2011",
+      "sinopsis": "En la localidad cordobesa de La Falda, la familia Herzig administra el Hotel Edén durante los años de ascenso del nazismo. Los intereses políticos de sus propietarios y los secretos que rodean al establecimiento transforman la vida de quienes trabajan y se alojan allí.",
+      "productora": "Oruga Films",
+      "director": [
+        "Maximiliano Baldi"
+      ],
+      "guion": "Maximiliano Baldi, Ana M. Chacón y Santiago Villois",
+      "tipo_emision": "Semanal",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Ed%C3%A9n_(serie_de_televisi%C3%B3n_de_2011)"
+    },
+    {
+      "id": "V367",
+      "title": "Conflictos modernos",
+      "type": "serie",
+      "year": "2015",
+      "channel": "Canal 9",
+      "air_channels": [
+        "Canal 9"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Canal 9",
+          "premiere_date": "14/12/2015",
+          "horario": "Lunes a viernes 22:00hs",
+          "tipo_emision": "Diaria"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [
+        "Juan Leyrado",
+        "Jorge Marrale",
+        "Luciano Castro",
+        "Agustina Cherri",
+        "Gastón Pauls",
+        "Eleonora Wexler",
+        "Marcela Kloosterboer",
+        "Edda Díaz"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2015-conflictos-modernos-canal-9-contar-poster280x420.webp",
+      "subtitle": "Unitario con elenco rotativo",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Lunes a viernes 22:00hs",
+      "capitulos": 13,
+      "duracion": "43-52 minutos",
+      "fecha_estreno": "14/12/2015",
+      "fecha_finalizacion": "05/01/2016",
+      "sinopsis": "Cada episodio presenta personajes e historias independientes que exploran las transformaciones sociales contemporáneas, los nuevos derechos y las tensiones que surgen entre los cambios culturales y las relaciones familiares, laborales y afectivas.",
+      "productora": "ONTV Contenidos",
+      "director": [
+        "Rodolfo Cela"
+      ],
+      "guion": "Rodolfo Cela, Julieta Steinberg, Sabrina Farji, Victoria Comune, Andrés Rapoport, Luciano Cocciardi y Lila Navarro",
+      "creador": "Bernarda Llorente y Claudio Villarruel",
+      "produccion_ejecutiva": "Leo Blanco",
+      "musica": "Lolo Micucci",
+      "tipo_emision": "Diaria",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Conflictos_modernos"
+    },
+    {
+      "id": "V368",
+      "title": "Fronteras",
+      "type": "serie",
+      "year": "2015",
+      "channel": "Telefe",
+      "air_channels": [
+        "Telefe",
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Telefe",
+          "premiere_date": "14/02/2015",
+          "horario": "Sábados",
+          "tipo_emision": "Semanal"
+        },
+        {
+          "channel": "TV Pública",
+          "premiere_date": "2016"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [
+        "Isabel Macedo",
+        "Raúl Taibo",
+        "Julieta Ortega",
+        "Fabián Mazzei",
+        "Matías Desiderio",
+        "Vanesa Butera",
+        "Lorenzo Quinteros",
+        "Juan Palomino",
+        "Juan Gil Navarro",
+        "Celina Font",
+        "María Ucedo"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2015-fronteras-telefe-contar-poster280x420.webp",
+      "subtitle": "Drama romántico",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Sábados",
+      "capitulos": 13,
+      "duracion": "48 minutos aprox.",
+      "fecha_estreno": "14/02/2015",
+      "fecha_finalizacion": "09/05/2015",
+      "sinopsis": "Sonia Miller, una médica pediatra de Buenos Aires, decide comenzar una nueva etapa profesional en un hospital de la provincia de Misiones. El encuentro con una realidad social diferente la lleva a replantearse sus prioridades, sus vínculos y su propia vida.",
+      "productora": "Zoelle Producciones",
+      "director": [
+        "Sabrina Farji"
+      ],
+      "guion": "Sabrina Farji, Romina Ríssolo, Ramiro San Honorio y Julia Scarone",
+      "musica": "Christian Basso y Tonolec",
+      "tipo_emision": "Semanal",
+      "fuente": "Observatorio de Ficción Televisiva - UNQ",
+      "fuente_url": "https://observatorioficcion.web.unq.edu.ar/2018/01/23/fronteras/"
+    },
+    {
+      "id": "V369",
+      "title": "La celebración",
+      "type": "serie",
+      "year": "2014",
+      "channel": "Telefe",
+      "air_channels": [
+        "Telefe",
+        "Canal 12 de Misiones",
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Telefe",
+          "premiere_date": "23/02/2014",
+          "horario": "Domingos 23:30hs",
+          "tipo_emision": "Semanal"
+        },
+        {
+          "channel": "Canal 12 de Misiones",
+          "premiere_date": "07/02/2014",
+          "horario": "Viernes 22:00hs",
+          "tipo_emision": "Semanal"
+        },
+        {
+          "channel": "TV Pública",
+          "premiere_date": "2016"
+        }
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "genre": "Drama",
+      "actors": [
+        "Agustina Cherri",
+        "Carlos Belloso",
+        "Susú Pecoraro",
+        "Verónica Llinás",
+        "Mercedes Morán",
+        "Lucrecia Blanco",
+        "Andrea Bonelli",
+        "Nicolás Francella",
+        "Laura Conforte",
+        "Martín Buzzo",
+        "Ana Pauls",
+        "Ernesto Larrese",
+        "Elías Viñoles",
+        "Mimí Ardú",
+        "Roly Serrano",
+        "Cecilia Rossetto",
+        "Nazareno Casero",
+        "Gastón Soffritti",
+        "Andrea Pietra",
+        "Martín Seefeld",
+        "Vera Spinetta",
+        "Antonio Birabent",
+        "Julieta Ortega",
+        "Lucas Escariz",
+        "Natalia Figueiras",
+        "Rosario Ortega",
+        "Martina Juncadella",
+        "Michel Noher",
+        "Norma Pons",
+        "Mercedes Scápola",
+        "Jorge Suárez",
+        "Gonzalo Urtizberea",
+        "Claudia Lapacó",
+        "Luis Machín",
+        "Mónica Villa",
+        "Fabián Mazzei",
+        "Adrián Navarro",
+        "María Onetto",
+        "Guillermo Pfening",
+        "Ailín Salas",
+        "Malena Sánchez",
+        "Romina Gaetani",
+        "Emilia Mazer",
+        "Maite Lanata",
+        "Maju Lozano",
+        "Martina Gusmán",
+        "Mario Verón",
+        "Marta Lubos",
+        "Federico Salles"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2014-la-celebracion-telefe-contar-poster280x420.webp",
+      "subtitle": "Unitario con elenco rotativo",
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "horario": "Domingos 23:30hs",
+      "capitulos": 13,
+      "duracion": "60 minutos",
+      "fecha_estreno": "23/02/2014",
+      "fecha_finalizacion": "25/05/2014",
+      "sinopsis": "Cumpleaños, aniversarios y otras fechas especiales sirven como escenario para historias independientes en las que los personajes enfrentan conflictos personales y familiares, revisan sus decisiones y atraviesan momentos decisivos de sus vidas.",
+      "productora": "Underground Producciones",
+      "director": [
+        "Javier Van de Couter"
+      ],
+      "guion": "Javier Van de Couter y Alejandro Quesada",
+      "creador": "Sebastián Ortega",
+      "produccion_ejecutiva": "Pablo Flores y Leandro Culell",
+      "musica": "Elvio Gómez",
+      "tipo_emision": "Semanal",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/La_celebraci%C3%B3n_(serie_de_televisi%C3%B3n)"
+    },
+    {
       "id": "P2045",
       "title": "Gutiérrez is Mai Nem",
       "type": "serie",
