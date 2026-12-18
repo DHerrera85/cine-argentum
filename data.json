@@ -11977,13 +11977,49 @@
       "platform": "Disney+",
       "actors": [
         "Agustín Bernasconi",
-        "Abril Schapo"
+        "Abril Schapo",
+        "Miguel Ángel Rodríguez",
+        "Luis Ziembrowski",
+        "Nazareno Casero",
+        "Matías Mayer",
+        "Camila Mateos",
+        "Teo D'Elía",
+        "Jazmín Riera",
+        "Mariel Neira",
+        "Magela Zanotta"
       ],
       "genre": "Drama",
-      "image": "images/verticals/2027-lasreglasdelboxeador-poster280x420.webp",
+      "image": "images/verticals/2027-las-reglas-del-boxeador-disney-hulu-poster280x420.webp",
       "orientation": "vertical",
-      "release_date": "01/01/2027",
-      "subtitle": "Drama"
+      "release_date": "22/01/2027",
+      "subtitle": "Drama",
+      "platforms": [
+        "Disney+"
+      ],
+      "status": "Próximamente",
+      "tipo_emision": "Serie",
+      "capitulos": 10,
+      "poster_gallery": [
+        {
+          "image": "images/verticals/2027-las-reglas-del-boxeador-disney-hulu-poster280x420.webp",
+          "label": "Póster principal"
+        },
+        {
+          "image": "images/verticals/2027-lasreglasdelboxeador-poster280x420.webp",
+          "label": "Póster alternativo"
+        }
+      ],
+      "horizontal_image": "images/horizontals-1024x576/2027-las-reglas-del-boxeador-hulu-disney-poster1024x576.webp",
+      "sinopsis": "Harry, un joven que participa en peleas clandestinas, se adentra en el mundo del boxeo para investigar la muerte de su hermano. Allí conoce a Abby, quien también busca respuestas sobre una pérdida reciente. Entre combates, rivalidades y secretos, ambos deberán enfrentarse a las heridas de su pasado y descubrir una verdad que podría cambiar sus vidas.",
+      "productora": "PEGSA",
+      "director": [
+        "Sebastián Pivotto"
+      ],
+      "guion": [
+        "Pablo Junovich"
+      ],
+      "fuente": "Disney Prensa Latinoamérica",
+      "fuente_url": "https://prensa.disneylatino.com/novedades/las-reglas-del-boxeador-estrena-el-22-de-enero-en-hulu-en-disney+"
     },
     {
       "id": "P2048",
