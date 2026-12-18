@@ -15416,7 +15416,7 @@
       "orientation": "vertical",
       "image": "images/verticals/1998-veranodel98-temporada2-1999-poster280x420.webp",
       "type": "serie",
-      "horizontal_image": "",
+      "horizontal_image": "images/horizontals-1024x576/1999-verano-del-98-segunda-temporada-telefe-poster1024x576.webp",
       "juveniles_rows": [
         "hits-2000"
       ],
@@ -23843,7 +23843,8 @@
       ],
       "cable_broadcasts": [
         {
-          "channel": "Boomerang"
+          "channel": "Boomerang",
+          "image": "images/verticals/2000-chiquititas-telefe-boomerang-poster280x420.webp"
         }
       ],
       "genre": "Infantil",
@@ -23890,6 +23891,21 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        }
+      ],
+      "horizontal_image": "images/horizontals-1024x576/2000-chiquititas-telefe-poster1024x576.webp",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/2000-chiquititas-poster280x420-v2.webp",
+          "label": "Póster principal"
+        },
+        {
+          "image": "images/verticals/2000-chiquititas-poster280x420.webp",
+          "label": "Póster alternativo"
+        },
+        {
+          "image": "images/verticals/2000-chiquititas-telefe-boomerang-poster280x420.webp",
+          "label": "Emisión por Boomerang"
         }
       ]
     },

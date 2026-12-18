@@ -1650,6 +1650,7 @@
     /* CONTAR AND TELEFE - DARK THEME TRANSPARENT */
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="flow-logo-normalized.webp" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="tec-tv-logo-white-transparent.webp" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="Boomerang_2006-2008_logo.webp" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="contar-logo" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="tv-publica-white-transparent" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="television-argentina-2016-white-transparent" i],
@@ -3223,7 +3224,7 @@
             { desde: 1990, hasta: 9999, archivo: 'TNT-Logo.png' }
           ],
           'boomerang': [
-            { desde: 2006, hasta: 2008, archivo: 'Boomerang_2006-2008_logo.svg' }
+            { desde: 2006, hasta: 2008, archivo: 'Boomerang_2006-2008_logo.webp' }
           ],
           'disney channel': [
             { desde: 1990, hasta: 9999, archivo: 'disney-channel-logo-transparent.png' }
@@ -3416,6 +3417,18 @@
           var variante = variantes.find(function (logo) {
             return anio >= logo.desde && anio <= logo.hasta;
           });
+
+
+          if (!variante && clave === 'boomerang' &&
+              variantes.length === 1 &&
+              anio === Number(item.year) &&
+              Array.isArray(item.cable_broadcasts) &&
+              item.cable_broadcasts.some(function (b) {
+                return normalizarCanal(b.channel) === clave &&
+                  obtenerAnioEmision(b) === null;
+              })) {
+            variante = variantes[0];
+          }
 
           return variante ? 'images/logos/' + encodeURIComponent(variante.archivo) : '';
         }
