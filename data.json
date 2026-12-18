@@ -31749,6 +31749,101 @@
           "image": "images/verticals/1990-amigossonlosamigos-telefe-poster280x420.webp"
         }
       ]
+    },
+    {
+      "id": "V379",
+      "title": "Post Mortem",
+      "type": "serie",
+      "year": "2020",
+      "channel": "Flow",
+      "platforms": [
+        "Flow",
+        "Contar"
+      ],
+      "platform_releases": [
+        {
+          "platform": "Flow",
+          "release_date": "08/10/2020",
+          "release_type": "Estreno"
+        },
+        {
+          "platform": "Contar",
+          "release_date": "24/05/2022",
+          "release_type": "Disponibilidad posterior"
+        }
+      ],
+      "genre": "Thriller",
+      "actors": [
+        "Julieta Zylberberg",
+        "Esteban Pérez",
+        "Alejandro Awada",
+        "Diego Velázquez",
+        "Rafael Spregelburd",
+        "Darío Barassi",
+        "Belén Chavanne",
+        "Claudio Tolcachir",
+        "Juan Gil Navarro",
+        "Jorge Marrale",
+        "Eugenia Alonso"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2020-post-mortem-flow-tec-contar-poster280x420.webp",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/2020-post-mortem-flow-tec-contar-poster280x420.webp",
+          "label": "Póster principal"
+        }
+      ],
+      "horizontal_image": "images/horizontals-1024x576/2020-post-mortem-flow-contar-tec-tv-slide1024x576.webp",
+      "subtitle": "Thriller",
+      "release_date": "08/10/2020",
+      "fecha_estreno": "08/10/2020",
+      "capitulos": 8,
+      "duracion": "24 minutos",
+      "tipo_emision": "Serie",
+      "productora": "Story Lab, TEC TV",
+      "director": "Diego Palacio",
+      "creadores": [
+        "Nacho Viale",
+        "Diego Palacio"
+      ],
+      "guion": [
+        "Lucas Molteni",
+        "Luciana Porchietto"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar",
+        "tv-streaming"
+      ],
+      "sinopsis": "Dos periodistas comienzan a investigar casos criminales desde la perspectiva de la ciencia forense. Durante las investigaciones, Florencia recupera recuerdos traumáticos de su pasado que la impulsan a buscar justicia.",
+      "fuente": "Argentina.gob.ar",
+      "fuente_url": "https://www.argentina.gob.ar/noticias/la-serie-post-mortem-llega-contar",
+      "fuentes": [
+        {
+          "nombre": "Argentina.gob.ar",
+          "url": "https://www.argentina.gob.ar/noticias/la-serie-post-mortem-llega-contar"
+        },
+        {
+          "nombre": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Post_mortem_(serie_de_televisi%C3%B3n_argentina)"
+        },
+        {
+          "nombre": "Argentina.gob.ar - TEC TV",
+          "url": "https://www.argentina.gob.ar/noticias/tectv-presenta-la-serie-post-mortem-un-policial-en-el-que-participan-cientistas-forenses"
+        }
+      ],
+      "air_channels": [
+        "TEC TV"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TEC TV",
+          "year": 2022,
+          "premiere_date": "13/04/2022",
+          "horario": "Miércoles 22:00, viernes 23:30 y domingos 23:00",
+          "tipo_emision": "Semanal"
+        }
+      ]
     }
   ]
 }

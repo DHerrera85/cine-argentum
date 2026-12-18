@@ -27,7 +27,7 @@
       countId: 'unitarios-tv-streaming-count',
       category: 'tv-streaming',
       order: [
-        'V219', 'V220', 'V221', 'V179',
+        'V379', 'V219', 'V220', 'V221', 'V179',
         'V222', 'V223', 'V224', 'V225',
         'V226', 'V227', 'V228', 'V229',
         'V230', 'V180', 'V231', 'V232'
