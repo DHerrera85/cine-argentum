@@ -28868,6 +28868,16 @@
           "tipo_emision": "Tira Diaria",
           "rating": "3,8"
         }
+      ],
+      "poster_gallery": [
+        {
+          "image": "images/verticals/2025-hija-del-fuego-disney-hulu-poster280x420.webp",
+          "label": "Póster principal"
+        },
+        {
+          "image": "images/verticals/hija-del-fuego-poster-280x420-v1.webp",
+          "label": "Póster alternativo"
+        }
       ]
     },
     {
