@@ -461,6 +461,30 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1994-1999-causa-comun-canal13-non-scripted-talk-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0040",
+      "title": "Este es el Show",
+      "year": "2010",
+      "end_year": "2013",
+      "channel": "Canal 13",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2010-2013-este-es-el-show-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2010-2013-este-es-el-show-canal13-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0041",
+      "title": "Este es el Show",
+      "year": "2014",
+      "end_year": "2017",
+      "channel": "Canal 13",
+      "genre": "Magazine",
+      "subtitle": "Magazine",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2014-2017-este-es-el-show-canal13-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2014-2017-este-es-el-show-canal13-non-scripted-magazine-slide-1024x576.webp"
     }
   ]
 }
