@@ -41,6 +41,40 @@
     return out;
   }
 
+  function getPendingReleaseForYears(item, years) {
+    var candidates = [];
+
+    function add(record) {
+      if (!record) return;
+
+      var year = Number(record.release_year);
+
+      if (!Number.isInteger(year) || year < 1900) return;
+
+      if (parseTimelineDate(
+        record.release_date || record.fecha_estreno
+      )) return;
+
+      if (years.length &&
+          years.indexOf(String(year)) === -1) return;
+
+      candidates.push({
+        year: year,
+        image: record.image || ''
+      });
+    }
+
+    add(item);
+
+    if (Array.isArray(item.temporadas)) {
+      item.temporadas.forEach(add);
+    }
+
+    return candidates.sort(function(a, b) {
+      return b.year - a.year;
+    })[0] || null;
+  }
+
   function getReleaseCandidates(item) {
     var candidates = [];
 
@@ -226,6 +260,8 @@
       today.setHours(0, 0, 0, 0);
       return releaseDate.getTime() > today.getTime();
     }
+
+    if (getPendingReleaseForYears(item, [])) return true;
 
     var year = normalizeYear(
       yearValue !== undefined ? yearValue : item.year
@@ -777,7 +813,10 @@
             String(best.date.getFullYear())
           ) !== -1;
 
-        if (!yearMatch && !releaseYearMatch) {
+        var pendingMatch = mode === 'upcoming' &&
+          getPendingReleaseForYears(item, years);
+
+        if (!yearMatch && !releaseYearMatch && !pendingMatch) {
           return false;
         }
 
@@ -853,7 +892,20 @@
           years
         );
 
-        if (dynamicChannelUpcoming && !best) {
+        var pending = mode === 'upcoming'
+          ? getPendingReleaseForYears(item, years)
+          : null;
+
+        if (pending && best && best.date > today &&
+            (!years.length || years.indexOf(
+              String(best.date.getFullYear())
+            ) !== -1)) {
+          pending = null;
+        }
+
+        if (pending) best = null;
+
+        if (dynamicChannelUpcoming && !best && !pending) {
           var timelineDate = parseTimelineDate(
             item.fecha_estreno ||
             item.release_date ||
@@ -879,7 +931,9 @@
           best ? best.date : null;
 
         var bestImage =
-          best &&
+          pending && pending.image
+            ? pending.image
+            : best &&
             best.imageOverride &&
             String(best.imageOverride).trim()
             ? String(best.imageOverride).trim()
@@ -918,6 +972,7 @@
             itemType,
 
           year:
+            pending ? String(pending.year) :
             item.year &&
               String(item.year).trim()
               ? String(item.year).trim()

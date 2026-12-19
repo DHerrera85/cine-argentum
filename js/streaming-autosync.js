@@ -201,6 +201,8 @@
  */
         var status = normalize(item.status);
 
+        if (Number(item.release_year) >= 1900) return null;
+
         if (
             status === "en produccion" ||
             status === "proximamente"
@@ -1153,6 +1155,7 @@
                                 upcomingDate !== null ||
                                 status === "en produccion" ||
                                 status === "proximamente" ||
+                                Number(item.release_year) >= 1900 ||
                                 Number(item.year) >
                                 today.getFullYear()
                             );

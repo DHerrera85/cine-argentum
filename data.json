@@ -7737,7 +7737,7 @@
       "viewers": "-",
       "producer": "Netflix",
       "director": "Alex de la Iglesia",
-      "release_date": "31/12/2026",
+      "release_date": "18/12/2026",
       "subtitle": "Comedia"
     },
     {
@@ -7794,8 +7794,9 @@
       "viewers": "-",
       "producer": "Netflix",
       "director": "Damián Szifron",
-      "release_date": "-",
-      "subtitle": "Comedia"
+      "release_date": null,
+      "subtitle": "Comedia",
+      "release_year": 2027
     },
     {
       "id": "P2044",
@@ -7855,7 +7856,9 @@
       "image": "images/verticals/el-futuro-es-nuestro-poster-280x420.webp",
       "subtitle": "Thriller",
       "sinopsis": "Ambientada en el año 2047, la trama sigue a un oficial de policía que arresta a un joven predicador con la capacidad de predecir el futuro. A partir de este evento, el líder comienza a inspirar una poderosa revolución espiritual en un continente azotado por el cambio climático y un nuevo orden.",
-      "producer": "Netflix"
+      "producer": "Netflix",
+      "release_date": null,
+      "release_year": 2027
     },
     {
       "id": "V310",
@@ -7872,7 +7875,9 @@
       "image": "images/verticals/el-ruso-poster-280x420.webp",
       "subtitle": "Thriller",
       "sinopsis": "Narra la historia de \"El Ruso\", un cantante de tango con raíces judías que es engañado por un supuesto cazatalentos y llevado durante la Segunda Guerra Mundial al corazón de la Alemania Nazi bajo una falsa oferta laboral.",
-      "producer": "Netflix"
+      "producer": "Netflix",
+      "release_date": null,
+      "release_year": 2027
     },
     {
       "id": "V311",
@@ -7892,7 +7897,9 @@
       "image": "images/verticals/tiempo-al-tiempo-poster-280x420.webp",
       "subtitle": "Comedia",
       "sinopsis": "Cuenta la historia de Bruno y Florencia, dos jóvenes de los años 90 que tienen planes para un futuro juntos pero, bajo circunstancias inexplicables, él desaparece repentinamente. 30 años más tarde, Bruno regresa intacto. Para él sólo pasaron unas horas, mientras que para Florencia, 3 décadas.",
-      "producer": "Underground"
+      "producer": "Underground",
+      "release_date": null,
+      "release_year": 2027
     },
     {
       "id": "V312",
@@ -7913,10 +7920,11 @@
       "image": "images/verticals/sanamente-2026-poster-280x420.webp",
       "subtitle": "Comedia",
       "capitulos": 8,
-      "release_date": "01/02/2027",
+      "release_date": null,
       "sinopsis": "Sanamente sigue a un grupo de personas con distintos problemas de salud mental que terminan conviviendo bajo un mismo techo. Juntos intentan construir una red de apoyo mientras enfrentan sus conflictos personales, los prejuicios sociales y la búsqueda de bienestar.",
       "producer": "Adrián Suar",
-      "tipo_emision": "Serie"
+      "tipo_emision": "Serie",
+      "release_year": 2027
     },
     {
       "id": "V313",
@@ -8156,7 +8164,8 @@
           "url": "https://www.todotvnews.com/america-tv-anticipa-su-nueva-ficcion-vertical-la-escena-prohibida/"
         }
       ],
-      "streaming_row": "ficciones_verticales"
+      "streaming_row": "ficciones_verticales",
+      "release_year": 2027
     },
     {
       "id": "V318",
@@ -8178,9 +8187,10 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-sangre-netflix-serie-poster280x420.webp",
       "subtitle": "Thriller",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
-      "sinopsis": "Una historia de venganza, secretos y amores prohibidos."
+      "sinopsis": "Una historia de venganza, secretos y amores prohibidos.",
+      "release_year": 2027
     },
     {
       "id": "V319",
@@ -8204,7 +8214,7 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-plata-quemada-serie-netflix-poster280x420.webp",
       "subtitle": "Thriller",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
       "sinopsis": "Una historia sobre un violento asalto y un amor llevado al límite, basada en la novela de Ricardo Piglia.",
       "producciones_relacionadas": [
@@ -8214,7 +8224,8 @@
           "meta": "Adaptación cinematográfica",
           "image": "images/verticals/plata-quemada-2000-poster-280x420.webp"
         }
-      ]
+      ],
+      "release_year": 2027
     },
     {
       "id": "V320",
@@ -8234,9 +8245,10 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-la-torre-netflix-serie-poster280x420.webp",
       "subtitle": "Thriller",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
-      "sinopsis": "Dos jóvenes hermanos se adentran en una aventura criminal que pondrá a prueba su vínculo y los enfrentará a un mundo cada vez más peligroso."
+      "sinopsis": "Dos jóvenes hermanos se adentran en una aventura criminal que pondrá a prueba su vínculo y los enfrentará a un mundo cada vez más peligroso.",
+      "release_year": 2027
     },
     {
       "id": "V321",
@@ -8251,10 +8263,11 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-la-ciudad-netflix-serie-poster280x420.webp",
       "subtitle": "Drama",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
       "sinopsis": "Una nueva serie ambientada en la ciudad de Rosario, Santa Fe, que explora los lazos familiares, la fe en el fútbol y la vida en el barrio La Granada.",
-      "producer": "Pampa Films"
+      "producer": "Pampa Films",
+      "release_year": 2027
     },
     {
       "id": "V322",
@@ -11963,10 +11976,11 @@
       "channel": "Disney+",
       "platform": "Disney+",
       "genre": "Comedia",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "image": "images/verticals/2026-lajefaaunquenoloquiera-poster280x420.webp",
       "orientation": "vertical",
-      "subtitle": "Comedia"
+      "subtitle": "Comedia",
+      "release_year": 2027
     },
     {
       "id": "P2047",
@@ -12150,8 +12164,9 @@
       ],
       "image": "images/verticals/2026-todo-poster280x420.webp",
       "orientation": "vertical",
-      "release_date": "01/01/2027",
-      "subtitle": "Comedia"
+      "release_date": null,
+      "subtitle": "Comedia",
+      "release_year": 2027
     },
     {
       "id": "P2052",
@@ -12317,10 +12332,11 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-el-amor-es-otra-cosa-serie-netflix-poster280x420-v2.webp",
       "subtitle": "Drama",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
       "sinopsis": "Tres mujeres que se conocen por un accidente con sus perros terminan descubriendo qué lugar ocupan el amor y la libertad en sus propias vidas.",
-      "director": "Daniel Barone"
+      "director": "Daniel Barone",
+      "release_year": 2027
     },
     {
       "id": "P2056",
@@ -12340,8 +12356,9 @@
       "viewers": "-",
       "producer": "Buena Vista International, Pampa Films",
       "director": "Gabriel Nesci",
-      "release_date": "01/01/2027",
-      "subtitle": "Familiar"
+      "release_date": null,
+      "subtitle": "Familiar",
+      "release_year": 2027
     },
     {
       "id": "P2057",
@@ -12394,8 +12411,9 @@
       "viewers": "-",
       "producer": "Infinity Hill, Amazon MGM Studios",
       "director": "Armando Bo",
-      "release_date": "01/01/2027",
-      "subtitle": "Drama"
+      "release_date": null,
+      "subtitle": "Drama",
+      "release_year": 2027
     },
     {
       "id": "P2059",
@@ -12415,8 +12433,9 @@
       ],
       "image": "images/verticals/2027-te-odio-te-amo-primevideo-poster280x420.webp",
       "orientation": "vertical",
-      "release_date": "01/01/2027",
-      "subtitle": "Juvenil"
+      "release_date": null,
+      "subtitle": "Juvenil",
+      "release_year": 2027
     },
     {
       "id": "P2060",
@@ -12431,9 +12450,10 @@
       "actors": [],
       "orientation": "vertical",
       "image": "images/verticals/2027-que-paso-con-bonorino-primevideo-poster280x420.webp",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "productora": "Underground Contenidos",
-      "subtitle": "Thriller"
+      "subtitle": "Thriller",
+      "release_year": 2027
     },
     {
       "id": "P2061",
@@ -12952,9 +12972,10 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-umana-netflix-pelicula-poster280x420.webp",
       "subtitle": "Romance",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
-      "sinopsis": "Una escritora bloqueada emocionalmente ve su vida trastocada cuando acepta convivir con un androide de apariencia humana, obligándola a enfrentar nuevamente aquello que más teme: volver a sentir."
+      "sinopsis": "Una escritora bloqueada emocionalmente ve su vida trastocada cuando acepta convivir con un androide de apariencia humana, obligándola a enfrentar nuevamente aquello que más teme: volver a sentir.",
+      "release_year": 2027
     },
     {
       "id": "P2076",
@@ -12973,9 +12994,10 @@
       "orientation": "vertical",
       "image": "images/verticals/2027-volver-a-brillar-netflix-pelicula-poster280x420.webp",
       "subtitle": "Comedia",
-      "release_date": "01/01/2027",
+      "release_date": null,
       "status": "En Producción",
-      "sinopsis": "Una comedia romántica que funciona como una carta de amor al oficio de la actuación."
+      "sinopsis": "Una comedia romántica que funciona como una carta de amor al oficio de la actuación.",
+      "release_year": 2027
     },
     {
       "id": "P2077",
@@ -19638,7 +19660,7 @@
       "orientation": "vertical",
       "image": "images/verticals/zambrano-poster-280x420.webp",
       "subtitle": "Comedia",
-      "release_date": "-",
+      "release_date": null,
       "capitulos": "-",
       "sinopsis": "Zambrano es un exitoso abogado penalista cuya brillante carrera contrasta con el fracaso de su vida familiar. La serie explora el mundo del poder judicial y las contradicciones personales de un hombre ambivalente.",
       "producciones_relacionadas": [
@@ -19648,7 +19670,8 @@
           "meta": "Serie original · Zambrano es spin-off",
           "image": "images/verticals/el-encargado-temporada-4-poster-280x420.webp"
         }
-      ]
+      ],
+      "release_year": 2027
     },
     {
       "id": "v301",
@@ -19669,9 +19692,10 @@
       "orientation": "vertical",
       "image": "images/verticals/crimen-desorganizado-poster-280x420.webp",
       "subtitle": "Thriller",
-      "release_date": "-",
+      "release_date": null,
       "capitulos": "-",
-      "sinopsis": "Un grupo de ladrones, desconocidos entre sí, roba un banco y se reúne en una casa para cobrar su botín. Cuando descubren que el dinero ha desaparecido y quienes los contrataron lo buscan, comienza el verdadero juego de engaños y traiciones."
+      "sinopsis": "Un grupo de ladrones, desconocidos entre sí, roba un banco y se reúne en una casa para cobrar su botín. Cuando descubren que el dinero ha desaparecido y quienes los contrataron lo buscan, comienza el verdadero juego de engaños y traiciones.",
+      "release_year": 2027
     },
     {
       "id": "V302",
@@ -24478,8 +24502,10 @@
         },
         {
           "numero": 2,
-          "release_date": "31/12/2026",
-          "image": "images/verticals/viudas-negras-segunda-temporada-poster-280x420.webp"
+          "release_date": null,
+          "image": "images/verticals/viudas-negras-segunda-temporada-poster-280x420.webp",
+          "release_year": 2027,
+          "year": "2027"
         }
       ]
     },
@@ -24891,9 +24917,11 @@
         },
         {
           "numero": 3,
-          "release_date": "01/01/2027",
+          "release_date": null,
           "status": "En producción",
-          "image": "images/verticals/2027-porno-y-helado-tercera-temporada-primevideo-poster-280x420.webp"
+          "image": "images/verticals/2027-porno-y-helado-tercera-temporada-primevideo-poster-280x420.webp",
+          "release_year": 2027,
+          "year": "2027"
         }
       ]
     },
@@ -25706,9 +25734,10 @@
           "numero": 2,
           "year": "2027",
           "status": "En producción",
-          "release_date": "01/01/2027",
+          "release_date": null,
           "image": "images/verticals/2027-menem-segundatemporada-primevideo-poster280x420.webp",
-          "horizontal_image": "images/horizontals-1024x576/2027-menem-segundatemporada-primevideo-slide-1024x576.webp"
+          "horizontal_image": "images/horizontals-1024x576/2027-menem-segundatemporada-primevideo-slide-1024x576.webp",
+          "release_year": 2027
         }
       ]
     },
@@ -31720,7 +31749,9 @@
           "meta": "Serie original",
           "image": "images/verticals/en-terapia-poster-280x420.png"
         }
-      ]
+      ],
+      "release_date": null,
+      "release_year": 2027
     },
     {
       "id": "T0158",

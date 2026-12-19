@@ -57,8 +57,22 @@
     const today = new Date();
     today.setHours(0, 0, 0, 0);
 
-    const upcoming = items.filter(item => item.image && releaseDate(item) && releaseDate(item) > today)
-      .sort((a, b) => releaseDate(a) - releaseDate(b));
+    const upcoming = items.filter(item => {
+      const date = releaseDate(item);
+      return item.image && (
+        date ? date > today : Number(item.release_year) >= 1900
+      );
+    }).sort((a, b) => {
+      const dateA = releaseDate(a);
+      const dateB = releaseDate(b);
+
+      if (dateA && dateB) return dateA - dateB;
+      if (dateA) return -1;
+      if (dateB) return 1;
+
+      return Number(a.release_year) - Number(b.release_year) ||
+        String(a.title).localeCompare(String(b.title), 'es');
+    });
 
     for (const item of upcoming) {
       const card = document.createElement('li');
@@ -66,7 +80,11 @@
       const a = link(item);
       a.append(poster(item, item.image), text('h3', item.title || '', 'disney-card-name'));
       const d = releaseDate(item);
-      a.append(text('p', d.toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' }), 'disney-card-detail'));
+      a.append(text('p',
+        d ? d.toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' })
+          : 'Pr\u00f3ximamente ' + item.release_year,
+        'disney-card-detail'
+      ));
       card.append(a);
       upcomingTrack.append(card);
     }

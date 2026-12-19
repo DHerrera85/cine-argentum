@@ -1263,6 +1263,7 @@ function isNetflixUpcomingSeries(item) {
 
   return (
     status === 'en produccion' ||
+    (releaseValue === null && Number(item.release_year) >= 1900) ||
     (
       releaseValue !== null &&
       releaseValue > todayValue
@@ -1595,6 +1596,7 @@ function isNetflixUpcomingMovie(item) {
 
   return (
     status === 'en produccion' ||
+    (releaseValue === null && Number(item.release_year) >= 1900) ||
     (
       releaseValue !== null &&
       releaseValue > todayValue
@@ -1878,6 +1880,11 @@ function renderPlatformCarousel(options) {
 
 function isMovieReleased(movie) {
   if (!movie) return false;
+
+  if (Number(movie.release_year) >= 1900 &&
+      parseReleaseDateValue(
+        movie.release_date || movie.fecha_estreno
+      ) === null) return false;
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);

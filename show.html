@@ -2282,6 +2282,9 @@
           if (!temp || typeof temp !== 'object') return null;
           if (hasValue(temp.fecha_estreno)) return temp.fecha_estreno;
           if (hasValue(temp.release_date)) return temp.release_date;
+          if (hasValue(temp.release_year)) {
+            return 'Pr\u00f3ximamente ' + temp.release_year;
+          }
           if (hasValue(temp.year)) return temp.year;
           return null;
         }
@@ -2441,6 +2444,12 @@
         imgSrc = hasValue(imgSrc) ? String(imgSrc).replace(/ /g, '%20') : placeholderV;
         if (hasValue(fechaEstrenoValue)) {
           fechaEstrenoRow = '<dt>Fecha de estreno</dt><dd>' + fechaEstrenoValue + '</dd>';
+        }
+
+        if (!fechaEstrenoRow && hasValue(item.release_year)) {
+          fechaEstrenoRow = '<dt>Estreno previsto</dt><dd>' +
+            escapeDetailText(item.release_year) +
+            ' (sin fecha confirmada)</dd>';
         }
 
         var fechasTemporadas = [];
