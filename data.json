@@ -31891,6 +31891,97 @@
           "tipo_emision": "Semanal"
         }
       ]
+    },
+    {
+      "id": "V380",
+      "title": "Cromo",
+      "year": "2015",
+      "channel": "TV Pública",
+      "genre": "Thriller",
+      "actors": [
+        "Germán Palacios",
+        "Guillermo Pfening",
+        "Emilia Attias",
+        "Alberto Ajaka",
+        "Moro Anghileri",
+        "Luis Machín",
+        "Daniel Veronese",
+        "Malena Sánchez",
+        "Valentina Bassi",
+        "María Ucedo",
+        "Esteban Bigliardi"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2015-cromo-tec-tv-canal-7-contar-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2015-cromo-tec-tv-canal-7-contar-poster1024x576.webp",
+      "type": "serie",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "subtitle": "Thriller ambiental",
+      "capitulos": 12,
+      "duracion": "45 minutos aprox.",
+      "fecha_estreno": "06/10/2015",
+      "sinopsis": "La misteriosa muerte de una científica que investiga la contaminación ambiental en Corrientes lleva a su esposo y a un colega a descubrir una trama de intereses económicos que amenaza sus vidas.",
+      "productora": "Historias Cinematográficas",
+      "tipo_emision": "Semanal",
+      "director": [
+        "Lucía Puenzo",
+        "Nicolás Puenzo",
+        "Pablo Fendrik"
+      ],
+      "guion": [
+        "Lucía Puenzo",
+        "Sergio Bizzio",
+        "Leonel D'Agostino"
+      ],
+      "air_channels": [
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "TV Pública",
+          "premiere_date": "06/10/2015",
+          "end_date": "22/12/2015",
+          "tipo_emision": "Semanal"
+        }
+      ],
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Cromo_(serie_de_televisi%C3%B3n)"
+    },
+    {
+      "id": "V381",
+      "title": "Noche de Paz",
+      "year": "2017",
+      "genre": "Comedia",
+      "actors": [
+        "Mirta Busnelli",
+        "Mercedes Scápola",
+        "Maida Andrenacci",
+        "Juan Grandinetti"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2017-noche-de-paz-contar-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2017-noche-de-paz-contar-poster1024x576.webp",
+      "type": "serie",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "subtitle": "Serie web",
+      "capitulos": 6,
+      "sinopsis": "La familia Brunetti se prepara para celebrar la Navidad bajo la organización de Nora, una madre fanática de la Nochebuena. Entre invitados, regalos, comidas y conflictos familiares, cada episodio aborda con humor las situaciones propias de las fiestas.",
+      "guion": [
+        "Agustina Levati",
+        "Pedro Levati"
+      ],
+      "fuente": "Televisión Pública",
+      "fuente_url": "https://www.canal7.com.ar/post/noche-de-paz"
     }
   ]
 }
