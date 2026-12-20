@@ -4727,7 +4727,7 @@
       ],
       "synopsis": "Cuatro alumnos se esconden en el sótano para faltar a clase y se ven obligados a aceptar a una compañera indeseada. Mientras afloran tensiones y secretos entre ellos, los adultos reaccionan de distintas maneras ante la situación.",
       "channel": "",
-      "image": "images/verticals/caidos-del-mapa-2013-poster-280x420.png",
+      "image": "images/verticals/caidos-del-mapa-2013-poster-280x420.webp",
       "orientation": "vertical",
       "type": "pelicula",
       "subtitle": "Familiar",
@@ -5816,7 +5816,7 @@
       ],
       "synopsis": "Leonel y Paola llevan 12 años casados y su vida familiar funciona a la perfección, pero la pasión parece haberse apagado. Una noche a solas los enfrenta a la pregunta de si aún queda amor y deseo entre ellos.",
       "channel": "",
-      "image": "images/verticals/una-noche-de-amor-2016-poster-280x420.png",
+      "image": "images/verticals/una-noche-de-amor-2016-poster-280x420.webp",
       "orientation": "vertical",
       "type": "pelicula",
       "subtitle": "Romance",
@@ -7671,7 +7671,13 @@
       "producer": "Netflix",
       "director": "Hernán Goldfrid",
       "release_date": "16/10/2026",
-      "subtitle": "Drama"
+      "subtitle": "Drama",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/lo-dejamos-aca-poster-280x420.webp",
+          "label": "Póster alternativo"
+        }
+      ]
     },
     {
       "id": "P2040",
@@ -14734,6 +14740,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ],
       "tipo_emision": "Tira Diaria"
@@ -18103,7 +18115,13 @@
       "fecha_estreno": "1995-03-01",
       "sinopsis": "Leandro Leiva, un comprometido dirigente sindical, se enamora de la hija de un poderoso empresario en medio de un conflicto social que enfrenta a trabajadores y patrones. Entre luchas obreras, intereses enfrentados y un amor imposible, ambos deberán desafiar las diferencias que los separan.",
       "remakes": [],
-      "productora": "Alberto Migré"
+      "productora": "Alberto Migré",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/1995-leandroleivaunsonador-canal9-poster280x420.webp",
+          "label": "Póster alternativo"
+        }
+      ]
     },
     {
       "id": "T0070",

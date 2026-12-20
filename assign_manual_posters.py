@@ -21,7 +21,7 @@ MANUAL_MAPPINGS = {
     "Transmitvah": "transmitzvah-2024-poster-280x420.webp",
     "Bañeros 3, todopoderosos": "baneros-3-2006-poster-280x420.webp",
     "100% lucha: el amo de los clones": "100-lucha-amo-clones-2009-poster-280x420.webp",
-    "Caídos del mapa": "caidos-del-mapa-2013-poster-280x420.png",
+    "Caídos del mapa": "caidos-del-mapa-2013-poster-280x420.webp",
     "Corazón, las alegrías de Pantriste": "corazon-pantriste-poster-2000-280x420.webp",
     "Boogie el aceitoso": "boogie-2009-poster-280x420.webp",
     "Valentina, la película": "valentina-2008-poster-280x420.webp",
