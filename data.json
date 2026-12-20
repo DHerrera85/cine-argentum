@@ -7727,18 +7727,31 @@
         "Adrián Suar",
         "Griselda Siciliani",
         "Benjamín Vicuña",
+        "Violeta Urtizberea",
         "Mike Amigorena",
-        "Martín Garabal"
+        "Martín Garabal",
+        "Mónica Raiola",
+        "Diego Capusotto",
+        "Valentino Petrilli"
       ],
-      "synopsis": "Un marido intenta revertir la crisis de pareja con un festejo de cumpleaños especial para su mujer. Sin embargo, lo que comienza como una velada perfecta pronto se transforma en una noche caótica.",
+      "synopsis": "Julián organiza una fiesta de cumpleaños para Felicitas con la esperanza de salvar su matrimonio. La llegada inesperada de un médium transforma la celebración en una noche caótica, durante la cual los invitados comienzan a revelar sus secretos y conflictos.",
       "channel": "Netflix",
-      "image": "images/verticals/felicidades-poster-280x420.webp",
+      "image": "images/verticals/2026-felicidades-netflix-comedia-pelicula-poster280x420.webp",
       "orientation": "vertical",
       "viewers": "-",
-      "producer": "Netflix",
-      "director": "Alex de la Iglesia",
+      "producer": "Preludio Producciones y Pokeepsie Films",
+      "director": "Álex de la Iglesia",
       "release_date": "18/12/2026",
-      "subtitle": "Comedia"
+      "subtitle": "Comedia",
+      "horizontal_image": "images/horizontals-1024x576/2026-felicidades-netflix-pelicula-comedia-poster1024x576.webp",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/felicidades-poster-280x420.webp",
+          "label": "Póster alternativo"
+        }
+      ],
+      "fuente": "Wikipedia",
+      "fuente_url": "https://es.wikipedia.org/wiki/Felicidades_(pel%C3%ADcula_de_2026)"
     },
     {
       "id": "P2042",
