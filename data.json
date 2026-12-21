@@ -513,7 +513,15 @@
         "id": "chiquititas",
         "title": "Chiquititas"
       },
-      "franchise_role": "pelicula"
+      "franchise_role": "pelicula",
+      "remakes": [
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
+        }
+      ]
     },
     {
       "title": "Sólo por Hoy",
@@ -14798,6 +14806,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ],
       "tipo_emision": "Tira Diaria"
@@ -14849,6 +14863,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ],
       "tipo_emision": "Tira Diaria"
@@ -14898,6 +14918,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ],
       "tipo_emision": "Tira Diaria"
@@ -14958,6 +14984,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ],
       "tipo_emision": "Tira Diaria"
@@ -23543,6 +23575,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ]
     },
@@ -23719,7 +23757,15 @@
       "franchise_role": "spin-off",
       "rating": "3,4",
       "productora": "Cris Morena Group / Dori Media Group",
-      "tipo_emision": "Tira Diaria"
+      "tipo_emision": "Tira Diaria",
+      "remakes": [
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
+        }
+      ]
     },
     {
       "id": "V147",
@@ -23953,6 +23999,12 @@
           "country": "Portugal",
           "year": "2007",
           "image": "images/verticals/chiquititas-portugal-2007.webp"
+        },
+        {
+          "title": "Chiquititas",
+          "country": "Brasil",
+          "year": "2013",
+          "image": "images/verticals/chiquititas-brasil-2013.webp"
         }
       ],
       "horizontal_image": "images/horizontals-1024x576/2000-chiquititas-telefe-poster1024x576.webp",
@@ -31993,7 +32045,7 @@
     {
       "id": "V381",
       "title": "Noche de Paz",
-      "year": "2017",
+      "year": "2016",
       "genre": "Comedia",
       "actors": [
         "Mirta Busnelli",
@@ -32013,7 +32065,7 @@
       ],
       "subtitle": "Serie web",
       "capitulos": 6,
-      "sinopsis": "La familia Brunetti se prepara para celebrar la Navidad bajo la organización de Nora, una madre fanática de la Nochebuena. Entre invitados, regalos, comidas y conflictos familiares, cada episodio aborda con humor las situaciones propias de las fiestas.",
+      "sinopsis": "La familia Brunetti se prepara para celebrar la Navidad bajo la organización de Nora, una madre fanática de la Nochebuena. Entre invitados, regalos, comidas y conflictos familiares, cada episodio aborda con humor las situaciones propias de las fiestas.\n\nEl estreno original de la serie web fue anunciado para el 1 de diciembre de 2016. El 19 de diciembre de 2018, TV Pública anunció su incorporación a Contar. Su segunda temporada, titulada Noche de Amor, consta de siete episodios de doce minutos y estuvo disponible en Contar desde el 11 de abril de 2019.",
       "guion": [
         "Agustina Levati",
         "Pedro Levati"
