@@ -17800,15 +17800,14 @@
         "Enrique Torres"
       ],
       "horizontal_gallery": [
-        "images/horizontals-1024x576/1991-celeste-canal13-slide-1024x576.webp",
-        "images/horizontals-1024x576/1995-celeste-repeticion-telefe-slide-1024x576.webp"
+        "images/horizontals-1024x576/1991-celeste-canal13-slide-1024x576.webp"
       ],
       "air_broadcasts": [
         {
           "channel": "Telefe",
           "horario": "17:00hs",
           "tipo_emision": "Repetición - Octubre 1995",
-          "horizontal_image": "images/horizontals-1024x576/1995-celeste-repeticion-telefe-slide-1024x576.webp"
+          "broadcast_poster": "images/horizontals-1024x576/1991-celeste-telefe-repeticion-poster1024x576.webp"
         }
       ]
     },
@@ -23555,6 +23554,14 @@
       "channel": "Canal 13",
       "cable_channels": [
         "Disney Channel"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Telefe",
+          "horario": "18:30hs",
+          "tipo_emision": "Repetición - Mayo 2012",
+          "broadcast_poster": "images/horizontals-1024x576/2012-floricienta-telefe-repeticion-slide-1024x576.webp"
+        }
       ],
       "cable_broadcasts": [
         {

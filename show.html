@@ -1768,6 +1768,35 @@
     }
 
 </style>
+
+<style id="broadcast-poster-styles">
+  .emision-tv-poster {
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    box-sizing: border-box;
+  }
+
+  .emision-tv-poster img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+
+  @media (max-width: 600px) {
+    .emision-tv-poster {
+      margin-top: 14px;
+      padding-top: 12px;
+    }
+  }
+</style>
+
 </head>
 
 <body>
@@ -3688,9 +3717,43 @@
 
           if (!detalles) return '';
 
+          var posterEmision = '';
+
+          if (
+            typeof emision.broadcast_poster === 'string' &&
+            hasValue(emision.broadcast_poster)
+          ) {
+            var posterPath = emision.broadcast_poster.trim();
+
+            if (
+              /^images\/horizontals-1024x576\/[a-zA-Z0-9_. -]+\.webp$/i
+                .test(posterPath)
+            ) {
+              var posterSrc = escapeDetailText(
+                posterPath.replace(/ /g, '%20')
+              );
+
+              var posterAlt = escapeDetailText(
+                String(item.title || '') +
+                ' - ' + String(emision.channel || '') +
+                ' - ' + String(emision.tipo_emision || '')
+              ).replace(/"/g, '&quot;');
+
+              posterEmision =
+                '<div class="emision-tv-poster">' +
+                '<img src="' + posterSrc +
+                '" alt="' + posterAlt +
+                '" width="1024" height="576"' +
+                ' loading="lazy" decoding="async">' +
+                '</div>';
+            }
+          }
+
           return '<div class="emision-tv-item"><dl>' +
             detalles +
-            '</dl></div>';
+            '</dl>' +
+            posterEmision +
+            '</div>';
         }
 
         /* AUTOMATIC TV REPEATS */
