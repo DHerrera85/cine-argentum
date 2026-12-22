@@ -126,6 +126,14 @@
     "Canal 9": "Canal_9_Argentina_2007-2017.webp",
     "Am\u00e9rica": "america-logo-120x120.png",
     "TV P\u00fablica": "television-argentina-2017-white-logo-transparent-preview.webp"
+},
+  "schedule-2018-11": {
+    "Telefe": "telefe-logo-2010-present.png",
+    "Canal 13": "canal-13-logo-2010-present.png",
+    "Canal 9": "elnueve-ls83-tv-canal-9-whitefont.webp",
+    "Am\u00e9rica": "america-logo-120x120.png",
+    "Net TV": "net-tv-logo-transparent.webp",
+    "TV P\u00fablica": "television-argentina-2017-white-logo-transparent-preview.webp"
 }
 };
 
@@ -229,7 +237,46 @@
     const day = daySelect.value;
     const now = minutes(timeInput.value);
 
-    const orderedChannels = channels;
+    /* tvguia-fiction-priority-2018-11-v1 */
+    const orderedChannels = [...channels];
+
+    if (currentPeriod.id === 'schedule-2018-11') {
+
+      const hasFictionImage = channel => {
+        const entry = activeEntry(channel, day, now);
+
+        return Boolean(
+          entry &&
+          entry.type === 'production' &&
+          entry.production_id &&
+          (
+            entry.image ||
+            productionImages.get(entry.production_id) ||
+            thumbs[entry.production_id]
+          )
+        );
+      };
+
+      orderedChannels.sort(
+        (a, b) =>
+          Number(hasFictionImage(b)) -
+          Number(hasFictionImage(a))
+      );
+
+      const millennialsIndex = orderedChannels.findIndex(channel => {
+        const entry = activeEntry(channel, day, now);
+
+        return entry && entry.production_id === 'V296';
+      });
+
+      if (millennialsIndex !== -1) {
+        const [millennials] = orderedChannels.splice(
+          millennialsIndex, 1
+        );
+
+        orderedChannels.splice(2, 0, millennials);
+      }
+    }
 
     orderedChannels.forEach(channel => {
       const entry = activeEntry(channel, day, now);
