@@ -32073,6 +32073,123 @@
       ],
       "fuente": "Televisión Pública",
       "fuente_url": "https://www.canal7.com.ar/post/noche-de-paz"
+    },
+    {
+      "id": "V382",
+      "title": "La Chica que Limpia",
+      "year": "2017",
+      "channel": "TV Pública",
+      "genre": "Thriller",
+      "actors": [
+        "Antonella Costa",
+        "Beatriz Spelzini",
+        "Martín Rena",
+        "Marcelo Arbach",
+        "Camila Sosa Villada",
+        "Alejo Tolosa",
+        "Hernán Sevilla",
+        "Pablo Tolosa",
+        "Jorge Monteagudo",
+        "Yohana Pereyra",
+        "Eva Bianco"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2017-2018-la-chica-que-limpia-cine-ar-play-contar-television-publica-argentina-thriller-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2017-la-chica-que-limpia-contar-cine-ar-television-publica-thriller-horizontal-1024x576.webp",
+      "type": "serie",
+      "platforms": [
+        "CINE.AR Play",
+        "Contar",
+        "Flow"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar",
+        "suspenso-crimen"
+      ],
+      "subtitle": "Thriller policial",
+      "seasons": 1,
+      "capitulos": 13,
+      "duracion": "26 minutos",
+      "fecha_estreno": "22/08/2017",
+      "horario": "Jueves 22:00hs (TV Pública, 2018)",
+      "tipo_emision": "Semanal",
+      "sinopsis": "Rosa es una madre soltera que trabaja como empleada de limpieza. Una noche, un grupo de mafiosos la obliga a borrar las evidencias de un asesinato. Ante la necesidad de afrontar el tratamiento médico de su hijo, acepta continuar trabajando para ellos y se adentra en el peligroso mundo del crimen organizado.\n\nRealizada en Córdoba, la serie tuvo su estreno argentino en CINE.AR Play el 22 de agosto de 2017. Posteriormente fue emitida por Canal 10 de Córdoba y TV Pública. También estuvo disponible en Contar y se incorporó a Flow el 30 de junio de 2022.",
+      "productora": "Germina Films / Jaque Content",
+      "director": [
+        "Lucas Combina"
+      ],
+      "guion": [
+        "Lucas Combina",
+        "Irene Gissara",
+        "Greta Molas"
+      ],
+      "air_channels": [
+        "Canal 10",
+        "TV Pública"
+      ],
+      "air_broadcasts": [
+        {
+          "channel": "Canal 10",
+          "premiere_date": "09/11/2017",
+          "end_date": "21/12/2017",
+          "tipo_emision": "Semanal"
+        },
+        {
+          "channel": "TV Pública",
+          "premiere_date": "20/09/2018",
+          "horario": "Jueves 22:00hs",
+          "tipo_emision": "Semanal"
+        },
+        {
+          "channel": "TV Pública",
+          "premiere_date": "13/04/2024",
+          "horario": "Sábados 22:00hs",
+          "tipo_emision": "Repetición - Abril 2024"
+        }
+      ],
+      "remakes": [
+        {
+          "title": "La Muchacha que Limpia",
+          "country": "México",
+          "year": "2021",
+          "image": "images/verticals/2021-la-muchacha-que-limpia-mexico-poster280x420.webp"
+        },
+        {
+          "title": "The Cleaning Lady",
+          "country": "Estados Unidos",
+          "year": "2022",
+          "image": "images/verticals/2022-the-cleaning-lady-fox-2022-remakes-usa-la-chica-que-limpia-poster280x420.webp"
+        }
+      ],
+      "fuente": "Jaque Content",
+      "fuente_url": "https://jaquecontent.com/series/la-chica-que-limpia/",
+      "fuentes": [
+        {
+          "nombre": "CINE.AR Play",
+          "url": "https://play.cine.ar/INCAA/produccion/8243",
+          "tipo": "Ficha técnica y elenco"
+        },
+        {
+          "nombre": "Cadena 3",
+          "url": "https://www.cadena3.com/noticia/espectaculos/se-estrena-la-serie-cordobesa-la-chica-que-limpia_190453",
+          "tipo": "Estreno argentino y duración"
+        },
+        {
+          "nombre": "PRODU",
+          "url": "https://www.produ.com/programa/la-chica-que-limpia/",
+          "tipo": "Emisiones y plataformas"
+        },
+        {
+          "nombre": "Televisión Pública",
+          "url": "https://www.tvpublica.com.ar/post/prensa/la-chica-que-limpia-un-policial-con-inquietante-suspenso",
+          "tipo": "Repetición 2024"
+        },
+        {
+          "nombre": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/La_chica_que_limpia",
+          "tipo": "Emisión Canal 10 de Córdoba"
+        }
+      ]
     }
   ]
 }
