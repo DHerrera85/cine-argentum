@@ -19836,15 +19836,35 @@
               "end": "23:00"
             },
             {
+              "type": "production",
+              "title": "La Caída",
+              "days": [
+                "martes"
+              ],
+              "start": "22:00",
+              "end": "23:00",
+              "production_id": "V373",
+              "image": "images/horizontals-1024x576/2018-la-caida-television-publica-argentina-canal-7-contar-slide1024x576.webp"
+            },
+            {
               "type": "program",
               "title": "Yo Digo",
               "days": [
-                "martes",
-                "miércoles",
-                "jueves"
+                "miércoles"
               ],
               "start": "22:00",
               "end": "23:00"
+            },
+            {
+              "type": "production",
+              "title": "La Chica que Limpia",
+              "days": [
+                "jueves"
+              ],
+              "start": "22:00",
+              "end": "23:00",
+              "production_id": "V382",
+              "image": "images/horizontals-1024x576/2017-la-chica-que-limpia-contar-cine-ar-television-publica-thriller-horizontal-1024x576.webp"
             },
             {
               "type": "program",
