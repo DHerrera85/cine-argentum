@@ -32046,6 +32046,7 @@
       "id": "V381",
       "title": "Noche de Paz",
       "year": "2016",
+      "fecha_estreno": "01/12/2016",
       "genre": "Comedia",
       "actors": [
         "Mirta Busnelli",
@@ -32054,8 +32055,8 @@
         "Juan Grandinetti"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/2017-noche-de-paz-contar-poster280x420.webp",
-      "horizontal_image": "images/horizontals-1024x576/2017-noche-de-paz-contar-poster1024x576.webp",
+      "image": "images/verticals/2016-noche-de-paz-contar-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/2016-noche-de-paz-contar-poster1024x576.webp",
       "type": "serie",
       "platforms": [
         "Contar"
