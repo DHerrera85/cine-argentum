@@ -23,6 +23,12 @@
       ]
     },
     {
+      id: 'unitarios-ficciones-contar',
+      countId: 'unitarios-ficciones-contar-count',
+      category: 'ficciones-contar',
+      dynamicContar: true
+    },
+    {
       id: 'unitarios-tv-streaming',
       countId: 'unitarios-tv-streaming-count',
       category: 'tv-streaming',
@@ -346,6 +352,60 @@
     count.hidden = false;
   }
 
+  function selectContarFictions(items) {
+    var platforms = [
+      'contar', 'cont.ar',
+      'cine.ar play', 'cine.ar',
+      'cine ar', 'cine ar play'
+    ];
+
+    var unique = new Map();
+
+    items.forEach(function (item) {
+      if (!item || item.type !== 'serie' ||
+          !item.id || !item.title || !item.image) {
+        return;
+      }
+
+      var names = Array.isArray(item.platforms)
+        ? item.platforms
+        : [item.platforms];
+
+      var matchesPlatform = names.some(function (name) {
+        return platforms.includes(
+          String(name || '').trim().toLowerCase()
+        );
+      });
+
+      var matchesCategory =
+        Array.isArray(item.unitarios_rows) &&
+        item.unitarios_rows.includes('ficciones-contar');
+
+      if (matchesPlatform || matchesCategory) {
+        unique.set(item.id, item);
+      }
+    });
+
+    return Array.from(unique.values()).sort(function (a, b) {
+      var yearA = parseInt(a.year, 10) || 0;
+      var yearB = parseInt(b.year, 10) || 0;
+
+      if (yearA !== yearB) return yearB - yearA;
+
+      var dateA = parseReleaseDate(a);
+      var dateB = parseReleaseDate(b);
+
+      var timeA = dateA ? dateA.getTime() : 0;
+      var timeB = dateB ? dateB.getTime() : 0;
+
+      if (timeA !== timeB) return timeB - timeA;
+
+      return String(a.title).localeCompare(
+        String(b.title), 'es'
+      );
+    });
+  }
+
   async function init() {
     var activeRows = ROWS.filter(function (row) {
       return document.getElementById(row.id);
@@ -379,6 +439,11 @@
         var slider = document.getElementById(row.id);
         var fragment = document.createDocumentFragment();
 
+        if (row.dynamicContar) {
+          selectContarFictions(items).forEach(function (item) {
+            fragment.appendChild(createCard(item, false));
+          });
+        } else {
         row.order.forEach(function (id) {
           var item = catalog.get(id);
 
@@ -398,6 +463,8 @@
             );
           }
         });
+
+        }
 
         updateCount(row, fragment.childNodes.length);
 
