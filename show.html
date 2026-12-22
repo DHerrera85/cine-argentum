@@ -1655,6 +1655,7 @@
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="tv-publica-white-transparent" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="television-argentina-2016-white-transparent" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="encuentro-2007-white-transparent" i],
+    #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="cine-ar-play-logo-transparent.webp" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="canal-10-cordoba-logo" i],
     #detail.show-redesign:not(.theme-juveniles) img.canal-logo[src*="telefe" i] {
       background: transparent !important;
@@ -1889,7 +1890,7 @@
               'netflix', 'disney+', 'prime video',
               'hbo max', 'max', 'flow', 'paramount+',
               'shorta', 'reelshort', 'streaming',
-              'contar', 'cont.ar', 'star+'
+              'contar', 'cont.ar', 'star+', 'cine.ar play'
             ].includes(normalizeThemeText(item.channel))
           );
 
@@ -2943,7 +2944,7 @@
         var filters = window.__ficcionesFilters || {};
         var knownAirChannels = uniqueStrings(toArray(filters.air_channels));
         var knownCableChannels = uniqueStrings(toArray(filters.cable_channels));
-        var knownPlatforms = ['Netflix', 'Disney+', 'Prime Video', 'HBO Max', 'Flow', 'Max'];
+        var knownPlatforms = ['Netflix', 'Disney+', 'Prime Video', 'HBO Max', 'Flow', 'Max', 'CINE.AR Play'];
 
         var airValues = uniqueStrings(toArray(item.air_channels));
         var cableValues = uniqueStrings(toArray(item.cable_channels));
@@ -3247,7 +3248,7 @@
             { desde: 2020, hasta: 9999, archivo: 'america-2020-logo-white-transparent.png' }
           ],
           'canal 10 de cordoba': [
-            { desde: 2009, hasta: 2011, archivo: 'canal-10-cordoba-logo-2009.webp' }
+            { desde: 2009, hasta: 2017, archivo: 'canal-10-cordoba-logo-2009.webp' }
           ],
           'tv publica': [
             { desde: 1990, hasta: 1999, archivo: 'ATC_logo_120x120_transparente.png' },
@@ -3332,6 +3333,9 @@
           // Plataformas de streaming.
           'shorta': [
             { desde: 1900, hasta: 9999, archivo: 'shorta-logo-transparent.webp' }
+          ],
+          'cine.ar play': [
+            { desde: 2017, hasta: 9999, archivo: 'cine-ar-play-logo-transparent.webp' }
           ],
           'contar': [
             { desde: 1900, hasta: 9999, archivo: 'contar-logo-negro-transparent.webp' }

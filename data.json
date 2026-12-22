@@ -32124,12 +32124,12 @@
         "Greta Molas"
       ],
       "air_channels": [
-        "Canal 10",
+        "Canal 10 de Córdoba",
         "TV Pública"
       ],
       "air_broadcasts": [
         {
-          "channel": "Canal 10",
+          "channel": "Canal 10 de Córdoba",
           "premiere_date": "09/11/2017",
           "end_date": "21/12/2017",
           "tipo_emision": "Semanal"
