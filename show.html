@@ -2437,6 +2437,95 @@
               + '</dd>';
           }
         }
+        // FLOW ANNUAL STREAMING METRICS
+        var flowMetricsRow = '';
+
+        function formatFlowRank(value) {
+          var number = Number(value);
+
+          return Number.isInteger(number) && number > 0
+            ? number.toLocaleString('es-AR') + '\u00ba puesto'
+            : '';
+        }
+
+        if (Array.isArray(item.streaming_stats)) {
+
+          var flowReports = item.streaming_stats
+            .filter(function(report) {
+              return report &&
+                report.platform === 'Flow' &&
+                report.period === 'annual' &&
+                Number.isInteger(report.year) &&
+                report.year >= 2000;
+            })
+            .sort(function(a, b) {
+              return b.year - a.year;
+            });
+
+          flowReports.forEach(function(report) {
+
+            var metrics = [];
+
+            var generalRank =
+              formatFlowRank(report.overall_rank);
+
+            var seriesRank =
+              formatFlowRank(report.series_rank);
+
+            var moviesRank =
+              formatFlowRank(report.movies_rank);
+
+            if (generalRank) {
+              metrics.push(
+                'Ranking general: ' + generalRank
+              );
+            }
+
+            if (seriesRank) {
+              metrics.push(
+                'Ranking series: ' + seriesRank
+              );
+            }
+
+            if (moviesRank) {
+              metrics.push(
+                'Ranking pel\u00edculas: ' + moviesRank
+              );
+            }
+
+            if (!metrics.length) {
+              return;
+            }
+
+            metrics.push(
+              'Informe anual ' + report.year
+            );
+
+            var sourceText = 'Fuente: Personal Flow';
+
+            if (
+              typeof report.source_url === 'string' &&
+              /^https:\/\/television\.com\.ar\/[a-zA-Z0-9/_-]+$/
+                .test(report.source_url)
+            ) {
+              sourceText =
+                '<a href="' + report.source_url + '"' +
+                ' target="_blank"' +
+                ' rel="noopener noreferrer">' +
+                sourceText + '</a>';
+            }
+
+            metrics.push(sourceText);
+
+            flowMetricsRow +=
+              '<dt>M\u00e9tricas Flow</dt>' +
+              '<dd>' +
+              metrics.join('<br>') +
+              '</dd>';
+
+          });
+        }
+
         var horarioRow = '';
         if (hasValue(item.horario)) {
           horarioRow = '<dt>Horario</dt><dd>' + item.horario + '</dd>';
@@ -4063,6 +4152,7 @@
             + '<dt>Género</dt><dd>' + (item.genre || '') + '</dd>')
           + (themeIsMovie && !actors ? '' : '<dt>Actores</dt><dd>' + actors + '</dd>')
           + netflixMetricsRow
+          + flowMetricsRow
           + horarioRow
           + (nuevoDiseno ? '' : capitulosRow)
           + (nuevoDiseno ? '' : seasonsRow)

@@ -3983,7 +3983,17 @@
       },
       "producer": "Cirko Film, Telefe",
       "release_date": "16/1/2014",
-      "director": "Daniel Burman"
+      "director": "Daniel Burman",
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2026,
+          "period": "annual",
+          "movies_rank": 5,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/"
+        }
+      ]
     },
     {
       "title": "Cuentos de la selva",
@@ -8081,6 +8091,17 @@
           "tipo_emision": "Semanal",
           "episodios_por_emision": 2
         }
+      ],
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2026,
+          "period": "annual",
+          "overall_rank": 1,
+          "series_rank": 1,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/"
+        }
       ]
     },
     {
@@ -8334,7 +8355,18 @@
       "capitulos": 8,
       "producer": "Telefe Studios",
       "director": "Martín Mariani",
-      "sinopsis": "Tras un fin de semana con amigos, Florencia aparece asesinada en las playas de Las Rocas. La fiscal Guerrero investiga a los integrantes del grupo, mientras distintas versiones de los hechos revelan secretos y contradicciones que dificultan descubrir al culpable."
+      "sinopsis": "Tras un fin de semana con amigos, Florencia aparece asesinada en las playas de Las Rocas. La fiscal Guerrero investiga a los integrantes del grupo, mientras distintas versiones de los hechos revelan secretos y contradicciones que dificultan descubrir al culpable.",
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2026,
+          "period": "annual",
+          "overall_rank": 6,
+          "series_rank": 4,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/"
+        }
+      ]
     },
     {
       "id": "V323",
@@ -12339,7 +12371,18 @@
         "Pablo Lago"
       ],
       "fuente": "Personal (05/11/2026)",
-      "fuente_url": "https://institucional.personal.com.ar/prensa/noticias/nota/null/1090"
+      "fuente_url": "https://institucional.personal.com.ar/prensa/noticias/nota/null/1090",
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2026,
+          "period": "annual",
+          "overall_rank": 8,
+          "series_rank": 6,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/"
+        }
+      ]
     },
     {
       "id": "P2055",
@@ -19687,7 +19730,18 @@
       "orientation": "vertical",
       "image": "images/verticals/el-resto-bien-280x420.webp",
       "subtitle": "Comedia",
-      "release_date": "18/04/2026"
+      "release_date": "18/04/2026",
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2026,
+          "period": "annual",
+          "overall_rank": 3,
+          "series_rank": 3,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/"
+        }
+      ]
     },
     {
       "id": "V299",
@@ -24597,6 +24651,17 @@
           "release_year": 2027,
           "year": "2027"
         }
+      ],
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2025,
+          "period": "annual",
+          "overall_rank": 1,
+          "series_rank": 1,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/streaming/los-mas-vistos-de-flow-2025/"
+        }
       ]
     },
     {
@@ -26977,7 +27042,18 @@
       "streaming_row": "thrillers_politicos",
       "producer": "Yair Dori",
       "capitulos": 8,
-      "subtitle": "Thriller"
+      "subtitle": "Thriller",
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2025,
+          "period": "annual",
+          "overall_rank": 4,
+          "series_rank": 4,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/streaming/los-mas-vistos-de-flow-2025/"
+        }
+      ]
     },
     {
       "id": "V219",
@@ -28956,7 +29032,18 @@
       "orientation": "vertical",
       "image": "images/verticals/yiya-poster-280x420.webp",
       "fecha_estreno": "13/11/2025",
-      "subtitle": "Thriller"
+      "subtitle": "Thriller",
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2025,
+          "period": "annual",
+          "overall_rank": 2,
+          "series_rank": 2,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/streaming/los-mas-vistos-de-flow-2025/"
+        }
+      ]
     },
     {
       "id": "V282",
@@ -31366,7 +31453,17 @@
         "national_rank": 9,
         "overall_rank": 109,
         "updated_at": "2026-11-08"
-      }
+      },
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2025,
+          "period": "annual",
+          "movies_rank": 3,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/streaming/los-mas-vistos-de-flow-2025/"
+        }
+      ]
     },
     {
       "id": "P2153",
@@ -31589,7 +31686,18 @@
         "national_rank": 8,
         "overall_rank": 83,
         "updated_at": "2026-11-08"
-      }
+      },
+      "streaming_stats": [
+        {
+          "platform": "Flow",
+          "year": 2026,
+          "period": "annual",
+          "overall_rank": 4,
+          "movies_rank": 1,
+          "source": "Personal Flow",
+          "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/"
+        }
+      ]
     },
     {
       "id": "P2160",
