@@ -485,6 +485,17 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/2014-2017-este-es-el-show-canal13-non-scripted-magazine-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/2014-2017-este-es-el-show-canal13-non-scripted-magazine-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0042",
+      "title": "Dancing Argentina",
+      "year": "2027",
+      "channel": "Telefe",
+      "genre": "Reality Show",
+      "subtitle": "Reality Show",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/2027-dancing-argentina-telefe-non-scripted-reality-show-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/2027-dancing-argentina-telefe-non-scripted-reality-show-slide-1024x576.webp"
     }
   ]
 }
