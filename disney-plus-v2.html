@@ -8,10 +8,40 @@
   <link rel="stylesheet" href="css/style.css?v=2.0">
   <link rel="stylesheet" href="css/lightslider.css?v=2.0">
   <link rel="stylesheet" href="css/disney-plus.css?v=20261021-b7">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
 
 </head>
 
 <body class="disney-page">
+  <nav class="sa-nav" aria-label="Navegación principal">
+    <a href="index.html" class="logo" aria-label="Argentina Content">
+      <img src="images/logos/argentina-content-logo.PNG" alt="Argentina Content">
+    </a>
+
+    <form class="search" role="search" id="headerSearch" action="search.html" method="get">
+      <input type="search" name="q" placeholder="Encontrá tu Serie Favorita" aria-label="Buscar series" />
+      <button type="submit" class="search-btn" aria-label="Buscar">
+        <i class="fas fa-search" aria-hidden="true"></i>
+      </button>
+    </form>
+
+    <input class="menu-btn" type="checkbox" id="menu-btn" aria-hidden="true" />
+    <label class="menu-icon" for="menu-btn" aria-label="Abrir menú">
+      <span class="nav-icon" aria-hidden="true"></span>
+    </label>
+
+    <ul class="menu nav-options">
+      <li><a href="streaming.html" aria-current="page">Streaming</a></li>
+      <li><a href="tv-90s.html">TV 90s</a></li>
+      <li><a href="tiras_2000.html">Tiras 2000</a></li>
+      <li><a href="tiras_2010.html">Tiras 2010</a></li>
+      <li><a href="juveniles.html">Juveniles</a></li>
+      <li><a href="unitarios.html">Unitarios</a></li>
+    </ul>
+  </nav>
+
   <div class="actor-wrap">
     <main>
       <a href="javascript:history.back()" class="back-link" aria-label="Volver a la página anterior">&larr; Volver</a>

@@ -6,8 +6,8 @@ body.disney-page {
 
 .disney-page .actor-wrap {
     max-width: 1200px;
-    margin: 28px auto;
-    padding: 20px;
+    margin: 0 auto 28px;
+    padding: 128px 20px 20px;
 }
 
 .disney-page .back-link {
@@ -214,7 +214,17 @@ body.disney-page {
     }
 }
 
+@media(max-width:1100px) {
+    .disney-page .actor-wrap {
+        padding-top: 90px;
+    }
+}
+
 @media(max-width:768px) {
+    .disney-page .actor-wrap {
+        padding-top: 76px;
+    }
+
     .disney-page .actor-header {
         flex-direction: column;
         align-items: flex-start;
@@ -455,7 +465,7 @@ body.disney-page {
 
 @media(max-width:600px) {
     .disney-page .disney-section-title {
-        font-size: 1.28rem;
+        font-size: 1.5rem;
     }
 
     @media(min-width:768px) and (max-width:1100px) {
@@ -592,16 +602,16 @@ body.disney-page {
 
 .disney-page #actorMoviesList .actor-movie-title {
   color: #fff;
-  font-size: .96rem;
+  font-size: 1rem;
   font-weight: 600;
-  line-height: 1.35;
+  line-height: 1.3;
 }
 
 .disney-page #actorMoviesList .actor-movie-meta {
   margin-top: 5px;
   color: #aebdcc;
-  font-size: .86rem;
-  line-height: 1.4;
+  font-size: .9rem;
+  line-height: 1.45;
 }
 
 /* Tabletas */
@@ -627,11 +637,12 @@ body.disney-page {
   }
 
   .disney-page #actorMoviesList .actor-movie-title {
-    font-size: .9rem;
+    font-size: .92rem;
   }
 
   .disney-page #actorMoviesList .actor-movie-meta {
-    font-size: .8rem;
+    font-size: .82rem;
+    line-height: 1.45;
   }
 }
 /* B5 — Disney+: Emisiones en TV */

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '20261223-2';
+  const VERSION = '20261224-1';
 
   const POSTER_PLACEHOLDER =
     'images/verticals/placeholder-280x420.svg';
@@ -403,7 +403,7 @@
   function getCatalogYear(item) {
 
     const year = Number(
-      item.year || item.release_year
+      item.release_year || item.year
     );
 
     return Number.isInteger(year) &&
@@ -640,6 +640,174 @@
 
     track.dataset.navigationReady = 'true';
 
+
+    // FLOW POINTER DRAG
+
+    let activePointer = null;
+    let startX = 0;
+    let startScroll = 0;
+    let dragging = false;
+    let suppressClick = false;
+
+    track.addEventListener('dragstart', event => {
+      event.preventDefault();
+    });
+
+    track.addEventListener('pointerdown', event => {
+
+      if (
+        event.pointerType !== 'mouse' ||
+        event.button !== 0 ||
+        track.scrollWidth <= track.clientWidth + 2
+      ) {
+        return;
+      }
+
+      activePointer = event.pointerId;
+      startX = event.clientX;
+      startScroll = track.scrollLeft;
+      dragging = false;
+      suppressClick = false;
+
+    });
+
+    window.addEventListener('pointermove', event => {
+
+      if (event.pointerId !== activePointer) {
+        return;
+      }
+
+      const distance = event.clientX - startX;
+
+      if (!dragging && Math.abs(distance) > 5) {
+
+        dragging = true;
+
+        track.classList.add('is-dragging');
+
+        track.setPointerCapture(event.pointerId);
+      }
+
+      if (!dragging) {
+        return;
+      }
+
+      event.preventDefault();
+
+      track.scrollLeft = startScroll - distance;
+
+    }, { passive: false });
+
+    function finishPointerDrag(event) {
+
+      if (event.pointerId !== activePointer) {
+        return;
+      }
+
+      suppressClick = dragging;
+
+      activePointer = null;
+      dragging = false;
+
+      track.classList.remove('is-dragging');
+
+      if (track.hasPointerCapture(event.pointerId)) {
+        track.releasePointerCapture(event.pointerId);
+      }
+
+      if (suppressClick) {
+        window.setTimeout(() => {
+          suppressClick = false;
+        }, 150);
+      }
+    }
+
+    window.addEventListener(
+      'pointerup',
+      finishPointerDrag
+    );
+
+    window.addEventListener(
+      'pointercancel',
+      finishPointerDrag
+    );
+
+    track.addEventListener('click', event => {
+
+      if (!suppressClick) {
+        return;
+      }
+
+      event.preventDefault();
+      event.stopImmediatePropagation();
+
+      suppressClick = false;
+
+    }, true);
+
+    // FLOW WHEEL NAVIGATION
+
+    track.addEventListener('wheel', event => {
+
+      if (event.ctrlKey || event.defaultPrevented) {
+        return;
+      }
+
+      // Preserve native horizontal trackpad gestures.
+      if (
+        Math.abs(event.deltaX) >=
+        Math.abs(event.deltaY)
+      ) {
+        return;
+      }
+
+      const maxScroll = Math.max(
+        0,
+        track.scrollWidth - track.clientWidth
+      );
+
+      if (maxScroll <= 2) {
+        return;
+      }
+
+      const multiplier = event.deltaMode === 1
+        ? 16
+        : event.deltaMode === 2
+          ? track.clientWidth
+          : 1;
+
+      const delta = event.deltaY * multiplier;
+
+      const atStart = track.scrollLeft <= 2;
+      const atEnd = track.scrollLeft >= maxScroll - 2;
+
+      if (
+        (delta < 0 && atStart) ||
+        (delta > 0 && atEnd)
+      ) {
+        return;
+      }
+
+      event.preventDefault();
+
+      const reducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches;
+
+      track.scrollBy({
+        left: Math.max(
+          -track.scrollLeft,
+          Math.min(
+            maxScroll - track.scrollLeft,
+            delta
+          )
+        ),
+        behavior: reducedMotion ? 'auto' : 'smooth'
+      });
+
+    }, { passive: false });
+
+
     const controls = createElement(
       'div',
       'flow-carousel-controls'
@@ -679,8 +847,21 @@
         '(prefers-reduced-motion: reduce)'
       ).matches;
 
+      const first = track.children[0];
+      const second = track.children[1];
+
+      if (!first) {
+        return;
+      }
+
+      const step = second
+        ? Math.abs(
+            second.offsetLeft - first.offsetLeft
+          )
+        : first.getBoundingClientRect().width;
+
       track.scrollBy({
-        left: direction * track.clientWidth * 0.85,
+        left: direction * step,
         behavior: reducedMotion ? 'auto' : 'smooth'
       });
     }
@@ -1278,14 +1459,24 @@
       cable.length +
       ' producciones con emisiones registradas';
 
-    renderGrid(
+    renderTrack(
       'flow-air-list',
-      air
+      air,
+      false
     );
 
-    renderGrid(
+    setupCarouselNavigation(
+      'flow-air-list'
+    );
+
+    renderTrack(
       'flow-cable-list',
-      cable
+      cable,
+      false
+    );
+
+    setupCarouselNavigation(
+      'flow-cable-list'
     );
   }
 
@@ -1311,37 +1502,6 @@
       'flow-movies-list',
       movies.map(item => itemToEntry(item))
     );
-  }
-
-  function updateSectionNavigation() {
-
-    document.querySelectorAll(
-      '.flow-nav a[href^="#"]'
-    ).forEach(link => {
-
-      const target = $(
-        link.getAttribute('href').slice(1)
-      );
-
-      if (target) {
-        link.hidden = target.hidden;
-      }
-
-    });
-
-    const home = document.querySelector(
-      '.flow-nav a[href="#flow-upcoming"]'
-    );
-
-    if (
-      home &&
-      $('flow-upcoming').hidden &&
-      !$('flow-featured').hidden
-    ) {
-
-      home.href = '#flow-featured';
-      home.hidden = false;
-    }
   }
 
   async function init() {
@@ -1385,8 +1545,6 @@
       renderUpcoming();
       renderBroadcasts();
       renderMovies();
-      updateSectionNavigation();
-
       setupCarouselNavigation(
         'flow-ranking-list'
       );

@@ -8,7 +8,7 @@
   margin: 0;
   background: var(--flow-background);
   color: #fff;
-  font-family: Poppins, Arial, sans-serif;
+  font-family: Poppins, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 .flow-page *,
@@ -59,26 +59,6 @@
   margin: 6px 0 16px;
   color: var(--flow-muted);
   font-size: .92rem;
-}
-
-.flow-page .flow-nav {
-  display: flex;
-  gap: 28px;
-  overflow-x: auto;
-  border-bottom: 1px solid #39424c;
-  margin-bottom: 30px;
-  padding-bottom: 14px;
-}
-
-.flow-page .flow-nav a {
-  color: #fff;
-  text-decoration: none;
-  white-space: nowrap;
-  font-weight: 600;
-}
-
-.flow-page .flow-nav a:hover {
-  color: var(--flow-accent);
 }
 
 .flow-page .flow-section {
@@ -302,11 +282,6 @@
     font-size: 1.2rem;
   }
 
-  .flow-page .flow-nav {
-    gap: 20px;
-    font-size: .9rem;
-  }
-
   .flow-page .flow-section {
     margin: 26px 0 34px;
   }
@@ -447,4 +422,284 @@
     width: 32px;
     height: 30px;
   }
+}
+
+
+/* FLOW NETFLIX VISUAL ALIGNMENT */
+
+/* Rounded cards and independently rounded artwork */
+
+.flow-page .flow-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.flow-page .flow-card .flow-media,
+.flow-page .flow-card .flow-media img,
+.flow-page .flow-card .flow-artwork-fallback {
+  border-radius: 12px;
+}
+
+.flow-page .flow-track-horizontal .flow-card,
+.flow-page .flow-track-horizontal .flow-media,
+.flow-page .flow-track-horizontal .flow-media img,
+.flow-page .flow-track-horizontal .flow-artwork-fallback {
+  border-radius: 14px;
+}
+
+/* Hidden scrollbars, preserving horizontal navigation */
+
+.flow-page .flow-track,
+.flow-page .flow-tabs,
+.flow-page .flow-filter-list {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.flow-page .flow-track::-webkit-scrollbar,
+.flow-page .flow-tabs::-webkit-scrollbar,
+.flow-page .flow-filter-list::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Horizontal tracks: one row only */
+
+.flow-page .flow-track {
+  grid-template-rows: auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+}
+
+.flow-page .flow-track > li {
+  scroll-snap-align: start;
+}
+
+/* Five vertical posters on desktop */
+
+.flow-page .flow-track-vertical {
+  grid-auto-columns: calc((100% - 64px) / 5);
+}
+
+@media (max-width: 1000px) {
+  .flow-page .flow-track-vertical {
+    grid-auto-columns: calc((100% - 48px) / 4);
+  }
+}
+
+@media (max-width: 768px) {
+  .flow-page .flow-track-vertical {
+    grid-auto-columns: calc((100% - 32px) / 3);
+  }
+}
+
+@media (max-width: 600px) {
+  .flow-page .flow-track-vertical {
+    grid-auto-columns: 44%;
+    gap: 12px;
+  }
+
+  .flow-page .flow-track-horizontal {
+    grid-auto-columns: 88%;
+    gap: 12px;
+  }
+}
+
+
+/* FLOW WHEEL NAVIGATION */
+
+.flow-page .flow-track {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+
+/* FLOW POINTER DRAG */
+
+.flow-page .flow-track {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.flow-page .flow-track .flow-card,
+.flow-page .flow-track img {
+  cursor: grab;
+  -webkit-user-drag: none;
+}
+
+.flow-page .flow-track.is-dragging,
+.flow-page .flow-track.is-dragging * {
+  cursor: grabbing !important;
+}
+
+.flow-page .flow-track {
+  scrollbar-width: none;
+  scroll-snap-type: none;
+}
+
+.flow-page .flow-track::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* FLOW COMPACT LAYOUT */
+
+.flow-page .flow-carousel-controls {
+  display: none !important;
+}
+
+.flow-page .flow-section {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.flow-page .flow-section h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.flow-page .flow-section-heading {
+  margin-bottom: 10px;
+}
+
+.flow-page .flow-subtitle {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.flow-page .flow-category-tabs {
+  margin-bottom: 12px;
+}
+
+.flow-page .flow-track {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 4px;
+}
+
+.flow-page .flow-source {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+
+  .flow-page .flow-section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .flow-page .flow-section h2 {
+    margin-bottom: 8px;
+  }
+
+}
+
+
+/* FLOW TYPOGRAPHY ALIGNMENT */
+
+/* Tipografia de las plataformas */
+
+.flow-page .flow-wrap {
+  font-size: 1rem;
+}
+
+.flow-page .flow-back {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.flow-page .flow-header {
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.flow-page .flow-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.flow-page .flow-header p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.flow-page .flow-section h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  line-height: normal;
+}
+
+.flow-page .flow-subtitle {
+  font-size: .95rem;
+}
+
+.flow-page .flow-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.flow-page .flow-card-meta {
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+.flow-page .flow-filter-section h2 {
+  font-size: 1.35rem;
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+
+.flow-page .flow-section h2.flow-catalog-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+@media (max-width: 767px) {
+
+  .flow-page .flow-header h1 {
+    font-size: 22px;
+  }
+
+  .flow-page .flow-filter-section h2 {
+    font-size: 1.15rem;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .flow-page .flow-card-title {
+    font-size: .92rem;
+  }
+
+  .flow-page .flow-card-meta {
+    font-size: .82rem;
+  }
+
+}
+
+
+/* FLOW FIVE HORIZONTAL CARDS */
+
+@media (min-width: 1001px) {
+
+  .flow-page .flow-track-horizontal {
+    gap: 16px;
+    grid-auto-columns: calc((100% - 64px) / 5);
+  }
+
 }

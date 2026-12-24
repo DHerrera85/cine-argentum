@@ -5,10 +5,100 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flow - Cine Argentum</title>
   <link rel="stylesheet" href="css/style.css?v=2.0">
-  <link rel="stylesheet" href="css/flow.css?v=20261223-1">
+  <link rel="stylesheet" href="css/flow.css?v=20261224-5">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+
+<style id="argentina-content-header-styles">
+
+.flow-page .sa-nav {
+  position: relative;
+inset: auto;
+z-index: 100;
+  width: 100%;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #444444;
+font-family: inherit;
+}
+
+.flow-page .sa-nav .menu a {
+  color: #444444;
+}
+
+.flow-page .sa-nav .search {
+  background: #f1f2f3;
+}
+
+.flow-page .sa-nav .search input {
+  color: #333333;
+}
+
+.flow-page .sa-nav .search-btn {
+  color: #333333;
+}
+
+.flow-page .sa-nav .menu-btn {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.flow-page .sa-nav .menu-icon {
+  cursor: pointer;
+}
+
+@media (min-width: 1101px) {
+  .flow-page .sa-nav .menu-icon {
+    display: none;
+  }
+}
+
+.flow-page .flow-back {
+  color: #00d4bd;
+}
+
+</style>
+
 </head>
 
 <body class="flow-page">
+
+  <!-- ARGENTINA CONTENT HEADER -->
+  <nav class="sa-nav" aria-label="Navegacion principal">
+      <a href="index.html" class="logo" aria-label="Argentina Content">
+        <img src="images/logos/argentina-content-logo.PNG" alt="Argentina Content">
+      </a>
+
+      <!-- Buscador -->
+      <form class="search" role="search" id="headerSearch" action="search.html" method="get">
+        <input type="search" name="q" placeholder="Encontrá tu Serie Favorita" aria-label="Buscar series" />
+        <button type="submit" class="search-btn" aria-label="Buscar">
+          <i class="fas fa-search" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <!-- Toggle móvil -->
+      <input class="menu-btn" type="checkbox" id="menu-btn" aria-hidden="true" />
+      <label class="menu-icon" for="menu-btn" aria-label="Abrir menú">
+        <span class="nav-icon" aria-hidden="true"></span>
+      </label>
+
+      <!-- Menú -->
+      <ul class="menu nav-options">
+        <li><a href="streaming.html" aria-current="page">Streaming</a></li>
+        <li><a href="tv-90s.html">TV 90s</a></li>
+        <li><a href="tiras_2000.html">Tiras 2000</a></li>
+        <li><a href="tiras_2010.html">Tiras 2010</a></li>
+        <li><a href="juveniles.html">Juveniles</a></li>
+        <li><a href="unitarios.html">Unitarios</a></li>
+      </ul>
+    </nav>
+
   <main class="flow-wrap">
 
     <a class="flow-back" href="streaming.html">
@@ -25,13 +115,6 @@
         <p id="actor-movie-count">Cargando cat&aacute;logo...</p>
       </div>
     </header>
-
-    <nav class="flow-nav" aria-label="Navegaci&oacute;n Flow">
-      <a href="#flow-upcoming">Inicio</a>
-      <a href="#flow-catalog">Series</a>
-      <a href="#flow-movies">Pel&iacute;culas</a>
-      <a href="#flow-rankings">Rankings</a>
-    </nav>
 
     <!-- Proximos estrenos -->
     <section id="flow-upcoming" class="flow-section"
@@ -77,6 +160,18 @@
     </section>
 
     <!-- Catalogo de series -->
+    <section id="flow-air-broadcasts" class="flow-section">
+      <h2>Emisiones en televisi&oacute;n abierta</h2>
+      <p id="flow-air-count" class="flow-subtitle"></p>
+      <ul id="flow-air-list" class="flow-track flow-track-vertical"></ul>
+    </section>
+
+    <section id="flow-cable-broadcasts" class="flow-section">
+      <h2>Emisiones en televisi&oacute;n por cable</h2>
+      <p id="flow-cable-count" class="flow-subtitle"></p>
+      <ul id="flow-cable-list" class="flow-track flow-track-vertical"></ul>
+    </section>
+
     <section id="flow-catalog" class="flow-section">
 
       <div class="flow-filter-section">
@@ -95,7 +190,7 @@
              aria-label="Filtrar series por g&eacute;nero"></div>
       </div>
 
-      <h2>Todas las series</h2>
+      <h2 class="flow-catalog-title">Todas las series</h2>
       <p id="flow-catalog-count"
          class="flow-subtitle"></p>
 
@@ -105,18 +200,10 @@
     </section>
 
     <!-- Television abierta -->
-    <section id="flow-air-broadcasts" class="flow-section">
-      <h2>Emisiones en televisi&oacute;n abierta</h2>
-      <p id="flow-air-count" class="flow-subtitle"></p>
-      <div id="flow-air-list" class="flow-grid"></div>
-    </section>
+
 
     <!-- Television por cable -->
-    <section id="flow-cable-broadcasts" class="flow-section">
-      <h2>Emisiones en televisi&oacute;n por cable</h2>
-      <p id="flow-cable-count" class="flow-subtitle"></p>
-      <div id="flow-cable-list" class="flow-grid"></div>
-    </section>
+
 
     <!-- Peliculas -->
     <section id="flow-movies" class="flow-section">
@@ -130,6 +217,6 @@
   </main>
 
   <script src="js/flow-rankings.js?v=20261223-1"></script>
-  <script src="js/flow.js?v=20261223-2"></script>
+  <script src="js/flow.js?v=20261224-3"></script>
 </body>
 </html>
