@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "platform": "Flow",
+  "reports": [
+    {
+      "year": 2026,
+      "period": "annual",
+      "source": "Personal Flow",
+      "source_url": "https://television.com.ar/noticias/ratings/2026-los-mas-vistos-de-flow/",
+      "rankings": {
+        "general": [
+          {
+            "rank": 1,
+            "title": "Cautiva",
+            "item_id": "V314"
+          },
+          {
+            "rank": 2,
+            "title": "La Llama que Llama",
+            "item_id": null
+          },
+          {
+            "rank": 3,
+            "title": "El Resto Bien",
+            "item_id": "V298"
+          },
+          {
+            "rank": 4,
+            "title": "Canelones",
+            "item_id": "P2159"
+          },
+          {
+            "rank": 5,
+            "title": "El Método Scaloni",
+            "item_id": null
+          },
+          {
+            "rank": 6,
+            "title": "Verdades Sumergidas",
+            "item_id": "V322"
+          },
+          {
+            "rank": 7,
+            "title": "The Copenhagen Test",
+            "item_id": null
+          },
+          {
+            "rank": 8,
+            "title": "Juan Se Alquila",
+            "item_id": "P2054"
+          },
+          {
+            "rank": 9,
+            "title": "El Homenaje",
+            "item_id": null
+          },
+          {
+            "rank": 10,
+            "title": "Lali: River Plate 2026",
+            "item_id": null
+          }
+        ],
+        "series": [
+          {
+            "rank": 1,
+            "title": "Cautiva",
+            "item_id": "V314"
+          },
+          {
+            "rank": 2,
+            "title": "La Llama que Llama",
+            "item_id": null
+          },
+          {
+            "rank": 3,
+            "title": "El Resto Bien",
+            "item_id": "V298"
+          },
+          {
+            "rank": 4,
+            "title": "Verdades Sumergidas",
+            "item_id": "V322"
+          },
+          {
+            "rank": 5,
+            "title": "The Copenhagen Test",
+            "item_id": null
+          },
+          {
+            "rank": 6,
+            "title": "Juan Se Alquila",
+            "item_id": "P2054"
+          },
+          {
+            "rank": 7,
+            "title": "El Homenaje",
+            "item_id": null
+          },
+          {
+            "rank": 8,
+            "title": "La Familia de al Lado",
+            "item_id": null
+          },
+          {
+            "rank": 9,
+            "title": "Tierra de Mafia",
+            "item_id": null
+          },
+          {
+            "rank": 10,
+            "title": "Tengo Algo que Compartir con Vos",
+            "item_id": null
+          }
+        ],
+        "movies": [
+          {
+            "rank": 1,
+            "title": "Canelones",
+            "item_id": "P2159"
+          },
+          {
+            "rank": 2,
+            "title": "El Talento",
+            "item_id": null
+          },
+          {
+            "rank": 3,
+            "title": "Backrooms: Sin Salida",
+            "item_id": null
+          },
+          {
+            "rank": 4,
+            "title": "La Casa",
+            "item_id": null
+          },
+          {
+            "rank": 5,
+            "title": "El Misterio de la Felicidad",
+            "item_id": "P1132"
+          },
+          {
+            "rank": 6,
+            "title": "Scary Movie: Terroríficamente Incorrecta",
+            "item_id": null
+          },
+          {
+            "rank": 7,
+            "title": "Lu y Pau",
+            "item_id": null
+          },
+          {
+            "rank": 8,
+            "title": "Coyote vs ACME",
+            "item_id": null
+          },
+          {
+            "rank": 9,
+            "title": "Spiderman: Un Nuevo Día",
+            "item_id": null
+          },
+          {
+            "rank": 10,
+            "title": "Scream 7",
+            "item_id": null
+          }
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "period": "annual",
+      "source": "Personal Flow",
+      "source_url": "https://television.com.ar/noticias/streaming/los-mas-vistos-de-flow-2025/",
+      "rankings": {
+        "general": [
+          {
+            "rank": 1,
+            "title": "Viudas Negras: P*tas y Chorras",
+            "item_id": "V168"
+          },
+          {
+            "rank": 2,
+            "title": "Yiya",
+            "item_id": "V281"
+          },
+          {
+            "rank": 3,
+            "title": "Barreda, el odontólogo femicida",
+            "item_id": null
+          },
+          {
+            "rank": 4,
+            "title": "AMIA",
+            "item_id": "V218"
+          },
+          {
+            "rank": 5,
+            "title": "Lollapalooza",
+            "item_id": null
+          },
+          {
+            "rank": 6,
+            "title": "Gladiador II",
+            "item_id": null
+          },
+          {
+            "rank": 7,
+            "title": "Montecristo",
+            "item_id": null
+          },
+          {
+            "rank": 8,
+            "title": "Dua Lipa River Plate",
+            "item_id": null
+          },
+          {
+            "rank": 9,
+            "title": "Implacable",
+            "item_id": null
+          },
+          {
+            "rank": 10,
+            "title": "Segunda muerte",
+            "item_id": null
+          }
+        ],
+        "series": [
+          {
+            "rank": 1,
+            "title": "Viudas Negras: P*tas y Chorras",
+            "item_id": "V168"
+          },
+          {
+            "rank": 2,
+            "title": "Yiya",
+            "item_id": "V281"
+          },
+          {
+            "rank": 3,
+            "title": "Barreda, el odontólogo femicida",
+            "item_id": null
+          },
+          {
+            "rank": 4,
+            "title": "AMIA",
+            "item_id": "V218"
+          },
+          {
+            "rank": 5,
+            "title": "Montecristo",
+            "item_id": null
+          },
+          {
+            "rank": 6,
+            "title": "Segunda muerte",
+            "item_id": null
+          },
+          {
+            "rank": 7,
+            "title": "La favorita 1922",
+            "item_id": null
+          },
+          {
+            "rank": 8,
+            "title": "Querer",
+            "item_id": null
+          },
+          {
+            "rank": 9,
+            "title": "El marqués",
+            "item_id": null
+          },
+          {
+            "rank": 10,
+            "title": "Volver a caer",
+            "item_id": null
+          }
+        ],
+        "movies": [
+          {
+            "rank": 1,
+            "title": "Gladiador II",
+            "item_id": null
+          },
+          {
+            "rank": 2,
+            "title": "Implacable",
+            "item_id": null
+          },
+          {
+            "rank": 3,
+            "title": "El aroma del pasto recién cortado",
+            "item_id": "P2152"
+          },
+          {
+            "rank": 4,
+            "title": "Kraven el cazador",
+            "item_id": null
+          },
+          {
+            "rank": 5,
+            "title": "Bailarina",
+            "item_id": null
+          },
+          {
+            "rank": 6,
+            "title": "Amenaza en el aire",
+            "item_id": null
+          },
+          {
+            "rank": 7,
+            "title": "Inmaduros",
+            "item_id": null
+          },
+          {
+            "rank": 8,
+            "title": "Karate Kid Leyendas",
+            "item_id": null
+          },
+          {
+            "rank": 9,
+            "title": "Robot salvaje",
+            "item_id": null
+          },
+          {
+            "rank": 10,
+            "title": "Justicia implacable",
+            "item_id": null
+          }
+        ]
+      }
+    }
+  ]
+}

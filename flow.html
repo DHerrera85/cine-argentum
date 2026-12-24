@@ -3,83 +3,133 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Series de Flow - Cine Argentum</title>
+  <title>Flow - Cine Argentum</title>
   <link rel="stylesheet" href="css/style.css?v=2.0">
-  <style>
-    .actor-wrap { max-width: 1200px; margin: 28px auto; padding: 20px; }
-    .actor-header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
-    .actor-badge { width: 80px; height: 80px; border-radius: 12px; background: linear-gradient(135deg, #0b1b3a 0%, #123b8a 100%); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: bold; font-size: 36px; box-shadow: 0 4px 12px rgba(0,0,0,0.28); }
-    .actor-info h1 { margin: 0 0 6px; font-size: 28px; color: #fff; }
-    .actor-info p { margin: 0; color: #b0b0b0; }
-    .back-link { display: inline-block; margin-bottom: 16px; color: #00a8ff; text-decoration: none; font-weight: 600; }
-    @media (max-width: 768px) { .actor-header { flex-direction: column; align-items: flex-start; } .actor-info h1 { font-size: 22px; } }
-    body { background: #181d23; color: #e5e5e5; }
-    .actor-movies-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px 18px; margin: 32px 0 40px 0; padding: 0 12px; }
-    @media (max-width: 900px) { .actor-movies-grid { grid-template-columns: repeat(3, 1fr); } }
-    @media (max-width: 600px) { .actor-movies-grid { grid-template-columns: repeat(2, 1fr); gap: 18px 8px; margin: 18px 0 24px 0; padding: 0 4px; } }
-    .actor-movie-card { background: #23272f; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.13); overflow: hidden; display: flex; flex-direction: column; align-items: stretch; transition: transform 0.18s; }
-    .actor-movie-card:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 6px 24px rgba(0,0,0,0.18); }
-    .actor-movie-card img {
-      width: 100%;
-      aspect-ratio: 2/3;
-      object-fit: cover;
-      background: #181d23;
-      display: block;
-      border-bottom-left-radius: 22px;
-      border-bottom-right-radius: 22px;
-      border-top-left-radius: 0;
-      border-top-right-radius: 0;
-    }
-    .actor-movie-info { padding: 14px 12px 12px 12px; display: flex; flex-direction: column; gap: 4px; }
-    .actor-movie-title { font-size: 1.08rem; font-weight: 600; color: #fff; margin-bottom: 2px; line-height: 1.18; }
-    .actor-movie-meta { font-size: 0.97rem; color: #b0b0b0; margin-bottom: 1px; }
-    .actor-movie-viewers { font-size: 0.93rem; color: #00a8ff; }
-    .actor-filters { display: flex; align-items: center; gap: 10px; margin: 0 0 10px 0; padding: 0 12px; }
-    .actor-filters label { font-size: 1rem; color: #b0b0b0; }
-    .custom-select { position: relative; min-width: 210px; background: #23272f; border-radius: 6px; cursor: pointer; user-select: none; box-shadow: 0 2px 8px rgba(0,0,0,0.10); border: 1px solid #333; transition: border-color 0.18s; }
-    .custom-select.open, .custom-select:focus { border-color: #00a8ff; z-index: 20; }
-    .custom-select-selected { display: block; padding: 8px 36px 8px 14px; font-size: 1rem; color: #e5e5e5; background: transparent; border-radius: 6px; position: relative; }
-    .custom-select-selected:after { content: ''; position: absolute; right: 14px; top: 50%; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 7px solid #00a8ff; transform: translateY(-50%); pointer-events: none; }
-    .custom-select-options { position: absolute; left: 0; right: 0; top: 100%; background: #23272f; border-radius: 0 0 6px 6px; box-shadow: 0 6px 24px rgba(0,0,0,0.18); margin: 0; padding: 0; z-index: 30; border: 1px solid #333; border-top: none; }
-    .custom-select-options li { padding: 12px 16px; color: #e5e5e5; font-size: 1rem; cursor: pointer; transition: background 0.13s, color 0.13s; }
-    .custom-select-options li.selected, .custom-select-options li:hover { background: #00a8ff; color: #23272f; }
-    @media (max-width: 600px) { .actor-filters { flex-direction: column; align-items: stretch; gap: 6px; } .custom-select { min-width: 100%; width: 100%; } .custom-select-selected { font-size: 1.08rem; padding: 12px 36px 12px 14px; } .custom-select-options li { font-size: 1.08rem; padding: 16px 18px; } }
-  </style>
+  <link rel="stylesheet" href="css/flow.css?v=20261223-1">
 </head>
-<body>
-  <div class="actor-wrap">
-    <main>
-      <a href="javascript:history.back()" class="back-link" aria-label="Volver a la página anterior">&larr; Volver</a>
-      <div class="actor-header">
-        <div class="actor-badge"><img src="images/logos/flow-logo-120x120.png" alt="Flow" style="width:60px; height:60px; object-fit:contain; background:transparent; border-radius:8px;" /></div>
-        <div class="actor-info">
-          <h1>Series de Flow</h1>
-          <p id="actor-movie-count">Cargando series...</p>
-        </div>
-        <div class="actor-filters" style="margin-bottom:0; margin-left:auto;">
-          <label for="actorSortCustom">Ordenar/Filtrar por:</label>
-          <div class="custom-select" id="actorSortCustom" tabindex="0">
-            <span class="custom-select-selected">Año (descendente)</span>
-            <ul class="custom-select-options" style="display:none;">
-              <li data-value="year" class="selected">Año (descendente)</li>
-              <li data-value="year-asc">Año (ascendente)</li>
-              <li data-value="comedias">Comedias</li>
-              <li data-value="telenovelas">Telenovelas</li>
-              <li data-value="juveniles">Juveniles</li>
-              <li data-value="sitcoms">Sitcoms</li>
-              <li data-value="policiales">Thrillers</li>
-              <li data-value="unitarios">Unitarios</li>
-            </ul>
-          </div>
-        </div>
+
+<body class="flow-page">
+  <main class="flow-wrap">
+
+    <a class="flow-back" href="streaming.html">
+      &larr; Volver
+    </a>
+
+    <header class="flow-header">
+      <img class="flow-logo"
+           src="images/logos/flow-logo-white-transparent.png"
+           alt="Flow">
+
+      <div class="flow-header-info">
+        <h1>Series y pel&iacute;culas de Flow</h1>
+        <p id="actor-movie-count">Cargando cat&aacute;logo...</p>
       </div>
-      <div class="actor-movies-grid" id="actorMoviesList">
-        <!-- Series de Flow -->
+    </header>
+
+    <nav class="flow-nav" aria-label="Navegaci&oacute;n Flow">
+      <a href="#flow-upcoming">Inicio</a>
+      <a href="#flow-catalog">Series</a>
+      <a href="#flow-movies">Pel&iacute;culas</a>
+      <a href="#flow-rankings">Rankings</a>
+    </nav>
+
+    <!-- Proximos estrenos -->
+    <section id="flow-upcoming" class="flow-section"
+             aria-labelledby="flow-upcoming-title">
+      <h2 id="flow-upcoming-title">Pr&oacute;ximos estrenos</h2>
+      <p id="flow-upcoming-count" class="flow-subtitle"></p>
+      <ul id="flow-upcoming-list"
+          class="flow-track flow-track-vertical"></ul>
+    </section>
+
+    <!-- Seleccion editorial -->
+    <section id="flow-featured" class="flow-section"
+             aria-labelledby="flow-featured-title">
+      <h2 id="flow-featured-title">Series destacadas</h2>
+      <ul id="flow-featured-list"
+          class="flow-track flow-track-horizontal"></ul>
+    </section>
+
+    <!-- Rankings oficiales -->
+    <section id="flow-rankings" class="flow-section"
+             aria-labelledby="flow-rankings-title">
+
+      <div class="flow-section-heading">
+        <h2 id="flow-rankings-title">Lo m&aacute;s visto de Flow</h2>
+
+        <div id="flow-ranking-years"
+             class="flow-tabs"
+             role="group"
+             aria-label="A&ntilde;o del informe"></div>
       </div>
-    </main>
-  </div>
-  <script src="js/lightslider.js"></script>
-  <script src="js/script.js?v=20260219-1"></script>
-  <script src="js/flow.js?v=20260510-1"></script>
+
+      <div id="flow-ranking-categories"
+           class="flow-tabs flow-category-tabs"
+           role="group"
+           aria-label="Categor&iacute;a del ranking"></div>
+
+      <ul id="flow-ranking-list"
+          class="flow-track flow-track-horizontal"
+          aria-label="Ranking oficial de Flow"></ul>
+
+      <p id="flow-ranking-source" class="flow-source"></p>
+
+    </section>
+
+    <!-- Catalogo de series -->
+    <section id="flow-catalog" class="flow-section">
+
+      <div class="flow-filter-section">
+        <h2>Explorar por a&ntilde;o</h2>
+        <div id="flow-year-filters"
+             class="flow-filter-list"
+             role="group"
+             aria-label="Filtrar series por a&ntilde;o"></div>
+      </div>
+
+      <div class="flow-filter-section">
+        <h2>Explorar por g&eacute;nero</h2>
+        <div id="flow-genre-filters"
+             class="flow-filter-list"
+             role="group"
+             aria-label="Filtrar series por g&eacute;nero"></div>
+      </div>
+
+      <h2>Todas las series</h2>
+      <p id="flow-catalog-count"
+         class="flow-subtitle"></p>
+
+      <div id="actorMoviesList"
+           class="flow-grid"></div>
+
+    </section>
+
+    <!-- Television abierta -->
+    <section id="flow-air-broadcasts" class="flow-section">
+      <h2>Emisiones en televisi&oacute;n abierta</h2>
+      <p id="flow-air-count" class="flow-subtitle"></p>
+      <div id="flow-air-list" class="flow-grid"></div>
+    </section>
+
+    <!-- Television por cable -->
+    <section id="flow-cable-broadcasts" class="flow-section">
+      <h2>Emisiones en televisi&oacute;n por cable</h2>
+      <p id="flow-cable-count" class="flow-subtitle"></p>
+      <div id="flow-cable-list" class="flow-grid"></div>
+    </section>
+
+    <!-- Peliculas -->
+    <section id="flow-movies" class="flow-section">
+      <h2>Pel&iacute;culas de Flow</h2>
+      <p id="flow-movies-count" class="flow-subtitle"></p>
+      <div id="flow-movies-list" class="flow-grid"></div>
+    </section>
+
+    <p id="flow-load-error" role="alert" hidden></p>
+
+  </main>
+
+  <script src="js/flow-rankings.js?v=20261223-1"></script>
+  <script src="js/flow.js?v=20261223-2"></script>
 </body>
 </html>
