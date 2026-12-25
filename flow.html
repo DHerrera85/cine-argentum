@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flow - Cine Argentum</title>
   <link rel="stylesheet" href="css/style.css?v=2.0">
-  <link rel="stylesheet" href="css/flow.css?v=20261224-5">
+  <link rel="stylesheet" href="css/flow.css?v=20261225-5">
 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:wght@400;500;600;700&display=swap">
@@ -101,20 +101,22 @@ font-family: inherit;
 
   <main class="flow-wrap">
 
-    <a class="flow-back" href="streaming.html">
-      &larr; Volver
-    </a>
+    <div class="flow-page-intro">
+      <a class="flow-back" href="streaming.html">
+        &larr; Volver
+      </a>
 
-    <header class="flow-header">
-      <img class="flow-logo"
-           src="images/logos/flow-logo-white-transparent.png"
-           alt="Flow">
+      <header class="flow-header">
+        <img class="flow-logo"
+             src="images/logos/flow-logo-white-transparent.png"
+             alt="Flow">
 
-      <div class="flow-header-info">
-        <h1>Series y pel&iacute;culas de Flow</h1>
-        <p id="actor-movie-count">Cargando cat&aacute;logo...</p>
-      </div>
-    </header>
+        <div class="flow-header-info">
+          <h1>Series y pel&iacute;culas de Flow</h1>
+          <p id="actor-movie-count">Cargando cat&aacute;logo...</p>
+        </div>
+      </header>
+    </div>
 
     <!-- Proximos estrenos -->
     <section id="flow-upcoming" class="flow-section"
@@ -126,7 +128,7 @@ font-family: inherit;
     </section>
 
     <!-- Seleccion editorial -->
-    <section id="flow-featured" class="flow-section"
+    <section id="flow-featured" class="flow-section flow-horizontal-section"
              aria-labelledby="flow-featured-title">
       <h2 id="flow-featured-title">Series destacadas</h2>
       <ul id="flow-featured-list"
@@ -134,7 +136,7 @@ font-family: inherit;
     </section>
 
     <!-- Rankings oficiales -->
-    <section id="flow-rankings" class="flow-section"
+    <section id="flow-rankings" class="flow-section flow-horizontal-section"
              aria-labelledby="flow-rankings-title">
 
       <div class="flow-section-heading">
