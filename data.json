@@ -31996,6 +31996,76 @@
       ]
     },
     {
+      "id": "T0159",
+      "title": "El Duende Azul",
+      "year": "1990",
+      "channel": "Canal 9",
+      "air_broadcasts": [
+        {
+          "channel": "América",
+          "horario": "20hs (febrero de 1993)",
+          "tipo_emision": "Repetición - 1992/1993",
+          "broadcast_poster": "images/horizontals-1024x576/1992-america-te-ve-el-duende-azul-repeticion-poster1024x576.webp",
+          "year": "1992",
+          "image": "images/verticals/1992-el-duende-azul-america-te-ve-repeticion-poster280x420.webp"
+        }
+      ],
+      "genre": "Telenovela",
+      "actors": [
+        "Lucía Galán",
+        "Joaquín Galán",
+        "Mario Pasik",
+        "Carlos Estrada",
+        "Regina Alcóver",
+        "Liliana Benard",
+        "Rubén Bermúdez",
+        "Eloísa Cañizares",
+        "Nelly Fortán",
+        "Emily Kreimer",
+        "Christine Page",
+        "Nelly Prono",
+        "Josefina Ríos",
+        "Ethel Rojo",
+        "Patricia Rozas",
+        "Diego Varzi",
+        "José Yedra"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/1990-el-duende-azul-canal-9-libertad-poster280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/1990-el-duende-azul-canal-9-libertad-telenovela-poster1024x576.webp",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/1990-el-duende-azul-canal-9-libertad-poster280x420.webp",
+          "label": "Póster principal"
+        },
+        {
+          "image": "images/verticals/1992-el-duende-azul-america-te-ve-repeticion-poster280x420.webp",
+          "label": "Repetición por América Te Ve (1992)"
+        }
+      ],
+      "subtitle": "Telenovela",
+      "horario": "Lunes a viernes, 18hs",
+      "capitulos": 90,
+      "duracion": "60 minutos",
+      "tipo_emision": "Tira Diaria",
+      "productora": "Canal 9",
+      "director": [
+        "Martín Clutet"
+      ],
+      "creadores": [
+        "Geraldo Vietri"
+      ],
+      "sinopsis": "Lucía y Joaquín fueron separados durante su infancia a causa de un accidente marítimo. Ambos conservan un colgante con la figura de un duende azul, que será fundamental en la búsqueda de su reencuentro.",
+      "fuente": "Wikipedia",
+      "fuente_url": "https://pt.wikipedia.org/wiki/El_Duende_Azul",
+      "channel_relations": [
+        {
+          "channel": "América",
+          "role": "acquisition"
+        }
+      ]
+    },
+    {
       "id": "V379",
       "title": "Post Mortem",
       "type": "serie",

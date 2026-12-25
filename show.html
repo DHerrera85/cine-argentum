@@ -1518,6 +1518,29 @@
     }
 
 
+
+    /* HISTORIC AMERICA TE VE 1992 - DARK THEME */
+
+    #detail.show-redesign:not(.theme-juveniles)
+    img.canal-logo[src$="america-te-ve-logo-1992.webp"] {
+      background: transparent !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+      width: 90px;
+      height: 60px;
+      padding: 0;
+      box-sizing: border-box;
+      object-fit: contain;
+    }
+
+    @media (max-width: 760px) {
+      #detail.show-redesign:not(.theme-juveniles)
+      img.canal-logo[src$="america-te-ve-logo-1992.webp"] {
+        width: 60px;
+        height: 40px;
+      }
+    }
+
     /* HISTORIC CANAL 9 LIBERTAD - DARK THEME */
     #detail.show-redesign:not(.theme-juveniles) .canal-logo[src$="canal9-1990-120x120.png"] {
       background: transparent !important;
@@ -3536,6 +3559,12 @@
           if (clave === 'canal 9' &&
               String(item.id).toLowerCase() === 't0045') {
             return 'images/logos/canal9-1990-120x120.png';
+          }
+
+
+          // AMERICA TE VE - HISTORIC LOGO 1992
+          if (clave === 'america' && anio === 1992) {
+            return 'images/logos/america-te-ve-logo-1992.webp';
           }
 
           if (anio === null) return '';

@@ -7,7 +7,7 @@
      CONFIGURACIÓN GENERAL
      ========================================================= */
 
-var DATA_URL = 'data.json?v=20260806-tv90s-catalogo-1';
+var DATA_URL = 'data.json?v=20261225-tv90s-catalogo-1';
 
 var CHANNEL_NAMES = [
   'Telefe',
@@ -47,6 +47,7 @@ var SELECTORS = {
 };
 
   var allProductions = [];
+  var allAcquisitions = [];
   var activeYear = 'all';
   var activeCategory = 'all';
   var activeChannel = 'all';
@@ -1105,7 +1106,132 @@ function updateUrlFromFilters() {
 }
 
 
+
+function collectAcquisitions(items) {
+  var acquisitions = [];
+  var seen = new Set();
+
+  items.forEach(function (item) {
+
+    if (!item || !item.id) return;
+
+    var relations = Array.isArray(item.channel_relations)
+      ? item.channel_relations : [];
+
+    var broadcasts = Array.isArray(item.air_broadcasts)
+      ? item.air_broadcasts : [];
+
+    broadcasts.forEach(function (broadcast) {
+
+      if (!broadcast || !broadcast.channel) return;
+
+      var channel = normalizeText(broadcast.channel);
+      var year = Number(broadcast.year);
+
+      if (!Number.isInteger(year) ||
+          year < START_YEAR || year > END_YEAR) return;
+
+      var isAcquisition = relations.some(function (relation) {
+        return relation &&
+          normalizeText(relation.channel) === channel &&
+          normalizeText(relation.role) === 'acquisition';
+      });
+
+      if (!isAcquisition) return;
+
+      var key = [item.id, channel, year].join('|');
+
+      if (seen.has(key)) return;
+
+      var acquisition = Object.assign({}, item, {
+        year: String(year),
+        channel: broadcast.channel,
+        channels: [],
+        air_channels: [],
+        image: broadcast.image || item.image,
+        horizontal_image: broadcast.broadcast_poster ||
+          item.horizontal_image,
+        fecha_estreno: null,
+        release_date: null,
+        premiere_date: null
+      });
+
+      if (!belongsToTv90s(acquisition)) return;
+
+      seen.add(key);
+      acquisitions.push(acquisition);
+
+    });
+
+  });
+
+  return acquisitions.sort(compareProductions);
+}
+
+function getVisibleAcquisitions() {
+
+  if (activeChannel === 'all') return [];
+
+  return allAcquisitions.filter(function (item) {
+
+    if (!belongsToSelectedChannel(item, activeChannel)) {
+      return false;
+    }
+
+    if (activeYear !== 'all' &&
+        String(getYear(item)) !== String(activeYear)) {
+      return false;
+    }
+
+    return belongsToCategory(item, activeCategory);
+
+  });
+}
+
+function renderAcquisitions() {
+
+  var section = document.querySelector(
+    '#tv90s-acquisitions'
+  );
+
+  var grid = document.querySelector(
+    '#tv90s-acquisitions-grid'
+  );
+
+  var title = document.querySelector(
+    '#tv90s-acquisitions-title'
+  );
+
+  var description = document.querySelector(
+    '#tv90s-acquisitions-description'
+  );
+
+  if (!section || !grid || !title || !description) return;
+
+  var acquisitions = getVisibleAcquisitions();
+
+  section.hidden = acquisitions.length === 0;
+
+  grid.innerHTML = acquisitions.map(buildCard).join('');
+
+  if (!acquisitions.length) return;
+
+  var channelName = acquisitions[0].channel;
+
+  title.textContent =
+    'Adquisiciones emitidas por ' + channelName;
+
+  description.textContent =
+    acquisitions.length + ' ' +
+    (acquisitions.length === 1
+      ? 'adquisici\u00f3n emitida'
+      : 'adquisiciones emitidas') +
+    ' durante los a\u00f1os 90.';
+
+}
+
 function renderCatalogue() {
+  renderAcquisitions();
   var productions =
     getVisibleProductions();
 
@@ -1449,6 +1575,8 @@ function bindChannelFilters() {
     );
 
   }
+
+  allAcquisitions = collectAcquisitions(items);
 
   allProductions = items
     .filter(isValidProduction)

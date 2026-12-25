@@ -1836,8 +1836,8 @@
               "end": "20:00"
             },
             {
-              "type": "program",
-              "title": "El Duende Azul",
+              "type": "production",
+              "title": "El Duende Azul (repetición)",
               "days": [
                 "lunes",
                 "martes",
@@ -1846,7 +1846,9 @@
                 "viernes"
               ],
               "start": "20:00",
-              "end": "21:00"
+              "end": "21:00",
+              "production_id": "T0159",
+              "image": "images/horizontals-1024x576/1992-america-te-ve-el-duende-azul-repeticion-poster1024x576.webp"
             },
             {
               "type": "program",
