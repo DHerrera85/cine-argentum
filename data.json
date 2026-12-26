@@ -31952,6 +31952,45 @@
       "release_year": 2027
     },
     {
+      "id": "P2167",
+      "title": "El Extraño de Pelo Largo",
+      "type": "serie",
+      "year": 2025,
+      "channel": "Telefe",
+      "genre": "Comedia",
+      "orientation": "vertical",
+      "image": "images/verticals/2025-el-extrano-de-pelo-largo-telefe-pilot-sebastian-ortega.webp",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/2025-el-extrano-de-pelo-largo-telefe-pilot-sebastian-ortega.webp",
+          "label": "Póster principal"
+        }
+      ],
+      "subtitle": "No Emitidos",
+      "release_date": null,
+      "fecha_estreno": null,
+      "production_status": "no-emitidos",
+      "channel_relation": "Emisi?n prevista",
+      "productora": "Underground / Telemundo",
+      "producer": "Sebastián Ortega",
+      "tipo_emision": "No Emitidos",
+      "sinopsis": "Proyecto de telecomedia desarrollado por Underground y Telemundo, encabezado por Sebastián Ortega, que inicialmente marcaría el regreso de la ficción nacional a Telefe. Anunciado bajo el título El Extraño de Pelo Largo, el proyecto pasó posteriormente a denominarse El Tiempo Puede Esperar.",
+      "fuente": "Laura Ubfal",
+      "fuente_url": "https://laubfal.com/primicia-vuelve-la-ficcion-a-telefe-con-sebastian-ortega/",
+      "juveniles_rows": [],
+      "tiras_2010_rows": [
+        "no-emitidos"
+      ],
+      "producciones_relacionadas": [
+        {
+          "id": "V311",
+          "title": "Tiempo al Tiempo",
+          "meta": "Proyecto reformulado",
+          "image": "images/verticals/tiempo-al-tiempo-poster-280x420.webp"
+        }
+      ]
+    },
+    {
       "id": "T0158",
       "title": "Amigos son los Amigos '93",
       "year": "1993",
