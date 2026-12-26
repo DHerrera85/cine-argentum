@@ -496,6 +496,18 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/2027-dancing-argentina-telefe-non-scripted-reality-show-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/2027-dancing-argentina-telefe-non-scripted-reality-show-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0043",
+      "title": "Seis para Triunfar",
+      "year": "1987",
+      "end_year": "1991",
+      "channel": "Canal 9",
+      "genre": "Entretenimiento",
+      "subtitle": "Entretenimiento",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1987-1991-seis-para-triunfar-canal9-non-scripted-entretenimiento-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1987-1991-seis-para-triunfar-canal9-non-scripted-entretenimiento-slide-1024x576.webp"
     }
   ]
 }
