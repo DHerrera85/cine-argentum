@@ -236,36 +236,14 @@
     {
       "id": "NS0020",
       "title": "Utilísima",
-      "year": "1992",
-      "end_year": "1993",
+      "year": "1990",
+      "end_year": "1995",
       "channel": "Telefe",
       "genre": "Magazine",
       "subtitle": "Magazine",
       "orientation": "horizontal",
-      "image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
-      "horizontal_image": "images/horizontals-1024x576/1992-1993-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
-    },
-    {
-      "id": "NS0021",
-      "title": "Utilísima",
-      "year": "1994",
-      "channel": "Telefe",
-      "genre": "Magazine",
-      "subtitle": "Magazine",
-      "orientation": "horizontal",
-      "image": "images/horizontals-1024x576/1994-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
-      "horizontal_image": "images/horizontals-1024x576/1994-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
-    },
-    {
-      "id": "NS0022",
-      "title": "Utilísima",
-      "year": "1995",
-      "channel": "Telefe",
-      "genre": "Magazine",
-      "subtitle": "Magazine",
-      "orientation": "horizontal",
-      "image": "images/horizontals-1024x576/1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
-      "horizontal_image": "images/horizontals-1024x576/1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
+      "image": "images/horizontals-1024x576/1990-1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1990-1995-utilisima-telefe-non-scripted-magazine-slide-1024x576.webp"
     },
     {
       "id": "NS0023",
@@ -508,6 +486,17 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1987-1991-seis-para-triunfar-canal9-non-scripted-entretenimiento-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1987-1991-seis-para-triunfar-canal9-non-scripted-entretenimiento-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0044",
+      "title": "El Show de Jorge Martínez",
+      "year": "1992",
+      "channel": "Canal 9",
+      "genre": "Entretenimiento",
+      "subtitle": "Entretenimiento",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1992-el-show-de-jorge-martinez-canal9-non-scripted-entretenimiento-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-el-show-de-jorge-martinez-canal9-non-scripted-entretenimiento-slide-1024x576.webp"
     }
   ]
 }
