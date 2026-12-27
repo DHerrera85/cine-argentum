@@ -33,6 +33,274 @@
     return String(item.year);
   }
 
+
+
+  /* non-scripted-gallery-v2 */
+
+  function groupPrograms(items, section) {
+
+    if (section.dataset.programGallery !== 'enabled') {
+      return items;
+    }
+
+    const definitions = {
+      'telefe:jugate conmigo': {
+        type: 'seasons',
+        year: '1991',
+        end_year: '1994'
+      },
+      'telefe:utilisima': {
+        type: 'branding'
+      },
+      'canal 13:360 todo para ver': {
+        type: 'branding'
+      },
+      'canal 13:causa comun': {
+        type: 'branding'
+      },
+      'canal 9:almorzando con mirtha legrand': {
+        type: 'branding'
+      },
+      'canal 9:indiscreciones': {
+        type: 'branding'
+      },
+      'canal 9:yo me quiero casar, \u00bfy usted?': {
+        type: 'branding'
+      },
+      'canal 9:utilisima': {
+        type: 'branding'
+      },
+      'america:yo me quiero casar, \u00bfy usted?': {
+        type: 'branding'
+      }
+    };
+
+    const groups = new Map();
+
+    items.forEach(function (item) {
+
+      const programKey =
+        normalizeChannel(item.channel) +
+        ':' +
+        normalize(item.title);
+
+      const definition = definitions[programKey];
+
+      const key = definition
+        ? 'program:' + programKey
+        : 'record:' + item.id;
+
+      if (!groups.has(key)) {
+        groups.set(key, {
+          definition: definition,
+          entries: []
+        });
+      }
+
+      groups.get(key).entries.push(item);
+    });
+
+    return Array.from(groups.values()).map(function (group) {
+
+      const entries = group.entries.slice().sort(
+        function (a, b) {
+          return Number(a.year) - Number(b.year);
+        }
+      );
+
+      const first = entries[0];
+      const definition = group.definition;
+
+      if (!definition) {
+        return first;
+      }
+
+      const seenImages = new Set();
+
+      const gallery = entries
+        .filter(function (entry) {
+
+          if (seenImages.has(entry.horizontal_image)) {
+            return false;
+          }
+
+          seenImages.add(entry.horizontal_image);
+          return true;
+
+        })
+        .map(function (entry) {
+          return {
+            id: entry.id,
+            image: entry.horizontal_image,
+            label: formatYears(entry)
+          };
+        });
+
+      const firstYear = Math.min(
+        ...entries.map(function (entry) {
+          return Number(entry.year);
+        })
+      );
+
+      const lastYear = Math.max(
+        ...entries.map(function (entry) {
+          return Number(entry.end_year || entry.year);
+        })
+      );
+
+      return Object.assign({}, first, {
+        year: definition.year || String(firstYear),
+        end_year: definition.end_year || String(lastYear),
+        gallery_type: definition.type,
+        gallery: gallery,
+        grouped_ids: entries.map(function (entry) {
+          return entry.id;
+        })
+      });
+    });
+  }
+
+  function buildGallery(item, image) {
+
+    const slides = item.gallery || [];
+
+    if (slides.length < 2) {
+      return image;
+    }
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'non-scripted-gallery';
+    wrapper.setAttribute('role', 'group');
+    wrapper.setAttribute(
+      'aria-label',
+      'Galeria de ' + item.title
+    );
+
+    const previous = document.createElement('button');
+    const next = document.createElement('button');
+    const counter = document.createElement('span');
+
+    previous.type = 'button';
+    next.type = 'button';
+
+    previous.className =
+      'non-scripted-gallery-arrow is-previous';
+
+    next.className =
+      'non-scripted-gallery-arrow is-next';
+
+    previous.textContent = '\u2039';
+    next.textContent = '\u203a';
+
+    previous.setAttribute(
+      'aria-label',
+      'Imagen anterior'
+    );
+
+    next.setAttribute(
+      'aria-label',
+      'Imagen siguiente'
+    );
+
+    counter.className = 'non-scripted-gallery-counter';
+    counter.setAttribute('aria-live', 'polite');
+
+    let index = 0;
+    let touchStartX = null;
+    let touchStartY = null;
+
+    function render() {
+
+      const slide = slides[index];
+
+      image.src = slide.image;
+      image.alt = item.title + ' (' + slide.label + ')';
+
+      counter.textContent =
+        (index + 1) + '/' + slides.length +
+        ' \u00b7 ' + slide.label;
+    }
+
+    function move(direction) {
+
+      index =
+        (index + direction + slides.length) %
+        slides.length;
+
+      render();
+    }
+
+    previous.addEventListener('click', function () {
+      move(-1);
+    });
+
+    next.addEventListener('click', function () {
+      move(1);
+    });
+
+    wrapper.addEventListener('keydown', function (event) {
+
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        move(-1);
+      }
+
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        move(1);
+      }
+    });
+
+    image.draggable = false;
+
+    image.addEventListener('touchstart', function (event) {
+
+      if (event.touches.length !== 1) {
+        touchStartX = null;
+        touchStartY = null;
+        return;
+      }
+
+      touchStartX = event.touches[0].clientX;
+      touchStartY = event.touches[0].clientY;
+
+    }, { passive: true });
+
+    image.addEventListener('touchend', function (event) {
+
+      if (touchStartX === null) {
+        return;
+      }
+
+      const touch = event.changedTouches[0];
+
+      const dx = touch.clientX - touchStartX;
+      const dy = touch.clientY - touchStartY;
+
+      touchStartX = null;
+      touchStartY = null;
+
+      if (
+        Math.abs(dx) >= 40 &&
+        Math.abs(dx) > Math.abs(dy) * 1.3
+      ) {
+        move(dx < 0 ? 1 : -1);
+      }
+
+    }, { passive: true });
+
+    image.addEventListener('touchcancel', function () {
+      touchStartX = null;
+      touchStartY = null;
+    });
+
+    wrapper.append(image, previous, next, counter);
+
+    render();
+
+    return wrapper;
+  }
+
   function buildCard(item) {
     const card = document.createElement('article');
 
@@ -62,7 +330,7 @@
     genre.textContent = item.genre;
 
     text.append(title, year, genre);
-    card.append(image, text);
+    card.append(buildGallery(item, image), text);
 
     return card;
   }
@@ -108,7 +376,14 @@
 
       grid.replaceChildren();
 
-      items.forEach(function (item) {
+      const programs = groupPrograms(items, section);
+
+      programs.sort(function (a, b) {
+        return Number(a.year) - Number(b.year) ||
+          a.title.localeCompare(b.title, 'es');
+      });
+
+      programs.forEach(function (item) {
         grid.appendChild(buildCard(item));
       });
 
@@ -122,7 +397,7 @@
       console.info(
         'Non-Scripted:',
         section.dataset.channel,
-        items.length + ' registros'
+        programs.length + ' programas / ' + items.length + ' registros'
       );
 
     } catch (error) {
