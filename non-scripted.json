@@ -497,6 +497,17 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1992-el-show-de-jorge-martinez-canal9-non-scripted-entretenimiento-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1992-el-show-de-jorge-martinez-canal9-non-scripted-entretenimiento-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0045",
+      "title": "Adivina Adivinador",
+      "year": "1997",
+      "channel": "Telefe",
+      "genre": "Entretenimiento",
+      "subtitle": "Entretenimiento",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1997-adivina-adivinador-telefe-non-scripted-entretenimiento-slide-1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1997-adivina-adivinador-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
     }
   ]
 }
