@@ -1230,7 +1230,83 @@ function renderAcquisitions() {
 
 }
 
+
+var programs90sRenderKey = null;
+
+async function renderPrograms90s() {
+  var section = document.querySelector('#tv90s-programas');
+  var host = document.querySelector('#tv90s-programas-channels');
+
+  if (!section || !host || !window.CineArgentumPrograms) return;
+
+  var key = [activeChannel, activeYear, activeCategory].join('|');
+
+  if (programs90sRenderKey === key) return;
+  programs90sRenderKey = key;
+
+  host.replaceChildren();
+  section.hidden = true;
+
+  // Las categorias actuales corresponden a ficciones.
+  if (activeCategory !== 'all') return;
+
+  var channels = {
+    telefe: 'Telefe',
+    canal13: 'Canal 13',
+    canal9: 'Canal 9',
+    america: 'Am\u00e9rica',
+    atc: 'ATC'
+  };
+
+  var selected = activeChannel === 'all'
+    ? Object.values(channels)
+    : [channels[activeChannel.replace(/[\s-]/g, '')]];
+
+  selected = selected.filter(Boolean);
+
+  var start = activeYear === 'all' ? 1990 : Number(activeYear);
+  var end = activeYear === 'all' ? 1999 : Number(activeYear);
+
+  var template = "<section\n        class=\"telefe-section non-scripted-section\"\n        data-non-scripted\n        data-program-gallery=\"enabled\">\n\n        <h2 class=\"latest-heading\">PROGRAMAS</h2>\n\n        <p class=\"non-scripted-status\" aria-live=\"polite\">\n          Cargando programas...\n        </p>\n\n        <div class=\"non-scripted-grid\"></div>\n\n      </section>";
+
+  var jobs = selected.map(async function (name) {
+    var holder = document.createElement('div');
+    holder.innerHTML = template;
+
+    var child = holder.firstElementChild;
+    child.dataset.channel = name;
+    child.dataset.startYear = String(start);
+    child.dataset.endYear = String(end);
+
+    var heading = child.querySelector('h2');
+
+    if (heading) {
+      heading.textContent = activeChannel === 'all' ? name : '';
+      heading.hidden = activeChannel !== 'all';
+    }
+
+    host.appendChild(child);
+
+    await window.CineArgentumPrograms.loadSection(child);
+
+    return !child.hidden &&
+      child.querySelectorAll('.non-scripted-card').length > 0;
+  });
+
+  try {
+    var results = await Promise.all(jobs);
+
+    if (programs90sRenderKey === key) {
+      section.hidden = !results.some(Boolean);
+    }
+  } catch (error) {
+    console.error('PROGRAMAS TV 90s:', error);
+  }
+}
+
+
 function renderCatalogue() {
+  renderPrograms90s();
   renderAcquisitions();
   var productions =
     getVisibleProductions();

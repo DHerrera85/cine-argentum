@@ -422,4 +422,9 @@
     init();
   }
 
+
+  window.CineArgentumPrograms = {
+    loadSection: loadSection
+  };
+
 })();
