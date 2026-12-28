@@ -718,6 +718,77 @@
       }
 
     }
+
+    /* telefe90s-year-retro-v2 */
+
+    .telefe-year-filter .year-button[data-telefe-year] {
+      position: relative;
+      flex: 0 0 76px;
+      width: 76px;
+      min-width: 76px;
+      min-height: 48px;
+      box-sizing: border-box;
+      padding: 7px 8px 19px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      color: #fff;
+      background: #222630;
+      border: 1px solid #414652;
+      border-radius: 5px;
+      box-shadow: none;
+      text-shadow: 1px 2px 1px #000;
+    }
+
+    .telefe-year-filter .year-button[data-telefe-year]::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      right: 5px;
+      bottom: 5px;
+      height: 11px;
+      border-radius: 2px;
+      pointer-events: none;
+      background: linear-gradient(
+        to bottom,
+        #1648df 0%, #1648df 27%,
+        transparent 27%, transparent 36%,
+        #65c52b 36%, #65c52b 63%,
+        transparent 63%, transparent 72%,
+        #ed2528 72%, #ed2528 100%
+      );
+    }
+
+    .telefe-year-filter .year-button[data-telefe-year]:hover {
+      background: #363b47;
+      color: #fff;
+      border-color: #fff;
+    }
+
+    .telefe-year-filter .year-button[data-telefe-year].active,
+    .telefe-year-filter .year-button[data-telefe-year][aria-pressed="true"] {
+      background: #414855;
+      color: #fff;
+      border-color: #fff;
+      box-shadow: inset 0 0 0 1px #fff;
+    }
+
+    .telefe-year-filter .year-button:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: -3px;
+    }
+
+    @media (max-width: 768px) {
+      .telefe-year-filter .year-button[data-telefe-year] {
+        flex-basis: 66px;
+        width: 66px;
+        min-width: 66px;
+        min-height: 44px;
+        font-size: 16px;
+      }
+    }
+
   </style>
   <link rel="stylesheet" href="css/non-scripted.css?v=1.4" />
 </head>
