@@ -27537,7 +27537,7 @@
         "Nazareno Casero"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/historia-de-un-clan-poster-280x420.png",
+      "image": "images/verticals/historia-de-un-clan-poster-280x420.webp",
       "horizontal_image": "images/horizontals-1024x576/historia-de-un-clan-slide-1024x576.webp",
       "subtitle": "Thriller",
       "horario": "miércoles 22:45",
@@ -31987,6 +31987,52 @@
           "title": "Tiempo al Tiempo",
           "meta": "Proyecto reformulado",
           "image": "images/verticals/tiempo-al-tiempo-poster-280x420.webp"
+        }
+      ]
+    },
+    {
+      "id": "P2168",
+      "title": "Isidoro: la serie",
+      "type": "serie",
+      "year": 2009,
+      "channel": "América",
+      "genre": "Comedia",
+      "actors": [
+        "Nicolás Vázquez",
+        "Luciana Salazar",
+        "Rodolfo Ranni",
+        "Roberto Carnaghi",
+        "Victoria Vannucci"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/2008-isidoro-america-pilot-poster280x420.webp",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/2008-isidoro-america-pilot-poster280x420.webp",
+          "label": "Póster principal"
+        }
+      ],
+      "subtitle": "No Emitidos",
+      "release_date": null,
+      "fecha_estreno": null,
+      "production_status": "no-emitidos",
+      "channel_relation": "Emisión prevista",
+      "productora": "Illusion Studios",
+      "tipo_emision": "No Emitidos",
+      "sinopsis": "Proyecto televisivo basado en el personaje de Isidoro Cañones, protagonizado por Nicolás Vázquez y Luciana Salazar. Concebido como una combinación de comedia televisiva y revista teatral porteña, incluía sketches humorísticos, cuadros musicales, entrevistas y monólogos. Tras las primeras grabaciones, América TV postergó su estreno. La posterior desvinculación de Nicolás Vázquez frustró la continuidad del proyecto, que finalmente no llegó a emitirse.",
+      "fuente": "Infobae (26/01/2025)",
+      "fuente_url": "https://www.infobae.com/teleshow/2025/01/26/santiago-bal-nico-vazquez-y-sus-intentos-fallidos-de-interpretar-a-isidoro-canones-el-antiheroe-maldito-de-la-historieta-argentina/",
+      "juveniles_rows": [],
+      "tiras_2010_rows": [],
+      "tiras_2000_rows": [
+        "no-emitidos"
+      ],
+      "producciones_relacionadas": [
+        {
+          "id": "P1028",
+          "title": "Isidoro",
+          "meta": "Adaptación cinematográfica (2007)",
+          "image": "images/verticals/isidoro-2007-poster-280x420.webp"
         }
       ]
     },
