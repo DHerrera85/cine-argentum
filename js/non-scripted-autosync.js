@@ -307,6 +307,7 @@
     card.className = 'non-scripted-card';
     card.dataset.productionId = item.id;
     card.dataset.year = item.year;
+    card.dataset.endYear = item.end_year || item.year;
 
     const image = document.createElement('img');
 

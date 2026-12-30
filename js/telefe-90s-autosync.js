@@ -722,7 +722,13 @@ function renderFeaturedSlider() {
 
         var matchesYear =
           activeYear === 'all' ||
-          getYear(item) === Number(activeYear);
+          (
+            getYear(item) <= Number(activeYear) &&
+            Math.max(
+              getYear(item),
+              Number(item.end_year) || getYear(item)
+            ) >= Number(activeYear)
+          );
 
         var matchesCategory =
           belongsToCategory(

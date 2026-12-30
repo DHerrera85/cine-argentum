@@ -508,6 +508,17 @@
       "orientation": "horizontal",
       "image": "images/horizontals-1024x576/1997-adivina-adivinador-telefe-non-scripted-entretenimiento-slide-1024x576.webp",
       "horizontal_image": "images/horizontals-1024x576/1997-adivina-adivinador-telefe-non-scripted-entretenimiento-slide-1024x576.webp"
+    },
+    {
+      "id": "NS0046",
+      "title": "A la Cama con Moria",
+      "year": "1991",
+      "channel": "Canal 9",
+      "genre": "Late Night",
+      "subtitle": "Late Night",
+      "orientation": "horizontal",
+      "image": "images/horizontals-1024x576/1991-a-la-cama-con-moria-canal-9-late-night-poster1024x576.webp",
+      "horizontal_image": "images/horizontals-1024x576/1991-a-la-cama-con-moria-canal-9-late-night-poster1024x576.webp"
     }
   ]
 }

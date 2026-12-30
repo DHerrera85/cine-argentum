@@ -955,7 +955,15 @@
       render(navigationChannels);
     }
 
-    periodSelect.value = 'schedule-1992-07';
+    const requestedPeriod = new URLSearchParams(
+      window.location.search
+    ).get('period');
+
+    periodSelect.value = periods.some(
+      period => period.id === requestedPeriod
+    )
+      ? requestedPeriod
+      : 'schedule-1992-07';
 
     periodSelect.addEventListener('change', selectPeriod);
     daySelect.addEventListener('change', selectPeriod);
