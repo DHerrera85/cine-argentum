@@ -1,0 +1,1875 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telefe 90s - Cat&aacute;logo completo</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css?v=2.0" />
+  <link rel="stylesheet" href="css/main-wrap.css?v=1.0" />
+  <link rel="stylesheet" href="css/lightslider.css?v=2.0" />
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins&display=swap" />
+
+  <!-- Favicons para todos los dispositivos -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/fav_icon.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/fav_icon.png" />
+  <link rel="shortcut icon" href="images/fav_icon.png" />
+
+  <!-- Apple Touch Icons (iOS/iPad) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/fav_icon.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="images/fav_icon.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="images/fav_icon.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="images/fav_icon.png" />
+
+  <!-- Android Chrome -->
+  <link rel="icon" type="image/png" sizes="192x192" href="images/fav_icon.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="images/fav_icon.png" />
+
+  <!-- Meta tags para PWA y móviles -->
+  <meta name="theme-color" content="#141a21" />
+  <meta name="msapplication-TileColor" content="#141a21" />
+  <meta name="msapplication-TileImage" content="images/fav_icon.png" />
+
+  <!-- Font Awesome (CSS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    referrerpolicy="no-referrer" />
+
+  <!-- Tipografía base segura + hamburguesa -->
+  <style>
+    body {
+      font-family: Poppins, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding-top: 76px;
+    }
+
+    img {
+      height: auto;
+    }
+
+    /* Hamburguesa accesible */
+    .menu-btn {
+      position: absolute !important;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .menu-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .nav-icon {
+      position: relative;
+      width: 26px;
+      height: 2px;
+      background: #555;
+      display: inline-block;
+      transition: transform .25s ease, background .25s ease;
+    }
+
+    .nav-icon::before,
+    .nav-icon::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 26px;
+      height: 2px;
+      background: #555;
+      transition: transform .25s ease, top .25s ease, opacity .25s ease;
+    }
+
+    .nav-icon::before {
+      top: -8px;
+    }
+
+    .nav-icon::after {
+      top: 8px;
+    }
+
+    .menu-btn:checked+.menu-icon .nav-icon {
+      background: transparent;
+    }
+
+    .menu-btn:checked+.menu-icon .nav-icon::before {
+      transform: rotate(45deg);
+      top: 0;
+    }
+
+    .menu-btn:checked+.menu-icon .nav-icon::after {
+      transform: rotate(-45deg);
+      top: 0;
+    }
+
+    /* Hacer transparente el fondo completo de sliders verticales */
+    .slider-v .latest-box {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    .slider-v .latest-b-text {
+      background: transparent !important;
+    }
+
+    /* ==================================================
+   TELEFE 90S
+================================================== */
+
+    .telefe-90s-page {
+      width: 100%;
+      background: #141a21;
+      color: #ffffff;
+      padding: 40px 0 48px;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .page-intro {
+      width: 100%;
+      padding: 24px 38px 20px;
+      margin-top: 20px;
+      box-sizing: border-box;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      margin-bottom: 20px;
+      color: #22b8cf;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      position: relative;
+      z-index: 1;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+
+    /* Cabecera Telefe 90s */
+
+    .telefe-hero {
+      display: grid;
+      grid-template-columns: minmax(260px, 30%) minmax(0, 1fr);
+      align-items: center;
+      gap: 28px;
+      width: 100%;
+      position: relative;
+      isolation: isolate;
+      padding: 32px 28px;
+      box-sizing: border-box;
+      border-radius: 22px;
+      overflow: hidden;
+
+      background:
+        radial-gradient(circle at 18% 45%,
+          rgba(24, 91, 164, .58) 0%,
+          transparent 32%),
+        radial-gradient(circle at 52% 40%,
+          rgba(25, 135, 78, .38) 0%,
+          transparent 35%),
+        radial-gradient(circle at 88% 42%,
+          rgba(170, 35, 67, .40) 0%,
+          transparent 32%),
+        linear-gradient(135deg,
+          #17283e 0%,
+          #152630 52%,
+          #261b2d 100%);
+
+      border: 1px solid rgba(255, 255, 255, .10);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, .20);
+    }
+
+    .telefe-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .32), transparent);
+      pointer-events: none;
+    }
+
+    .telefe-hero-brand {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 18px;
+    }
+
+
+    .telefe-hero-logo {
+      width: 100%;
+      max-width: 340px;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+    }
+
+    .telefe-hero-logo img {
+      display: block;
+      width: 85%;
+      height: auto;
+      max-width: 300px;
+      object-fit: contain;
+    }
+
+    .telefe-hero-text .telefe-hero-eyebrow {
+      margin: 0 0 8px;
+      color: #a9c6db;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .14em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .telefe-hero-text h1 {
+      margin: 0;
+      color: #fff;
+      font-size: clamp(1.5rem, 2vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -.035em;
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+
+    .telefe-hero-text p {
+      margin: 10px 0 0;
+      color: #b8bec6;
+      font-size: .95rem;
+      line-height: 1.6;
+      text-wrap: balance;
+    }
+
+    .telefe-hero-featured {
+      min-width: 0;
+      width: 100%;
+    }
+
+    .telefe-hero-featured>.showcase-heading {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 0 0 18px;
+      color: #fff;
+      font-size: 1.05rem;
+      letter-spacing: .08em;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .telefe-hero-featured>.showcase-heading::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, .32), transparent);
+    }
+
+    .telefe-hero-featured .showcase-box {
+      width: 100%;
+      max-width: 100%;
+      margin: 0 0 14px;
+      box-sizing: border-box;
+    }
+
+    #telefe-destacadas a:focus-visible {
+      outline: 2px solid #8de4ee;
+      outline-offset: 4px;
+      border-radius: 14px;
+    }
+
+
+    @media (max-width: 767px) {
+      .telefe-hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+        padding: 24px 16px;
+        border-radius: 18px;
+      }
+
+      .telefe-hero-brand {
+        width: 100%;
+        gap: 12px;
+      }
+
+      .telefe-hero-logo {
+        max-width: 260px;
+        min-height: 160px;
+      }
+
+      .telefe-hero-logo img {
+        width: 85%;
+      }
+
+      .telefe-hero-text .telefe-hero-eyebrow {
+        font-size: .66rem;
+      }
+
+      .telefe-hero-text h1 {
+        font-size: 1.6rem;
+      }
+
+      .telefe-hero-text p {
+        font-size: .9rem;
+        line-height: 1.5;
+      }
+
+      .telefe-hero-featured {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .telefe-hero-featured>.showcase-heading {
+        margin-bottom: 14px;
+        font-size: 1rem;
+      }
+    }
+
+    #telefe-destacadas .slider-h {
+      margin: 0;
+      padding: 0;
+    }
+
+    .channel-decade-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .channel-decade-card {
+      width: 160px;
+      min-height: 126px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      box-sizing: border-box;
+      border: 1px solid #3d4752;
+      border-radius: 16px;
+      background: #202832;
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
+      transition:
+        background-color .2s ease,
+        border-color .2s ease,
+        transform .2s ease;
+    }
+
+    .channel-decade-card:hover {
+      border-color: #22b8cf;
+      transform: translateY(-2px);
+    }
+
+    .channel-decade-card.active {
+      border-color: #22b8cf;
+      background: #22b8cf;
+      color: #0f171f;
+    }
+
+    .channel-decade-card-logo {
+      width: 100%;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .channel-decade-card-logo img {
+      display: block;
+      width: 100%;
+      max-width: 104px;
+      height: 66px;
+      object-fit: contain;
+    }
+
+    .channel-decade-card-label {
+      font-size: .9rem;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .telefe-section {
+      width: 100%;
+      padding: 24px 32px;
+      box-sizing: border-box;
+    }
+
+    .telefe-section>.showcase-heading,
+    .telefe-section>.latest-heading {
+      margin: 0 0 20px;
+      padding: 0;
+      color: #ffffff;
+    }
+
+    #telefe-destacadas .slider-h {
+      margin: 0;
+      padding: 0;
+    }
+
+    #telefe-destacadas .latest-b-text {
+      text-align: center;
+    }
+
+    #telefe-destacadas .latest-b-text strong {
+      display: block;
+      margin-top: 12px;
+      color: #ffffff;
+    }
+
+    #telefe-destacadas .latest-b-text p {
+      margin: 3px 0 0;
+      color: #9ea6b0;
+    }
+
+    .telefe-year-filter,
+    .telefe-category-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Navegación horizontal reutilizable para filtros */
+    .filter-carousel {
+      position: relative;
+      width: 100%;
+    }
+
+    .filter-scroll {
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-arrow {
+      display: none;
+      position: absolute;
+      top: 50%;
+      z-index: 5;
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+      cursor: pointer;
+      transform: translateY(-50%);
+      transition: color .2s ease;
+    }
+
+    .filter-arrow:hover i {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .filter-arrow-prev {
+      left: 2px;
+    }
+
+    .filter-arrow-next {
+      right: 2px;
+    }
+
+    .filter-arrow:disabled {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .filter-arrow i {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.38);
+    }
+
+    .year-button,
+    .category-button {
+      min-width: 70px;
+      padding: 10px 16px;
+      border: 1px solid #3d4752;
+      border-radius: 999px;
+      background: #202832;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .year-button:hover,
+    .category-button:hover {
+      border-color: #22b8cf;
+      transform: translateY(-1px);
+    }
+
+    .year-button.active,
+    .category-button.active {
+      border-color: #22b8cf;
+      background: #22b8cf;
+      color: #0f171f;
+      font-weight: 700;
+    }
+
+    .catalogue-header {
+      margin-bottom: 22px;
+    }
+
+    .catalogue-header .latest-heading {
+      margin: 0;
+    }
+
+    .catalogue-header p {
+      margin: 8px 0 0;
+      color: #aeb6c0;
+      line-height: 1.5;
+    }
+
+    .telefe-90s-grid {
+      width: 100%;
+      min-height: 100px;
+
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 28px 22px;
+    }
+
+    .telefe-card {
+      min-width: 0;
+    }
+
+    .telefe-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .telefe-card-text {
+      padding-top: 10px;
+      text-align: center;
+    }
+
+    .telefe-card-text strong {
+      display: block;
+      color: #ffffff;
+      font-size: .95rem;
+      line-height: 1.3;
+      font-weight: 600;
+    }
+
+    .telefe-card-text span {
+      display: block;
+      margin-top: 4px;
+      color: #9ea6b0;
+      font-size: .9rem;
+    }
+
+    @media (min-width: 768px) {
+      .menu-icon {
+        display: none;
+      }
+    }
+
+    @media (min-width:768px) and (max-width:1100px) {
+
+      .telefe-90s-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+    }
+
+    @media (max-width:767px) {
+
+      body {
+        padding-top: 62px;
+      }
+
+      .telefe-90s-page {
+        padding-top: 20px;
+      }
+
+      .page-intro {
+        padding: 26px 16px 18px;
+        margin-top: 16px;
+      }
+
+      .back-link {
+        margin-bottom: 20px;
+      }
+
+      .channel-heading {
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .channel-heading-logo-wrap {
+        width: 78px;
+        height: 78px;
+        flex-basis: 78px;
+        padding: 7px;
+        border-radius: 13px;
+      }
+
+      .channel-heading-text .showcase-heading {
+        font-size: 1.45rem;
+      }
+
+      .channel-heading-description {
+        margin-top: 6px;
+        font-size: .9rem;
+      }
+
+      .telefe-section {
+        padding: 20px 16px;
+      }
+
+      .telefe-year-filter,
+      .telefe-category-filter {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 2px 0 8px;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+
+      .telefe-year-filter::-webkit-scrollbar,
+      .telefe-category-filter::-webkit-scrollbar {
+        display: none;
+      }
+
+      .year-button,
+      .category-button {
+        flex: 0 0 auto;
+      }
+
+      .filter-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .telefe-90s-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 16px;
+        width: 100%;
+        overflow: visible;
+        padding-bottom: 0;
+      }
+
+      .telefe-card {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+      }
+
+      .channel-decade-nav {
+        flex-wrap: nowrap;
+        gap: 12px;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        scrollbar-width: none;
+      }
+
+      .channel-decade-nav::-webkit-scrollbar {
+        display: none;
+      }
+
+      .channel-decade-card {
+        width: 138px;
+        min-height: 112px;
+        flex: 0 0 138px;
+        padding: 12px;
+      }
+
+      .channel-decade-card-logo,
+      .channel-decade-card-logo img {
+        height: 56px;
+      }
+
+    }
+
+    /* telefe90s-year-retro-v2 */
+
+    .telefe-year-filter .year-button[data-telefe-year] {
+      position: relative;
+      flex: 0 0 76px;
+      width: 76px;
+      min-width: 76px;
+      min-height: 48px;
+      box-sizing: border-box;
+      padding: 7px 8px 19px;
+      font-family: Poppins, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: #fff;
+      background: #222630;
+      border: 1px solid #414652;
+      border-radius: 5px;
+      box-shadow: none;
+      text-shadow: 1px 2px 1px #000;
+    }
+
+    .telefe-year-filter .year-button[data-telefe-year]::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      right: 5px;
+      bottom: 5px;
+      height: 11px;
+      border-radius: 2px;
+      pointer-events: none;
+      background: linear-gradient(
+        to bottom,
+        #1648df 0%, #1648df 27%,
+        transparent 27%, transparent 36%,
+        #65c52b 36%, #65c52b 63%,
+        transparent 63%, transparent 72%,
+        #ed2528 72%, #ed2528 100%
+      );
+    }
+
+    .telefe-year-filter .year-button[data-telefe-year]:hover {
+      background: #363b47;
+      color: #fff;
+      border-color: #fff;
+    }
+
+    .telefe-year-filter .year-button[data-telefe-year].active,
+    .telefe-year-filter .year-button[data-telefe-year][aria-pressed="true"] {
+      background: #414855;
+      color: #fff;
+      border-color: #fff;
+      box-shadow: inset 0 0 0 1px #fff;
+    }
+
+    .telefe-year-filter .year-button:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: -3px;
+    }
+
+    @media (max-width: 768px) {
+      .telefe-year-filter .year-button[data-telefe-year] {
+        flex-basis: 66px;
+        width: 66px;
+        min-width: 66px;
+        min-height: 44px;
+        font-size: 16px;
+      }
+    }
+
+    /* telefe90s-hero-refinement-v1 */
+
+    .telefe-hero {
+      background: linear-gradient(
+        110deg,
+        #142c49 0%,
+        #142e29 52%,
+        #35202b 100%
+      );
+      border-color: rgba(255, 255, 255, .12);
+    }
+
+    .telefe-hero-text h1 {
+      font-family: Poppins, sans-serif;
+      font-weight: 600;
+      letter-spacing: -.035em;
+    }
+
+    .telefe-hero-text .telefe-hero-eyebrow {
+      color: #b6c3d1;
+      font-family: Poppins, sans-serif;
+      font-weight: 700;
+    }
+
+    .telefe-hero-text p {
+      font-family: Poppins, sans-serif;
+      color: #c1c8d0;
+    }
+
+    .telefe-hero-featured > .showcase-heading {
+      font-family: Poppins, sans-serif;
+      font-weight: 600;
+      letter-spacing: .04em;
+    }
+
+    .telefe-hero-featured > .showcase-heading::after {
+      height: 3px;
+      border-radius: 2px;
+      background: linear-gradient(
+        90deg,
+        #1648df 0%,
+        #1648df 33.33%,
+        #65c52b 33.33%,
+        #65c52b 66.66%,
+        #ed2528 66.66%,
+        #ed2528 100%
+      );
+      opacity: .75;
+      flex: 0 1 100px;
+    }
+
+    @media (max-width: 767px) {
+      .telefe-hero-featured > .showcase-heading::after {
+        flex: 0 1 48px;
+      }
+    }
+
+    /* telefe90s-fiction-carousel-v1 */
+
+    #telefe-catalogue {
+      min-width: 0;
+    }
+
+    .telefe-fiction-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .telefe-fiction-toolbar a {
+      color: #c1c8d0;
+      font-size: .85rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .telefe-fiction-toolbar a:hover {
+      color: #fff;
+    }
+
+    .telefe-fiction-controls {
+      display: flex;
+      gap: 8px;
+    }
+
+    .telefe-fiction-controls button {
+      width: 36px;
+      height: 36px;
+      border: 1px solid #414652;
+      border-radius: 6px;
+      background: #222630;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .telefe-fiction-controls button:disabled {
+      opacity: .35;
+      cursor: default;
+    }
+
+    #telefe-90s-grid {
+      --visible: 6;
+      --card-gap: 16px;
+      display: grid;
+      grid-template-columns: none;
+      grid-template-rows: auto;
+      grid-auto-flow: column;
+      grid-auto-columns: calc(
+        (100% - (var(--visible) - 1) * var(--card-gap))
+        / var(--visible)
+      );
+      gap: var(--card-gap);
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding-bottom: 12px;
+      box-sizing: border-box;
+    }
+
+    #telefe-90s-grid::-webkit-scrollbar {
+      display: none;
+    }
+
+    #telefe-90s-grid > * {
+      min-width: 0;
+      scroll-snap-align: start;
+    }
+
+    #telefe-90s-grid .telefe-load-error {
+      grid-column: 1 / -1;
+    }
+
+    @media (max-width: 1023px) {
+      #telefe-90s-grid {
+        --visible: 4;
+      }
+    }
+
+    @media (max-width: 767px) {
+      #telefe-90s-grid {
+        --visible: 3;
+        --card-gap: 10px;
+      }
+
+      .telefe-fiction-controls {
+        display: none;
+      }
+    }
+
+    /* telefe90s-shared-carousel-v2 */
+
+    :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) {
+      min-width: 0;
+    }
+
+    :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .non-scripted-grid {
+      --visible: 4;
+      --card-gap: 16px;
+      display: grid;
+      grid-template-columns: none;
+      grid-template-rows: auto;
+      grid-auto-flow: column;
+      grid-auto-columns: calc(
+        (100% - (var(--visible) - 1) * var(--card-gap))
+        / var(--visible)
+      );
+      gap: var(--card-gap);
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding-bottom: 12px;
+    }
+
+    :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .non-scripted-grid::-webkit-scrollbar {
+      display: none;
+    }
+
+    :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .non-scripted-grid > * {
+      min-width: 0;
+      scroll-snap-align: start;
+    }
+
+    :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .telefe-fiction-toolbar {
+      justify-content: flex-end;
+    }
+
+    @media (max-width: 1023px) {
+      :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .non-scripted-grid {
+        --visible: 3;
+      }
+    }
+
+    @media (max-width: 767px) {
+      :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .non-scripted-grid {
+        --visible: 2;
+        --card-gap: 10px;
+      }
+
+      :is(#telefe-non-scripted, #telefe-ficciones-extranjeras, #telefe-cine-90s, #telefe-guia-90s) .telefe-fiction-toolbar {
+        display: none;
+      }
+    }
+
+    /* telefe90s-cine-carousel-v1 */
+
+    #telefe-cine-90s {
+      min-width: 0;
+    }
+
+    #telefe-cine-90s .non-scripted-grid {
+      --visible: 6;
+    }
+
+    #telefe-cine-90s .telefe-card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    #telefe-cine-90s .telefe-card a {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    #telefe-cine-90s .telefe-card h3 {
+      font-size: .95rem;
+      font-weight: 600;
+      margin: 8px 0 4px;
+    }
+
+    #telefe-cine-90s .telefe-card p {
+      font-size: .85rem;
+      color: #c1c8d0;
+      margin: 0;
+    }
+
+    @media (max-width: 1023px) {
+      #telefe-cine-90s .non-scripted-grid {
+        --visible: 4;
+      }
+    }
+
+    @media (max-width: 767px) {
+      #telefe-cine-90s .non-scripted-grid {
+        --visible: 3;
+      }
+    }
+
+    /* telefe90s-guide-carousel-v1 */
+
+    #telefe-guia-90s .telefe-guide-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 9;
+      gap: 6px;
+      padding: 12px;
+      box-sizing: border-box;
+      border: 1px solid #414652;
+      border-radius: 10px;
+      background: linear-gradient(
+        110deg, #142c49, #142e29 52%, #35202b
+      );
+      color: #fff;
+      text-decoration: none;
+      text-align: center;
+      transition: border-color .2s;
+    }
+
+    #telefe-guia-90s .telefe-guide-card:hover {
+      border-color: #ddd;
+    }
+
+    .telefe-guide-card img {
+      width: 52px;
+      height: 24px;
+      object-fit: contain;
+    }
+
+    .telefe-guide-month {
+      font-size: .85rem;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-weight: 500;
+    }
+
+    .telefe-guide-year {
+      font-size: clamp(1.3rem, 3vw, 2rem);
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .telefe-guide-caption {
+      font-size: .75rem;
+      color: #c1c8d0;
+    }
+
+    @media (max-width: 767px) {
+      #telefe-guia-90s .telefe-guide-card {
+        aspect-ratio: 4 / 3;
+        padding: 8px;
+      }
+    }
+
+    /* telefe90s-global-year-v1 */
+
+    .telefe-section [data-year][hidden],
+    .telefe-year-empty[hidden] {
+      display: none !important;
+    }
+
+    .telefe-year-empty {
+      color: #c1c8d0;
+      font-size: .9rem;
+      padding: 12px 0;
+    }
+
+    /* telefe90s-overlay-controls-v1 */
+
+    .telefe-row-wrapper {
+      position: relative;
+      min-width: 0;
+    }
+
+    .telefe-row-wrapper > .telefe-row-grid {
+      touch-action: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      overscroll-behavior-x: contain;
+    }
+
+    .telefe-row-grid::-webkit-scrollbar {
+      display: none;
+    }
+
+    .telefe-row-arrow {
+      position: absolute;
+      top: var(--arrow-center, 50%);
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 36px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 0;
+      border-radius: 4px;
+      background: rgba(0, 0, 0, .30);
+      color: #fff;
+      font-size: 22px;
+      cursor: pointer;
+      transition: background .2s, opacity .2s;
+    }
+
+    .telefe-row-arrow:hover,
+    .telefe-row-arrow:focus-visible {
+      background: rgba(0, 0, 0, .65);
+    }
+
+    .telefe-row-arrow.is-prev {
+      left: 4px;
+    }
+
+    .telefe-row-arrow.is-next {
+      right: 4px;
+    }
+
+    .telefe-row-arrow:disabled {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    @media (max-width: 767px) {
+      .telefe-row-arrow {
+        display: none;
+      }
+    }
+
+    /* telefe90s-touch-controls-v3 */
+
+    .telefe-row-wrapper > .telefe-row-grid {
+      touch-action: pan-y pinch-zoom;
+      cursor: grab;
+    }
+
+    .telefe-row-grid.is-dragging {
+      cursor: grabbing;
+      scroll-snap-type: none !important;
+      scroll-behavior: auto !important;
+      user-select: none;
+    }
+
+    .telefe-row-wrapper .telefe-row-arrow {
+      display: block;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: none !important;
+      box-shadow: 0 6px 18px rgba(0,0,0,.15);
+      opacity: 1;
+      z-index: 99;
+    }
+
+    .telefe-row-arrow i {
+      display: none;
+    }
+
+    .telefe-row-arrow::before {
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      font-size: 18px;
+      line-height: 44px;
+      display: block;
+      text-align: center;
+      color: #333;
+    }
+
+    .telefe-row-arrow.is-prev {
+      left: 10px;
+    }
+
+    .telefe-row-arrow.is-next {
+      right: 10px;
+    }
+
+    .telefe-row-arrow.is-prev::before {
+      content: "\f104";
+    }
+
+    .telefe-row-arrow.is-next::before {
+      content: "\f105";
+    }
+
+    .telefe-row-wrapper .telefe-row-arrow:disabled {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    @media (max-width: 767px) {
+      .telefe-row-wrapper .telefe-row-arrow {
+        display: block;
+      }
+    }
+
+    /* telefe90s-compact-layout-v1 */
+
+    /* Compact decade navigation */
+
+    .channel-decade-nav {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0 28px;
+    }
+
+    .channel-decade-nav a {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      min-width: 0;
+      min-height: 64px;
+      height: auto;
+      padding: 12px 14px;
+      box-sizing: border-box;
+      border: 1px solid #363c46;
+      border-radius: 8px;
+      background: #222832;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      font-size: .85rem;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .channel-decade-nav a img {
+      width: 68px;
+      height: 32px;
+      max-width: 35%;
+      object-fit: contain;
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .channel-decade-nav a span {
+      margin: 0;
+      color: inherit;
+    }
+
+    .channel-decade-nav a:is(
+      .active, .is-active, .current,
+      [aria-current="page"], [aria-current="true"]
+    ),
+    .channel-decade-nav a[href="telefe-90s.html"] {
+      background: #353b45;
+      color: #fff;
+      border-color: #d3d7dd;
+      box-shadow: inset 0 0 0 1px #d3d7dd;
+    }
+
+    .channel-decade-nav a:hover {
+      background: #353b45;
+      color: #fff;
+    }
+
+    /* Category buttons: same identity as years */
+
+    #telefe-categories .telefe-category-filter {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #telefe-categories [data-telefe-category] {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 76px;
+      min-height: 48px;
+      width: auto;
+      padding: 6px 16px 15px;
+      box-sizing: border-box;
+      border: 1px solid #414650;
+      border-radius: 5px;
+      background: #222630;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      font-size: .95rem;
+      font-weight: 600;
+      text-shadow: 1px 2px 2px #000;
+      cursor: pointer;
+    }
+
+    #telefe-categories [data-telefe-category]::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      right: 5px;
+      bottom: 5px;
+      height: 10px;
+      border-radius: 2px;
+      background: linear-gradient(
+        to bottom,
+        #1648df 0%, #1648df 30%,
+        transparent 30%, transparent 35%,
+        #65c52b 35%, #65c52b 65%,
+        transparent 65%, transparent 70%,
+        #ed2528 70%, #ed2528 100%
+      );
+    }
+
+    #telefe-categories [data-telefe-category]:is(
+      .active, .is-active, [aria-pressed="true"]
+    ) {
+      background: #414650;
+      border-color: #fff;
+      color: #fff;
+      box-shadow: inset 0 0 0 1px #fff;
+    }
+
+    #telefe-categories [data-telefe-category]:hover {
+      background: #353b45;
+      color: #fff;
+    }
+
+    /* Vertical rhythm */
+
+    .telefe-section {
+      margin-top: 32px !important;
+      margin-bottom: 0 !important;
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+    }
+
+    #telefe-years,
+    #telefe-categories {
+      margin-top: 24px !important;
+    }
+
+    .telefe-section .latest-heading,
+    .telefe-section .catalogue-header {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .telefe-section .telefe-fiction-toolbar {
+      margin-bottom: 10px;
+    }
+
+    #telefe-90s-grid,
+    .telefe-section .non-scripted-grid {
+      padding-bottom: 4px;
+      margin-bottom: 0;
+    }
+
+    .telefe-section .telefe-row-wrapper {
+      margin-bottom: 0;
+    }
+
+    .telefe-year-empty {
+      margin: 0;
+    }
+
+    @media (max-width: 767px) {
+      .channel-decade-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin: 16px 0 24px;
+      }
+
+      .channel-decade-nav a {
+        min-height: 52px;
+        padding: 8px;
+        gap: 6px;
+        font-size: .72rem;
+      }
+
+      .channel-decade-nav a img {
+        width: 46px;
+        height: 26px;
+      }
+
+      #telefe-categories [data-telefe-category] {
+        min-height: 44px;
+        min-width: 66px;
+        padding: 6px 12px 14px;
+        font-size: .82rem;
+      }
+
+      .telefe-section {
+        margin-top: 24px !important;
+      }
+
+      .telefe-section .latest-heading,
+      .telefe-section .catalogue-header {
+        margin-bottom: 12px;
+      }
+    }
+
+    /* telefe90s-decade-refinement-v2 */
+
+    .channel-decade-nav {
+      gap: 12px;
+      margin: 16px 0 0 !important;
+      padding-bottom: 0 !important;
+    }
+
+    .channel-decade-nav a {
+      display: flex !important;
+      flex-direction: row !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 14px !important;
+      height: 60px !important;
+      min-height: 60px !important;
+      padding: 8px 12px !important;
+      border-radius: 8px;
+    }
+
+    .channel-decade-nav a img {
+      width: 86px !important;
+      height: 40px !important;
+      max-width: none !important;
+      flex: 0 0 86px !important;
+      margin: 0 !important;
+      object-fit: contain;
+    }
+
+    .channel-decade-nav a span {
+      flex: 0 1 auto !important;
+      width: auto !important;
+      margin: 0 !important;
+      font-size: .85rem;
+      line-height: 1.3;
+    }
+
+    .channel-decade-nav a[href="telefe-90s.html"] {
+      background: #303741;
+      border-color: #a1aab5;
+      box-shadow: none;
+    }
+
+    #telefe-years {
+      margin-top: 20px !important;
+      padding-top: 0 !important;
+    }
+
+    #telefe-years h2 {
+      margin-top: 0 !important;
+    }
+
+    @media (max-width: 767px) {
+      .channel-decade-nav {
+        gap: 8px;
+        margin-top: 12px !important;
+      }
+
+      .channel-decade-nav a {
+        height: 52px !important;
+        min-height: 52px !important;
+        gap: 8px !important;
+        padding: 6px !important;
+      }
+
+      .channel-decade-nav a img {
+        width: 54px !important;
+        height: 32px !important;
+        flex-basis: 54px !important;
+      }
+
+      .channel-decade-nav a span {
+        font-size: .72rem;
+      }
+
+      #telefe-years {
+        margin-top: 16px !important;
+      }
+    }
+
+    /* telefe90s-independent-catalogue-v1 */
+
+    .telefe-hero {
+      display: block !important;
+      min-height: 0 !important;
+    }
+
+    .telefe-hero-brand {
+      width: 100% !important;
+    }
+
+    #telefe-90s-grid {
+      display: grid !important;
+      grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+      grid-template-rows: auto !important;
+      grid-auto-flow: row !important;
+      grid-auto-columns: auto !important;
+      gap: 24px 16px;
+      overflow: visible !important;
+      scroll-snap-type: none !important;
+    }
+
+    #telefe-90s-grid > * {
+      min-width: 0;
+    }
+
+    .telefe-fiction-controls,
+    .telefe-row-arrow {
+      display: none !important;
+    }
+
+    @media (max-width: 1023px) {
+      #telefe-90s-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      }
+    }
+
+    @media (max-width: 767px) {
+      #telefe-90s-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 16px 10px;
+      }
+    }
+
+  </style>
+  <link rel="stylesheet" href="css/non-scripted.css?v=1.4" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <div class="main-wrap">
+    <nav class="sa-nav">
+      <a href="index.html" class="logo" aria-label="Argentina Content">
+        <img src="images/logos/argentina-content-logo.PNG" alt="Argentina Content">
+      </a>
+
+      <!-- Buscador -->
+      <form class="search" role="search" id="headerSearch">
+        <input type="search" name="q" placeholder="Encontrá tu Serie Favorita" aria-label="Buscar series" />
+        <button type="submit" class="search-btn" aria-label="Buscar">
+          <i class="fas fa-search" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <!-- Toggle móvil -->
+      <input class="menu-btn" type="checkbox" id="menu-btn" aria-hidden="true" />
+      <label class="menu-icon" for="menu-btn" aria-label="Abrir menú">
+        <span class="nav-icon" aria-hidden="true"></span>
+      </label>
+
+      <!-- Menú -->
+      <ul class="menu nav-options">
+        <li><a href="streaming.html">Streaming</a></li>
+        <li><a href="tv-90s.html" aria-current="page">TV 90s</a></li>
+        <li><a href="tiras_2000.html">Tiras 2000</a></li>
+        <li><a href="tiras_2010.html">Tiras 2010</a></li>
+        <li><a href="juveniles.html">Juveniles</a></li>
+        <li><a href="unitarios.html">Unitarios</a></li>
+      </ul>
+    </nav>
+
+    <!-- TELEFE EN LOS AÑOS 90 -->
+    <main class="telefe-90s-page">
+
+      <!-- Encabezado histórico -->
+      <section class="page-intro">
+        <a href="tv-90s.html" class="back-link">
+          &larr; Volver a TV 90s
+        </a>
+
+
+
+        <div class="telefe-hero">
+
+          <!-- Identidad visual fija de Telefe -->
+          <div class="telefe-hero-brand">
+            <div class="telefe-hero-logo">
+              <img src="images/logos/Telefe_1990_2.webp" alt="Telefe años 90" />
+            </div>
+
+            <div class="telefe-hero-text">
+              <p class="telefe-hero-eyebrow">Archivo Telefe · 1990–1999</p>
+              <h1>Telefe en los años 90</h1>
+              <p>Ficciones, programas y series extranjeras.</p>
+            </div>
+          </div>
+
+          <!-- Carrusel dinámico existente -->
+
+
+        </div>
+
+
+        <div class="channel-decade-nav" role="navigation" aria-label="Explorar Telefe por década">
+
+          <a href="telefe-90s.html" class="channel-decade-card active" aria-current="page">
+            <span class="channel-decade-card-logo">
+              <img src="images/logos/telefe-1990-120x120.png" alt="Telefe años 90">
+            </span>
+            <span class="channel-decade-card-label">Telefe 90s</span>
+          </a>
+
+          <a href="telefe-00s.html" class="channel-decade-card">
+            <span class="channel-decade-card-logo">
+              <img src="images/logos/telefe-logo-2000s.png" alt="Telefe años 2000">
+            </span>
+            <span class="channel-decade-card-label">Telefe 2000–2009</span>
+          </a>
+
+          <a href="telefe-10s.html" class="channel-decade-card">
+            <span class="channel-decade-card-logo">
+              <img src="images/logos/telefe-logo-120x120.png" alt="Telefe 2010–2026">
+            </span>
+            <span class="channel-decade-card-label">Telefe 2010–2026</span>
+          </a>
+
+
+          <!-- Telefe Cine -->
+          <a href="telefe-cine.html" class="channel-decade-card" title="Ver películas de Telefe">
+
+            <span class="channel-decade-card-logo">
+              <img src="images/logos/telefe-logo-120x120.png" alt="Telefe Cine">
+            </span>
+
+            <span class="channel-decade-card-label">
+              Telefe Cine
+            </span>
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- Navegación por año: se completará después -->
+      <section id="telefe-years" class="telefe-section">
+        <h2 class="latest-heading">Explorar por año</h2>
+
+        <div class="filter-carousel">
+
+          <button type="button" class="filter-arrow filter-arrow-prev" aria-label="Ver años anteriores">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="telefe-year-filter filter-scroll" aria-label="Filtrar ficciones por año">
+            <button type="button" class="year-button active" data-telefe-year="all" aria-pressed="true">
+              Todas
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1990" aria-pressed="false">
+              1990
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1991" aria-pressed="false">
+              1991
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1992" aria-pressed="false">
+              1992
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1993" aria-pressed="false">
+              1993
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1994" aria-pressed="false">
+              1994
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1995" aria-pressed="false">
+              1995
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1996" aria-pressed="false">
+              1996
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1997" aria-pressed="false">
+              1997
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1998" aria-pressed="false">
+              1998
+            </button>
+
+            <button type="button" class="year-button" data-telefe-year="1999" aria-pressed="false">
+              1999
+            </button>
+
+          </div>
+
+          <button type="button" class="filter-arrow filter-arrow-next" aria-label="Ver años siguientes">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- Navegación por categoría -->
+      <section id="telefe-categories" class="telefe-section">
+
+        <h2 class="latest-heading">
+          Explorar por categoría
+        </h2>
+
+        <div class="filter-carousel">
+
+          <button type="button" class="filter-arrow filter-arrow-prev" aria-label="Ver categorías anteriores">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="telefe-category-filter filter-scroll" aria-label="Filtrar ficciones por categoría">
+
+            <button type="button" class="category-button active" data-telefe-category="all" aria-pressed="true">
+              Todas
+            </button>
+
+            <button type="button" class="category-button" data-telefe-category="telenovela" aria-pressed="false">
+              Telenovela
+            </button>
+
+            <button type="button" class="category-button" data-telefe-category="comedia" aria-pressed="false">
+              Comedia
+            </button>
+
+            <button type="button" class="category-button" data-telefe-category="drama" aria-pressed="false">
+              Drama
+            </button>
+            <button type="button" class="category-button" data-telefe-category="thriller" aria-pressed="false">
+              Thriller
+            </button>
+
+            <button type="button" class="category-button" data-telefe-category="juvenil" aria-pressed="false">
+              Juvenil
+            </button>
+
+          </div>
+
+          <button type="button" class="filter-arrow filter-arrow-next" aria-label="Ver categorías siguientes">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- Catálogo vertical -->
+      <section id="telefe-catalogue" class="telefe-section telefe-catalogue">
+        <div class="catalogue-header">
+
+          <h2 id="telefe-catalogue-title" class="latest-heading">
+            Todas las ficciones
+          </h2>
+
+          <p id="telefe-catalogue-description">
+            Cargando ficciones de Telefe...
+          </p>
+
+        </div>
+
+
+        <div class="telefe-fiction-toolbar">
+          <a href="telefe-90s.html">Volver a Telefe 90s</a>
+
+        </div>
+
+        <div id="telefe-90s-grid" class="telefe-90s-grid" aria-live="polite"></div>
+
+        <p id="telefe-empty-state" hidden>
+          No se encontraron ficciones de Telefe para el año seleccionado.
+        </p>
+
+      </section>
+
+
+      <!-- Catalogo Non-Scripted -->
+
+
+
+      <!-- Catalogo Ficciones Extranjeras -->
+
+
+
+
+
+
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+      <p>Argentina Content</p>
+      <p>Copyright 2026 by Dherrera - <a href="tercer-canal.html" title="Series de Tercer Canal">3C</a></p>
+    </footer>
+  </div>
+
+  <!-- JS: jQuery → LightSlider → init -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/lightslider.js"></script>
+  <script src="js/script.js?v=20260226-1"></script>
+  <script src="js/telefe-90s-autosync.js?v=20261229-global-year-1"></script>
+  <script src="js/non-scripted-autosync.js?v=20261229-global-year-1"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
