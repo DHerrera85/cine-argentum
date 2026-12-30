@@ -298,6 +298,7 @@
 
   list.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.button !== 0) return;
+    if (event.pointerType !== 'mouse') return;
 
     dragState = {
       id: event.pointerId,
