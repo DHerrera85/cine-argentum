@@ -638,7 +638,41 @@ function renderFeaturedSlider() {
     return;
   }
 
-  var items = getFeaturedProductions();
+  /* telefe90s-random-featured-v1 */
+
+  var seen = new Set();
+
+  var candidates = allProductions.filter(function(item) {
+    var year = getYear(item);
+    var image = getHorizontalImage(item);
+
+    if (
+      !item.id ||
+      seen.has(item.id) ||
+      year < 1990 ||
+      year > 1999 ||
+      !Number.isFinite(Number(year)) ||
+      !image ||
+      !item.horizontal_image
+    ) {
+      return false;
+    }
+
+    seen.add(item.id);
+    return true;
+  });
+
+  // Fisher-Yates shuffle.
+  for (var i = candidates.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var temp = candidates[i];
+    candidates[i] = candidates[j];
+    candidates[j] = temp;
+  }
+
+  var items = candidates.length >= 2
+    ? candidates.slice(0, 10)
+    : getFeaturedProductions();
 
   slider.innerHTML = items.map(function(item){
 
