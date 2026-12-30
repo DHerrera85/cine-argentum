@@ -1955,6 +1955,65 @@
     }
 }
 </style>
+<style>
+/* telefe90s-cable-v1 */
+
+#telefe-cable-90s .telefe-cable-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 16px;
+    background: #222832;
+    border: 1px solid #363c46;
+    border-radius: 12px;
+}
+
+#telefe-cable-90s img {
+    display: block;
+    width: 55%;
+    max-width: 560px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+#telefe-cable-90s .telefe-cable-channels {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-family: Poppins, sans-serif;
+    color: #fff;
+}
+
+#telefe-cable-90s h3 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+#telefe-cable-90s span {
+    font-size: .9rem;
+    color: #c1c8d0;
+}
+
+@media (max-width: 767px) {
+    #telefe-cable-90s .telefe-cable-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    #telefe-cable-90s img {
+        width: 100%;
+        max-width: none;
+    }
+
+    #telefe-cable-90s .telefe-cable-channels {
+        gap: 8px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -2357,6 +2416,27 @@
         <div class="non-scripted-grid"
              id="telefe-cine-90s-grid"
              aria-live="polite"></div>
+      </section>
+
+      <section id="telefe-cable-90s" class="telefe-section">
+        <div class="catalogue-header">
+          <h2 class="latest-heading">
+            CANALES DE CABLE DISTRIBUIDOS POR TELEFE
+          </h2>
+        </div>
+
+        <div class="telefe-cable-content">
+          <img src="images/logos/produfe.webp"
+               alt="Publicidad original de Produfe"
+               loading="lazy">
+
+          <div class="telefe-cable-channels">
+            <h3>Produfe</h3>
+            <span>Red de Noticias</span>
+            <span>Motor Plus</span>
+            <span>USA Network</span>
+          </div>
+        </div>
       </section>
 
 
