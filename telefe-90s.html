@@ -1955,62 +1955,71 @@
     }
 }
 </style>
+
 <style>
-/* telefe90s-cable-v1 */
+/* telefe90s-cable-strip-v2 */
 
-#telefe-cable-90s .telefe-cable-content {
-    display: flex;
+#telefe-cable-90s {
+    min-width: 0;
+}
+
+#telefe-cable-90s .telefe-cable-tabs {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: center;
-    gap: 24px;
-    padding: 16px;
-    background: #222832;
-    border: 1px solid #363c46;
-    border-radius: 12px;
+    gap: 16px;
+    padding: 24px 16px;
+    background: linear-gradient(
+        180deg, #19283e 0%, #151c2c 100%
+    );
+    border-radius: 8px;
 }
 
-#telefe-cable-90s img {
+#telefe-cable-90s .streaming-platform-tab {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    width: auto !important;
+    height: 100px;
+    padding: 8px;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    cursor: default;
+}
+
+#telefe-cable-90s .streaming-platform-tab::after,
+#telefe-cable-90s .streaming-platform-tab::before {
+    display: none !important;
+}
+
+#telefe-cable-90s .streaming-platform-logo {
     display: block;
-    width: 55%;
-    max-width: 560px;
-    height: auto;
+    width: 100% !important;
+    max-width: 120px !important;
+    height: 80px !important;
     object-fit: contain;
-    border-radius: 6px;
-}
-
-#telefe-cable-90s .telefe-cable-channels {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    font-family: Poppins, sans-serif;
-    color: #fff;
-}
-
-#telefe-cable-90s h3 {
-    margin: 0 0 4px;
-    font-size: 1.1rem;
-    font-weight: 600;
-}
-
-#telefe-cable-90s span {
-    font-size: .9rem;
-    color: #c1c8d0;
+    filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
 }
 
 @media (max-width: 767px) {
-    #telefe-cable-90s .telefe-cable-content {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 12px;
-        padding: 12px;
-    }
-
-    #telefe-cable-90s img {
-        width: 100%;
-        max-width: none;
-    }
-
-    #telefe-cable-90s .telefe-cable-channels {
+    #telefe-cable-90s .telefe-cable-tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 8px;
+        padding: 12px 8px;
+    }
+
+    #telefe-cable-90s .streaming-platform-tab {
+        height: 64px;
+        padding: 2px;
+    }
+
+    #telefe-cable-90s .streaming-platform-logo {
+        height: 52px !important;
     }
 }
 </style>
@@ -2418,23 +2427,46 @@
              aria-live="polite"></div>
       </section>
 
-      <section id="telefe-cable-90s" class="telefe-section">
-        <div class="catalogue-header">
-          <h2 class="latest-heading">
-            CANALES DE CABLE DISTRIBUIDOS POR TELEFE
-          </h2>
-        </div>
+      <section id="telefe-cable-90s"
+               class="telefe-section streaming-platforms-section tv90s-channel-strip"
+               aria-labelledby="telefe-cable-heading">
 
-        <div class="telefe-cable-content">
-          <img src="images/logos/produfe.webp"
-               alt="Publicidad original de Produfe"
-               loading="lazy">
+        <h2 id="telefe-cable-heading" class="latest-heading">
+          CANALES DE CABLE DISTRIBUIDOS POR TELEFE
+        </h2>
 
-          <div class="telefe-cable-channels">
-            <h3>Produfe</h3>
-            <span>Red de Noticias</span>
-            <span>Motor Plus</span>
-            <span>USA Network</span>
+        <div class="streaming-platform-tabs tv90s-channel-tabs telefe-cable-tabs">
+
+          <div class="streaming-platform-tab">
+            <img src="images/logos/telefe-international-logo.webp"
+                 alt="Telefe International"
+                 title="Telefe International"
+                 class="streaming-platform-logo"
+                 loading="lazy">
+          </div>
+
+          <div class="streaming-platform-tab">
+            <img src="images/logos/red-de-noticias-cable-telefe-logo.webp"
+                 alt="Red de Noticias"
+                 title="Red de Noticias"
+                 class="streaming-platform-logo"
+                 loading="lazy">
+          </div>
+
+          <div class="streaming-platform-tab">
+            <img src="images/logos/motorplus-logo-cable-telefe.webp"
+                 alt="Motorplus"
+                 title="Motorplus"
+                 class="streaming-platform-logo"
+                 loading="lazy">
+          </div>
+
+          <div class="streaming-platform-tab">
+            <img src="images/logos/usa-network-cable-telefe-logo.webp"
+                 alt="USA Network"
+                 title="USA Network"
+                 class="streaming-platform-logo"
+                 loading="lazy">
           </div>
         </div>
       </section>
