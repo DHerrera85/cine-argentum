@@ -1745,6 +1745,67 @@
 }
 </style>
 
+
+<style>
+/* telefe90s-program-filters-v1 */
+
+#telefe-program-filters {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 0 16px;
+    padding: 2px 0;
+}
+
+#telefe-program-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.telefe-program-filter {
+    position: relative;
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 6px 14px 16px;
+    border: 1px solid #414650;
+    border-radius: 5px;
+    background: #222630;
+    color: #fff;
+    font: 600 .85rem Poppins, sans-serif;
+    cursor: pointer;
+}
+
+.telefe-program-filter::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    height: 9px;
+    background: linear-gradient(
+        to bottom,
+        #1648df 0 33.33%,
+        #65c52b 33.33% 66.66%,
+        #ed2528 66.66% 100%
+    );
+}
+
+.telefe-program-filter[aria-pressed="true"] {
+    background: #414650;
+    border-color: #fff;
+}
+
+#telefe-non-scripted .non-scripted-card[hidden] {
+    display: none !important;
+}
+
+#telefe-program-empty {
+    color: #aab3c0;
+    font-size: .85rem;
+    margin: 8px 0;
+}
+</style>
+
 </head>
 
 <body>
@@ -2360,7 +2421,6 @@
 
       const sectionIds = [
         'telefe-non-scripted',
-        'telefe-guia-90s',
         'telefe-ficciones-extranjeras',
         'telefe-cine-90s'
       ];
@@ -2681,7 +2741,8 @@
     })();
   </script>
 
-<script src="js/telefe-90s-tvguia.js?v=1.1"></script>
+<script src="js/telefe-90s-tvguia.js?v=1.2"></script>
+<script src="js/telefe-90s-programas.js?v=1.0"></script>
 </body>
 
 </html>

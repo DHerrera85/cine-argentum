@@ -41,6 +41,11 @@
     return parts[0] * 60 + parts[1];
   }
 
+  function broadcastMinutes(value) {
+    const time = minutes(value);
+    return time < 360 ? time + 1440 : time;
+  }
+
   function channelFor(period) {
     return period.channels.find(channel =>
       String(channel.channel).trim().toLowerCase() === 'telefe'
@@ -161,13 +166,13 @@
       Array.isArray(entry.days) &&
       entry.days.includes(daySelect.value) &&
       Number.isFinite(minutes(entry.start))
-    ).sort((a, b) => minutes(a.start) - minutes(b.start));
+    ).sort((a, b) => broadcastMinutes(a.start) - broadcastMinutes(b.start));
 
-    const now = minutes(timeInput.value);
+    const now = broadcastMinutes(timeInput.value);
 
     let selected = entries.findIndex(entry => {
-      const start = minutes(entry.start);
-      let end = entry.end ? minutes(entry.end) : start + 30;
+      const start = broadcastMinutes(entry.start);
+      let end = entry.end ? broadcastMinutes(entry.end) : start + 30;
 
       if (end <= start) end += 1440;
 
@@ -176,7 +181,7 @@
 
     if (selected < 0) {
       selected = entries.findIndex(entry =>
-        minutes(entry.start) >= now
+        broadcastMinutes(entry.start) >= now
       );
     }
 
