@@ -221,6 +221,67 @@
     });
   }
 
+  /* telefe90s-dynamic-guide-v1 */
+  let initialGuide = true;
+
+  function initializeGuideClock() {
+    const parts = new Intl.DateTimeFormat('es-AR', {
+      timeZone: 'America/Argentina/Buenos_Aires',
+      weekday: 'long',
+      hour: '2-digit',
+      minute: '2-digit',
+      hourCycle: 'h23'
+    }).formatToParts(new Date());
+
+    const values = Object.fromEntries(
+      parts.map(part => [part.type, part.value])
+    );
+
+    timeInput.value = values.hour + ':' + values.minute;
+
+    const weekday = values.weekday.normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+    const options = Array.from(daySelect.options);
+
+    const matchingDay = options.find(option =>
+      option.value.normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .trim().toLowerCase() === weekday
+    );
+
+    if (matchingDay) {
+      daySelect.value = matchingDay.value;
+    } else if (options.length) {
+      daySelect.value = options[0].value;
+    }
+  }
+
+  function chooseInitialPeriod(visible) {
+    let previous = '';
+
+    try {
+      previous = sessionStorage.getItem(
+        'telefe90s-last-guide-period'
+      ) || '';
+    } catch (error) {}
+
+    const alternatives = visible.filter(
+      period => period.id !== previous
+    );
+
+    const pool = alternatives.length ? alternatives : visible;
+    const selected = pool[Math.floor(Math.random() * pool.length)];
+
+    try {
+      sessionStorage.setItem(
+        'telefe90s-last-guide-period', selected.id
+      );
+    } catch (error) {}
+
+    return selected.id;
+  }
+
   function updatePeriods() {
     const previous = periodSelect.value;
 
@@ -237,7 +298,11 @@
       periodSelect.append(option);
     });
 
-    if (visible.some(period => period.id === previous)) {
+    if (initialGuide && visible.length) {
+      periodSelect.value = chooseInitialPeriod(visible);
+      initializeGuideClock();
+      initialGuide = false;
+    } else if (visible.some(period => period.id === previous)) {
       periodSelect.value = previous;
     }
 
