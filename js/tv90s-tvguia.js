@@ -620,6 +620,31 @@
     }
 
 
+
+    /* tvguia-new-series-priority-1993-05-v1 */
+    if (currentPeriod.id === 'schedule-1993-05') {
+      const targetId =
+        day === 'viernes' &&
+        now >= 21 * 60 && now < 22 * 60
+          ? 'V386'
+          : day === 'mi\u00e9rcoles' &&
+            now >= 22 * 60 && now < 23 * 60
+            ? 'V387'
+            : null;
+
+      if (targetId) {
+        const index = cards.findIndex(card =>
+          card.entry &&
+          card.entry.production_id === targetId
+        );
+
+        if (index > 0) {
+          const [card] = cards.splice(index, 1);
+          cards.unshift(card);
+        }
+      }
+    }
+
     /* tvguia-fiction-priority-1997-05-v1 */
     if (currentPeriod.id === 'schedule-1997-05') {
 
