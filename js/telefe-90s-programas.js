@@ -144,6 +144,33 @@
         });
     }
 
+    /* telefe90s-random-programs-v1 */
+    const randomPriority = new Map();
+
+    function prioritizePrograms(ordered) {
+        ordered.forEach(card => {
+            const key = normalize(getTitle(card));
+
+            if (!randomPriority.has(key)) {
+                randomPriority.set(key, Math.random());
+            }
+        });
+
+        const eligible = ordered.filter(card =>
+            normalize(getTitle(card)) !== 'videomatch'
+        );
+
+        const featured = [...eligible].sort((a, b) =>
+            randomPriority.get(normalize(getTitle(a))) -
+            randomPriority.get(normalize(getTitle(b)))
+        ).slice(0, 2);
+
+        return [
+            ...featured,
+            ...ordered.filter(card => !featured.includes(card))
+        ];
+    }
+
     function refresh() {
         if (!ready) return;
 
@@ -175,7 +202,7 @@
         observer.disconnect();
 
         if (ordered.some((card, index) => card !== current[index])) {
-            ordered.forEach(card => grid.appendChild(card));
+            prioritizePrograms(ordered).forEach(card => grid.appendChild(card));
         }
 
         let visible = 0;

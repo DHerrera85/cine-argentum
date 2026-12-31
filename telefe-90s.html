@@ -2023,6 +2023,35 @@
     }
 }
 </style>
+
+<style>
+/* telefe90s-final-refinement-v1 */
+
+@media (min-width: 1024px) {
+    #telefe-guia-90s #tv90s-tv-guia {
+        box-sizing: border-box !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    #telefe-guia-90s #telefe-guide-list {
+        gap: 16px !important;
+    }
+
+    #telefe-guia-90s .tvguia-card {
+        flex-basis: calc((100% - 48px) / 4) !important;
+    }
+
+    #telefe-cine-90s .telefe-fiction-toolbar {
+        justify-content: flex-start !important;
+        margin-top: 10px !important;
+        margin-bottom: 16px !important;
+    }
+}
+</style>
+
 </head>
 
 <body>
@@ -2104,21 +2133,21 @@
             <span class="channel-decade-card-logo">
               <img src="images/logos/telefe-1990-120x120.png" alt="Telefe años 90">
             </span>
-            <span class="channel-decade-card-label">Telefe 90s</span>
+            <span class="channel-decade-card-label">1990–1999</span>
           </a>
 
           <a href="telefe-00s.html" class="channel-decade-card">
             <span class="channel-decade-card-logo">
               <img src="images/logos/telefe-logo-2000s.png" alt="Telefe años 2000">
             </span>
-            <span class="channel-decade-card-label">Telefe 2000–2009</span>
+            <span class="channel-decade-card-label">2000–09</span>
           </a>
 
           <a href="telefe-10s.html" class="channel-decade-card">
             <span class="channel-decade-card-logo">
               <img src="images/logos/telefe-logo-120x120.png" alt="Telefe 2010–2026">
             </span>
-            <span class="channel-decade-card-label">Telefe 2010–2026</span>
+            <span class="channel-decade-card-label">2010–Presente</span>
           </a>
 
 
@@ -2130,7 +2159,7 @@
             </span>
 
             <span class="channel-decade-card-label">
-              Telefe Cine
+              Cine
             </span>
           </a>
 
@@ -2409,6 +2438,35 @@
         </div>
 
       </section>
+
+<script>
+(() => {
+    const grid = document.querySelector(
+        '#telefe-ficciones-extranjeras .non-scripted-grid'
+    );
+
+    if (!grid) return;
+
+    const cards = Array.from(grid.children);
+
+    if (cards.length < 2) return;
+
+    const shuffled = [...cards];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+
+    const featured = shuffled.slice(0, 2);
+
+    [
+        ...featured,
+        ...cards.filter(card => !featured.includes(card))
+    ].forEach(card => grid.appendChild(card));
+})();
+</script>
+
 
       <section id="telefe-cine-90s" class="telefe-section">
         <div class="catalogue-header">
@@ -3004,7 +3062,7 @@
   </script>
 
 <script src="js/telefe-90s-tvguia.js?v=1.5"></script>
-<script src="js/telefe-90s-programas.js?v=1.0"></script>
+<script src="js/telefe-90s-programas.js?v=1.1"></script>
 </body>
 
 </html>
