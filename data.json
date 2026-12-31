@@ -32454,6 +32454,103 @@
           "tipo": "Emisión Canal 10 de Córdoba"
         }
       ]
+    },
+    {
+      "id": "V383",
+      "title": "R.R.D.T.",
+      "year": "1997",
+      "channel": "Canal 13",
+      "genre": "Drama",
+      "actors": [
+        "Carlos Calvo",
+        "China Zorrilla",
+        "Pepe Soriano",
+        "Patricia Sosa",
+        "Nancy Dupláa"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/1997-rrdt-canal13-280x420.webp",
+      "subtitle": "Drama",
+      "horario": "jueves 21hs (1997), lunes 22hs (1998)",
+      "capitulos": 33,
+      "fecha_estreno": "07/08/1997",
+      "tipo_emision": "Semanal",
+      "sinopsis": "Rodolfo Rojas, un exfutbolista convertido en director técnico, enfrenta conflictos familiares, sentimentales y profesionales al asumir la conducción de un club históricamente rival.",
+      "productora": "Pol-ka Producciones",
+      "director": "Jorge Nisco",
+      "type": "serie"
+    },
+    {
+      "id": "V384",
+      "title": "Los Grimaldi, una familia de locos",
+      "year": "2013",
+      "channel": "Canal 9",
+      "genre": "Comedia",
+      "actors": [
+        "Nazarena Vélez",
+        "Georgina Barbarossa",
+        "Rodolfo Ranni",
+        "José María Muscari"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/los-grimaldi-una-familia-de-locos-poster-280x420.webp",
+      "subtitle": "Comedia",
+      "horario": "domingos 13hs",
+      "capitulos": 13,
+      "fecha_estreno": "06/10/2013",
+      "tipo_emision": "Semanal",
+      "unitarios_rows": [
+        "comedias-unitarios"
+      ],
+      "sinopsis": "Tras sufrir un asalto que le provoca amnesia, Doménico es dado erróneamente por muerto. La confusión desencadena una sucesión de enredos familiares y sentimentales.",
+      "type": "serie"
+    },
+    {
+      "id": "P2169",
+      "title": "Nowhere",
+      "genre": "Policial",
+      "year": "2002",
+      "actors": [
+        "Jorge Perugorría",
+        "Leonardo Sbaraglia",
+        "Luigi Maria Burruano"
+      ],
+      "synopsis": "Durante los años 80, una dictadura latinoamericana secuestra a un grupo de opositores como parte de un plan para justificar la permanencia del ejército en el poder.",
+      "channel": "",
+      "image": "images/verticals/nowhere-2002-poster-280x420.webp",
+      "orientation": "vertical",
+      "type": "pelicula",
+      "subtitle": "Policial",
+      "producer": "Castelao Producciones, Patagonik Film Group, Surf Film",
+      "director": "Luis Sepúlveda"
+    },
+    {
+      "id": "V385",
+      "title": "Entre Hombres",
+      "year": "2021",
+      "channel": "HBO / HBO Max",
+      "genre": "Thriller",
+      "actors": [
+        "Gabriel Goity",
+        "Nicolás Furtado",
+        "Diego Velázquez",
+        "Diego Cremonesi",
+        "Claudio Rissi"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/entre-hombres-poster-280x420.webp",
+      "subtitle": "Thriller",
+      "capitulos": 4,
+      "fecha_estreno": "26/09/2021",
+      "tipo_emision": "Semanal",
+      "unitarios_rows": [
+        "tv-streaming",
+        "suspenso-crimen"
+      ],
+      "sinopsis": "En el Conurbano bonaerense de los años 90, una muerte por sobredosis durante una fiesta que reúne a figuras del poder desencadena un encubrimiento policial y una trama de corrupción y negocios ilícitos.",
+      "productora": "Warner Bros., Pol-ka Producciones",
+      "director": "Pablo Fendrik",
+      "type": "serie"
     }
   ]
 }
