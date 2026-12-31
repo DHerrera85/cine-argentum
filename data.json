@@ -4991,7 +4991,8 @@
       "viewers": 1030126,
       "producer": "Telefe, García Ferré Entertainment",
       "release_date": "19/6/2000",
-      "director": "Manuel García Ferré"
+      "director": "Manuel García Ferré",
+      "horizontal_image": "images/horizontals-1024x576/corazon-pantriste-2000-slide-1024x576.webp"
     },
     {
       "title": "Linda",
@@ -16424,14 +16425,20 @@
       ],
       "orientation": "vertical",
       "image": "images/verticals/1996-decorazon-canal13-poster280x420.webp",
-      "horizontal_image": "",
+      "horizontal_image": "images/horizontals-1024x576/1996-de-corazon-poster-horizontal1024x576.webp",
       "subtitle": "",
       "horario": "15:00hs",
       "capitulos": 400,
       "fecha_estreno": "1996-12-30",
       "sinopsis": "Javier y Mecha deciden poner fin a veinte años de matrimonio, enfrentando el impacto de la separación en sus cuatro hijos y en toda la familia. Mientras reconstruyen sus vidas con nuevas parejas, deberán aprender a convivir con los cambios, los conflictos y las segundas oportunidades.",
       "remakes": [],
-      "productora": "Enrique Estevanez"
+      "productora": "Enrique Estevanez",
+      "poster_gallery": [
+        {
+          "image": "images/verticals/1996-1997-de-corazon-telenovela-posterv2-280x420.webp",
+          "label": "Póster alternativo"
+        }
+      ]
     },
     {
       "id": "T0129",
@@ -32551,6 +32558,57 @@
       "productora": "Warner Bros., Pol-ka Producciones",
       "director": "Pablo Fendrik",
       "type": "serie"
+    },
+    {
+      "id": "V386",
+      "title": "Uno Más Uno",
+      "year": "1993",
+      "channel": "Canal 13",
+      "type": "serie",
+      "genre": "Comedia",
+      "actors": [
+        "Andrea Barbieri",
+        "Jorge Schubert",
+        "Norman Briski",
+        "Adriana Aizemberg",
+        "Arturo Maly"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/1993-uno-mas-uno-canal13-poster-280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/1993-uno-mas-uno-canal13-slide-1024x576.webp",
+      "subtitle": "Comedia",
+      "horario": "Viernes 21hs",
+      "tipo_emision": "Semanal",
+      "sinopsis": "Comedia costumbrista sobre la convivencia, el trabajo, las familias políticas y las situaciones cotidianas de la pareja."
+    },
+    {
+      "id": "V387",
+      "title": "Vivo con un Fantasma",
+      "year": "1992",
+      "channel": "Canal 13",
+      "type": "serie",
+      "genre": "Comedia",
+      "actors": [
+        "Mario Pasik",
+        "Daniel Fanego",
+        "Leticia Brédice",
+        "Alberto Martín",
+        "Victoria Carreras",
+        "Daniel Kuzniecka",
+        "Marta Betoldi"
+      ],
+      "orientation": "vertical",
+      "image": "images/verticals/1992-vivo-con-un-fantasma-canal13-poster-280x420.webp",
+      "horizontal_image": "images/horizontals-1024x576/1992-vivo-con-un-fantasma-canal13-slide-1024x576.webp",
+      "subtitle": "Comedia",
+      "horario": "Miércoles 21hs",
+      "tipo_emision": "Semanal",
+      "seasons": 1,
+      "capitulos": 10,
+      "sinopsis": "Tras la muerte de Marisa, esposa de Maximiliano, y de Roberto, su mejor amigo, el espíritu de ella toma el cuerpo de Roberto, desatando una convivencia disparatada a la que se suma un hermano sacerdote.",
+      "director": "Horacio Viscayart, Rubén Gerbasi",
+      "fuente": "La Prensa",
+      "fuente_url": "https://www.laprensa.com.ar/Vivo-con-un-fantasma-522760.note.aspx"
     }
   ]
 }

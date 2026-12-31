@@ -1488,13 +1488,14 @@
               "end": "22:00"
             },
             {
-              "type": "program",
+              "type": "production",
               "title": "Vivo con un Fantasma",
               "days": [
                 "miércoles"
               ],
               "start": "21:00",
-              "end": "22:00"
+              "end": "22:00",
+              "production_id": "V387"
             },
             {
               "type": "program",
@@ -1506,13 +1507,14 @@
               "end": "22:00"
             },
             {
-              "type": "program",
+              "type": "production",
               "title": "Uno Más Uno",
               "days": [
                 "viernes"
               ],
               "start": "21:00",
-              "end": "22:00"
+              "end": "22:00",
+              "production_id": "V386"
             },
             {
               "type": "program",
