@@ -201,10 +201,6 @@
 
         observer.disconnect();
 
-        if (ordered.some((card, index) => card !== current[index])) {
-            prioritizePrograms(ordered).forEach(card => grid.appendChild(card));
-        }
-
         let visible = 0;
 
         ordered.forEach(card => {
@@ -221,6 +217,19 @@
 
             if (!card.hidden) visible++;
         });
+
+        /* telefe90s-program-filter-fix-v2 */
+        const visibleCards = ordered.filter(card => !card.hidden);
+        const hiddenCards = ordered.filter(card => card.hidden);
+
+        const finalOrder = [
+            ...prioritizePrograms(visibleCards),
+            ...hiddenCards
+        ];
+
+        if (finalOrder.some((card, index) => card !== current[index])) {
+            finalOrder.forEach(card => grid.appendChild(card));
+        }
 
         empty.hidden = visible > 0 || ordered.length === 0;
 

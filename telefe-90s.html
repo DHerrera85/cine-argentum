@@ -2052,6 +2052,29 @@
 }
 </style>
 
+
+<style>
+/* telefe90s-program-filter-fix-v2 */
+
+#telefe-non-scripted .non-scripted-card[hidden],
+#telefe-program-empty[hidden] {
+    display: none !important;
+}
+
+#telefe-program-filters {
+    touch-action: pan-x pan-y;
+}
+
+.telefe-program-filter {
+    touch-action: manipulation;
+    cursor: pointer;
+}
+
+.telefe-program-filter::after {
+    pointer-events: none;
+}
+</style>
+
 </head>
 
 <body>
@@ -2739,7 +2762,6 @@
       let activeYear = 'all';
 
       const sectionIds = [
-        'telefe-non-scripted',
         'telefe-ficciones-extranjeras',
         'telefe-cine-90s'
       ];
@@ -3062,7 +3084,7 @@
   </script>
 
 <script src="js/telefe-90s-tvguia.js?v=1.5"></script>
-<script src="js/telefe-90s-programas.js?v=1.1"></script>
+<script src="js/telefe-90s-programas.js?v=1.3"></script>
 </body>
 
 </html>
