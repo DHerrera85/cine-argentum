@@ -1696,7 +1696,7 @@
       "tiras_2010_rows": [
         "thrillers-dramas"
       ],
-      "image": "images/verticals/en-terapia-poster-280x420.png",
+      "image": "images/verticals/en-terapia-poster-280x420.webp",
       "subtitle": "Drama",
       "horario": "22:30hs",
       "capitulos": 113,
@@ -20610,7 +20610,7 @@
       "tiras_2010_rows": [
         "para-toda-la-familia"
       ],
-      "image": "images/verticals/somos-familia-poster-280x420.webp",
+      "image": "images/verticals/2014-somos-familia-telenovela-poster280x420.webp",
       "subtitle": "Telenovela",
       "horario": "21hs, 19hs",
       "capitulos": "180",
@@ -20626,7 +20626,8 @@
           "year": "2026",
           "image": "images/verticals/somos-familia-mexico-2026.webp"
         }
-      ]
+      ],
+      "horizontal_image": "images/horizontals-1024x576/2014-somos-familia-telenovela-telefe-poster1024x576.webp"
     },
     {
       "id": "v25",
@@ -27430,7 +27431,7 @@
         "Guillermo Pfening"
       ],
       "orientation": "vertical",
-      "image": "images/verticals/supermax-poster-280x420.png",
+      "image": "images/verticals/supermax-poster-280x420.webp",
       "subtitle": "Thriller",
       "horario": "martes 22:00",
       "capitulos": 13,
@@ -31945,7 +31946,7 @@
           "id": "V288",
           "title": "En Terapia",
           "meta": "Serie original",
-          "image": "images/verticals/en-terapia-poster-280x420.png"
+          "image": "images/verticals/en-terapia-poster-280x420.webp"
         }
       ],
       "release_date": null,
