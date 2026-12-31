@@ -14,6 +14,16 @@
     const wrapper = grid.closest('.telefe-row-wrapper') || grid;
     wrapper.before(toolbar);
 
+    /* telefe90s-program-years-v1 */
+    const yearToolbar = document.createElement('div');
+    yearToolbar.id = 'telefe-program-years';
+    yearToolbar.setAttribute(
+        'aria-label', 'Filtrar programas por anio'
+    );
+
+    toolbar.before(yearToolbar);
+
+
     const empty = document.createElement('p');
     empty.id = 'telefe-program-empty';
     empty.textContent = 'No hay programas para esta seleccion.';
@@ -45,12 +55,55 @@
     const cards = () => Array.from(grid.children)
         .filter(card => card.classList.contains('non-scripted-card'));
 
-    const getYear = () => {
+    const getGlobalYear = () => {
         const selected = document.querySelector(
             '[data-telefe-year][aria-pressed="true"]'
         );
+
         return selected ? selected.dataset.telefeYear : 'all';
     };
+
+    let activeProgramYear = getGlobalYear();
+
+    const getYear = () => activeProgramYear;
+
+    function renderYearFilters() {
+        const options = [
+            'all',
+            ...Array.from({ length: 10 }, (_, i) => String(1990 + i))
+        ];
+
+        yearToolbar.replaceChildren();
+
+        options.forEach(value => {
+            const button = document.createElement('button');
+
+            button.type = 'button';
+            button.className = 'telefe-program-filter';
+            button.dataset.programYear = value;
+            button.textContent = value === 'all' ? 'Todos' : value;
+
+            button.setAttribute(
+                'aria-pressed',
+                String(value === activeProgramYear)
+            );
+
+            button.addEventListener('click', () => {
+                activeProgramYear = value;
+
+                yearToolbar.querySelectorAll('button').forEach(item => {
+                    item.setAttribute(
+                        'aria-pressed',
+                        String(item.dataset.programYear === value)
+                    );
+                });
+
+                refresh();
+            });
+
+            yearToolbar.appendChild(button);
+        });
+    }
 
     const getProgram = card =>
         programs.get(card.dataset.productionId) || {};
@@ -247,6 +300,7 @@
 
         requestAnimationFrame(() => {
             scheduled = false;
+            renderYearFilters();
             renderFilters();
             refresh();
         });
@@ -257,7 +311,10 @@
 
     document.addEventListener('click', event => {
         if (event.target.closest('[data-telefe-year]')) {
-            scheduleRefresh();
+            requestAnimationFrame(() => {
+                activeProgramYear = getGlobalYear();
+                scheduleRefresh();
+            });
         }
     });
 
