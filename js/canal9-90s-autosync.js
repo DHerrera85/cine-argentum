@@ -222,7 +222,7 @@
       item &&
       item.id &&
       year !== null &&
-      year >= START_YEAR &&
+      getEndYear(item) >= 1990 &&
       year <= END_YEAR &&
       belongsToCanal9(item)
     );
@@ -462,7 +462,34 @@
       return;
     }
 
-    var items = getFeaturedProductions();
+    /* canal9-random-featured-v1 */
+    var seen = new Set();
+
+    var candidates = allProductions.filter(function (item) {
+      var year = Number(getYear(item));
+
+      if (
+        !item.id ||
+        seen.has(item.id) ||
+        year < 1990 ||
+        year > 1999 ||
+        !Number.isFinite(year) ||
+        !item.horizontal_image ||
+        !getHorizontalImage(item)
+      ) return false;
+
+      seen.add(item.id);
+      return true;
+    });
+
+    for (var i = candidates.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
+    }
+
+    var items = candidates.length >= 2
+      ? candidates.slice(0, 10)
+      : getFeaturedProductions();
 
     slider.innerHTML = items.map(function (item) {
 
@@ -530,7 +557,7 @@
 
       window.jQuery(slider).lightSlider({
 
-        item: 3,
+        item: 2,
 
         autoWidth: false,
 
@@ -593,6 +620,15 @@
      FILTRADO
      ========================================================= */
 
+  function getEndYear(item) {
+    var start = getYear(item);
+    var end = parseInt(item.end_year || item.endYear, 10);
+
+    return Number.isFinite(end) && end >= start
+      ? end
+      : start;
+  }
+
   function getVisibleProductions() {
 
     return allProductions.filter(function (item) {
@@ -601,7 +637,10 @@
 
         activeYear === 'all' ||
 
-        getYear(item) === Number(activeYear);
+        (
+          Number(activeYear) >= getYear(item) &&
+          Number(activeYear) <= getEndYear(item)
+        );
 
       var matchesCategory =
 

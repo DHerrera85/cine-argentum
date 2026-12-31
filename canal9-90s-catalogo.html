@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canal 9 | Catalogo 1990-1999</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css?v=2.0" />
+  <link rel="stylesheet" href="css/main-wrap.css?v=1.0" />
+  <link rel="stylesheet" href="css/lightslider.css?v=2.0" />
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins&display=swap" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/fav_icon.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/fav_icon.png" />
+  <link rel="shortcut icon" href="images/fav_icon.png" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    referrerpolicy="no-referrer" />
+
+  <style>
+    body {
+      font-family: Poppins, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding-top: 76px;
+    }
+
+    img {
+      height: auto;
+    }
+
+    /* Hamburguesa accesible */
+    .menu-btn {
+      position: absolute !important;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .menu-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .nav-icon {
+      position: relative;
+      width: 26px;
+      height: 2px;
+      background: #555;
+      display: inline-block;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .nav-icon::before,
+    .nav-icon::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 26px;
+      height: 2px;
+      background: #555;
+      transition: transform 0.25s ease, top 0.25s ease, opacity 0.25s ease;
+    }
+
+    .nav-icon::before {
+      top: -8px;
+    }
+
+    .nav-icon::after {
+      top: 8px;
+    }
+
+    .menu-btn:checked+.menu-icon .nav-icon {
+      background: transparent;
+    }
+
+    .menu-btn:checked+.menu-icon .nav-icon::before {
+      transform: rotate(45deg);
+      top: 0;
+    }
+
+    .menu-btn:checked+.menu-icon .nav-icon::after {
+      transform: rotate(-45deg);
+      top: 0;
+    }
+
+    /* ==================================================
+       CANAL 9 / AZUL TV 1989-1999
+    ================================================== */
+
+    .canal9-90s-page {
+      width: 100%;
+      background: #141a21;
+      color: #ffffff;
+      padding: 40px 0 48px;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .page-intro {
+      width: 100%;
+      padding: 24px 38px 20px;
+      margin-top: 20px;
+      box-sizing: border-box;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      margin-bottom: 20px;
+      color: #ef5350;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      position: relative;
+      z-index: 1;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .channel-heading {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .channel-heading-logo-wrap {
+      width: 112px;
+      height: 112px;
+      flex: 0 0 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      box-sizing: border-box;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #e53935 0%, #b71c1c 100%);
+    }
+
+    .channel-heading-logo {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .channel-heading-text {
+      min-width: 0;
+    }
+
+    .channel-heading-text .showcase-heading {
+      margin: 0;
+      padding: 0;
+      color: #ffffff;
+      font-size: clamp(1.7rem, 3vw, 2.6rem);
+      line-height: 1.15;
+      text-transform: none;
+    }
+
+    .channel-heading-description {
+      margin: 10px 0 0;
+      color: #b8bec6;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    .canal9-section {
+      width: 100%;
+      padding: 24px 32px;
+      box-sizing: border-box;
+    }
+
+    .canal9-section>.showcase-heading,
+    .canal9-section>.latest-heading {
+      margin: 0 0 20px;
+      padding: 0;
+      color: #ffffff;
+    }
+
+    #canal9-destacadas .slider-h {
+      margin: 0;
+      padding: 0;
+    }
+
+    #canal9-destacadas .latest-b-text {
+      text-align: center;
+      background: transparent !important;
+    }
+
+    #canal9-destacadas .latest-b-text strong {
+      display: block;
+      margin-top: 12px;
+      color: #ffffff;
+    }
+
+    .canal9-year-filter,
+    .canal9-category-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-carousel {
+      position: relative;
+      width: 100%;
+    }
+
+    .filter-scroll {
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-arrow {
+      display: none;
+      position: absolute;
+      top: 50%;
+      z-index: 5;
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+      cursor: pointer;
+      transform: translateY(-50%);
+    }
+
+    .filter-arrow-prev {
+      left: 2px;
+    }
+
+    .filter-arrow-next {
+      right: 2px;
+    }
+
+    .filter-arrow:disabled {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .filter-arrow i {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.38);
+    }
+
+    .year-button,
+    .category-button {
+      min-width: 70px;
+      padding: 10px 16px;
+      border: 1px solid #3d4752;
+      border-radius: 999px;
+      background: #202832;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .year-button:hover,
+    .category-button:hover {
+      border-color: #ef5350;
+      transform: translateY(-1px);
+    }
+
+    .year-button.active,
+    .category-button.active {
+      border-color: #ef5350;
+      background: #ef5350;
+      color: #1b1111;
+      font-weight: 700;
+    }
+
+    .catalogue-header {
+      margin-bottom: 22px;
+    }
+
+    .catalogue-header .latest-heading {
+      margin: 0;
+    }
+
+    .catalogue-header p {
+      margin: 8px 0 0;
+      color: #aeb6c0;
+      line-height: 1.5;
+    }
+
+    .canal9-90s-grid {
+      width: 100%;
+      min-height: 100px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 28px 22px;
+    }
+
+    .canal9-card {
+      min-width: 0;
+    }
+
+    .canal9-card-link {
+      text-decoration: none;
+    }
+
+    .canal9-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .canal9-card-text {
+      padding-top: 10px;
+      text-align: center;
+    }
+
+    .canal9-card-text strong {
+      display: block;
+      color: #ffffff;
+      font-size: 0.95rem;
+      line-height: 1.3;
+      font-weight: 600;
+    }
+
+    .canal9-card-text span {
+      display: block;
+      margin-top: 4px;
+      color: #9ea6b0;
+      font-size: 0.9rem;
+    }
+
+    .canal9-load-error {
+      color: #f3a6a4;
+    }
+
+    @media (min-width: 768px) {
+      .menu-icon {
+        display: none;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      .canal9-90s-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 767px) {
+      body {
+        padding-top: 62px;
+      }
+
+      .canal9-90s-page {
+        padding-top: 20px;
+      }
+
+      .page-intro {
+        padding: 26px 16px 18px;
+        margin-top: 16px;
+      }
+
+      .channel-heading {
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .channel-heading-logo-wrap {
+        width: 78px;
+        height: 78px;
+        flex-basis: 78px;
+        padding: 7px;
+        border-radius: 13px;
+      }
+
+      .channel-heading-text .showcase-heading {
+        font-size: 1.45rem;
+      }
+
+      .channel-heading-description {
+        margin-top: 6px;
+        font-size: 0.9rem;
+      }
+
+      .canal9-section {
+        padding: 20px 16px;
+      }
+
+      .canal9-year-filter,
+      .canal9-category-filter {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 2px 0 8px;
+      }
+
+      .year-button,
+      .category-button {
+        display: inline-block !important;
+        flex: 0 0 auto;
+        text-align: center !important;
+        line-height: normal;
+      }
+
+      .filter-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .canal9-90s-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 16px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      #canal9-destacadas .showcase-box {
+        width: 100%;
+        margin: 0 0 14px;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="css/non-scripted.css?v=1.4">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+
+<style>
+/* canal9-hero-styles-v1 */
+
+.canal9-90s-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+.canal9-hero {
+    --era-accent: #c4a35e;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #17263e, #20242c);
+    border-bottom: 3px solid var(--era-accent);
+    color: #fff;
+}
+
+.canal9-hero[data-era="canal9"] {
+    --era-accent: #7895cf;
+    background: linear-gradient(110deg, #302050, #243e62);
+}
+
+.canal9-hero[data-era="azul"] {
+    --era-accent: #4099ed;
+    background: linear-gradient(110deg, #123a78, #17283e);
+}
+
+.canal9-hero-brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.canal9-hero-logo {
+    flex: 0 0 100px;
+}
+
+.canal9-hero-logo img {
+    display: block;
+    width: 100%;
+    height: 100px;
+    object-fit: contain;
+}
+
+.canal9-hero-text h1 {
+    font-size: clamp(1.15rem, 2vw, 1.7rem);
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 6px 0;
+    color: #fff;
+}
+
+.canal9-hero-text p {
+    font-size: .85rem;
+    color: #d5d9e2;
+    margin: 4px 0;
+}
+
+.canal9-hero-eyebrow {
+    font-size: .72rem !important;
+}
+
+.canal9-hero-featured {
+    min-width: 0;
+    margin: 0 !important;
+}
+
+.canal9-hero-featured h2 {
+    font-size: .95rem;
+    font-weight: 500;
+    margin: 0 0 12px;
+    color: #fff;
+}
+
+#canal9-featured-slider .showcase-box {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    margin: 0 !important;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#canal9-featured-slider .showcase-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#canal9-featured-slider .latest-b-text {
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+    .canal9-hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 16px;
+        gap: 18px;
+    }
+
+    .canal9-hero-logo {
+        flex-basis: 72px;
+    }
+
+    .canal9-hero-logo img {
+        height: 72px;
+    }
+
+    #canal9-years .filter-scroll,
+    #canal9-categories .filter-scroll {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        min-width: 0;
+        scrollbar-width: none;
+        touch-action: pan-x pan-y;
+    }
+
+    #canal9-years [data-canal9-year],
+    #canal9-categories [data-canal9-category] {
+        flex: 0 0 auto !important;
+        white-space: nowrap;
+    }
+}
+</style>
+
+
+<style>
+/* canal9-libertad-colors-v2 */
+.canal9-hero[data-era="libertad"] {
+    --era-accent: #c4a35e;
+    background: linear-gradient(110deg, #17263e, #20242c) !important;
+    border-bottom-color: #c4a35e !important;
+}
+</style>
+
+
+<style>
+/* canal9-catalogue-v2 */
+
+.canal9-90s-page {
+    --canal9-accent: #c4a35e;
+}
+
+.canal9-90s-page:has(.canal9-hero[data-era="canal9"]) {
+    --canal9-accent: #7895cf;
+}
+
+.canal9-90s-page:has(.canal9-hero[data-era="azul"]) {
+    --canal9-accent: #4099ed;
+}
+
+.canal9-decade-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.canal9-decade-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 62px;
+    padding: 8px;
+    border: 1px solid #424752;
+    border-radius: 8px;
+    background: #222731;
+    color: #fff;
+    font-size: .9rem;
+    text-decoration: none;
+}
+
+.canal9-decade-nav a[aria-current="page"] {
+    border-color: var(--canal9-accent);
+}
+
+.canal9-decade-nav img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+#canal9-years [data-canal9-year],
+#canal9-categories [data-canal9-category] {
+    position: relative;
+    min-height: 44px;
+    padding: 8px 14px 14px;
+    border-radius: 6px;
+    background: #252a33;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    white-space: nowrap;
+}
+
+#canal9-years [data-canal9-year]::after,
+#canal9-categories [data-canal9-category]::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    bottom: 5px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--canal9-accent);
+    pointer-events: none;
+}
+
+#canal9-years [aria-pressed="true"],
+#canal9-categories [aria-pressed="true"] {
+    background: #414650;
+    border-color: #fff;
+}
+
+.canal9-catalogue-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0 0 12px;
+}
+
+.canal9-catalogue-toolbar a {
+    color: inherit;
+    font-size: .85rem;
+    text-decoration: none;
+}
+
+#canal9-90s-grid {
+    --visible: 6;
+    --gap: 16px;
+    display: grid !important;
+    grid-template-columns: none !important;
+    grid-auto-flow: column;
+    grid-auto-columns: calc(
+        (100% - (var(--visible) - 1) * var(--gap)) / var(--visible)
+    );
+    gap: var(--gap) !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    min-width: 0;
+}
+
+#canal9-90s-grid::-webkit-scrollbar {
+    display: none;
+}
+
+#canal9-90s-grid > * {
+    min-width: 0;
+    width: 100% !important;
+    scroll-snap-align: start;
+}
+
+#canal9-90s-grid img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 1023px) {
+    #canal9-90s-grid {
+        --visible: 4;
+    }
+}
+
+@media (max-width: 767px) {
+    #canal9-90s-grid {
+        --visible: 3;
+        --gap: 10px;
+        touch-action: pan-x pan-y;
+    }
+
+    .canal9-decade-nav a {
+        font-size: .75rem;
+        gap: 8px;
+    }
+
+    .canal9-decade-nav img {
+        width: 32px;
+        height: 32px;
+    }
+}
+</style>
+
+
+<style>
+.canal9-hero {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+#canal9-90s-grid {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: repeat(
+        var(--visible), minmax(0, 1fr)
+    ) !important;
+    overflow: visible;
+    scroll-snap-type: none;
+}
+</style>
+
+
+<style>
+/* canal9-navigation-refinement-v3 */
+
+.canal9-90s-page .canal9-decade-nav {
+    position: static !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    height: auto !important;
+    box-sizing: border-box;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 16px 0 24px !important;
+    gap: 12px;
+}
+
+.canal9-90s-page .canal9-decade-nav a {
+    min-height: 48px;
+    padding: 6px 12px;
+    box-sizing: border-box;
+    font-size: .85rem;
+    background: #222731;
+}
+
+.canal9-decade-nav img {
+    width: 36px;
+    height: 36px;
+}
+
+.canal9-hero[data-era="canal9"] {
+    --era-accent: #648c70;
+    background: linear-gradient(
+        110deg, #23382f, #30252d, #202630
+    ) !important;
+    border-bottom-color: #648c70 !important;
+}
+
+.canal9-90s-page:has(.canal9-hero[data-era="canal9"]) {
+    --canal9-accent: #648c70;
+}
+
+@media (max-width: 767px) {
+    .canal9-90s-page .canal9-decade-nav {
+        gap: 8px;
+        margin: 12px 0 20px !important;
+    }
+
+    .canal9-90s-page .canal9-decade-nav a {
+        min-height: 44px;
+        padding: 6px;
+        font-size: .75rem;
+    }
+
+    .canal9-decade-nav img {
+        width: 28px;
+        height: 28px;
+    }
+}
+</style>
+
+
+<style>
+/* canal9-navigation-fix-v4 */
+
+.canal9-90s-page .canal9-decade-nav {
+    position: static !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    height: auto !important;
+    box-sizing: border-box;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 16px 0 24px !important;
+    gap: 12px;
+}
+
+.canal9-90s-page .canal9-decade-nav a {
+    min-height: 48px;
+    padding: 6px 12px;
+    box-sizing: border-box;
+    font-size: .85rem;
+}
+
+.canal9-decade-nav img {
+    width: 36px;
+    height: 36px;
+}
+
+.canal9-hero[data-era="canal9"] {
+    --era-accent: #648c70;
+    background: linear-gradient(
+        110deg, #23382f, #30252d, #202630
+    ) !important;
+    border-bottom-color: #648c70 !important;
+}
+
+.canal9-90s-page:has(.canal9-hero[data-era="canal9"]) {
+    --canal9-accent: #648c70;
+}
+
+@media (max-width: 767px) {
+    .canal9-90s-page .canal9-decade-nav {
+        gap: 8px;
+    }
+
+    .canal9-90s-page .canal9-decade-nav a {
+        min-height: 44px;
+        padding: 6px;
+        font-size: .75rem;
+    }
+
+    .canal9-decade-nav img {
+        width: 28px;
+        height: 28px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+  <div class="main-wrap">
+
+    <!-- NAV -->
+    <nav class="sa-nav">
+      <a href="index.html" class="logo" aria-label="Argentina Content">
+        <img src="images/logos/argentina-content-logo.PNG" alt="Argentina Content">
+      </a>
+
+      <form class="search" role="search" id="headerSearch">
+        <input type="search" name="q" placeholder="Encontrá tu Serie Favorita" aria-label="Buscar series" />
+        <button type="submit" class="search-btn" aria-label="Buscar">
+          <i class="fas fa-search" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <input class="menu-btn" type="checkbox" id="menu-btn" aria-hidden="true" />
+
+      <label class="menu-icon" for="menu-btn" aria-label="Abrir menú">
+        <span class="nav-icon" aria-hidden="true"></span>
+      </label>
+
+      <ul class="menu nav-options">
+        <li><a href="streaming.html">Streaming</a></li>
+        <li><a href="tv-90s.html" aria-current="page">TV 90s</a></li>
+        <li><a href="tiras_2000.html">Tiras 2000</a></li>
+        <li><a href="tiras_2010.html">Tiras 2010</a></li>
+        <li><a href="juveniles.html">Juveniles</a></li>
+        <li><a href="unitarios.html">Unitarios</a></li>
+      </ul>
+    </nav>
+
+    <!-- CANAL 9 / AZUL TV EN LOS AÑOS 90 -->
+    <main class="canal9-90s-page">
+
+      <section class="page-intro">
+        <a href="tv-90s.html" class="back-link">
+          &larr; Volver a TV 90s
+        </a>
+
+        <!-- canal9-hero-v1 -->
+        <div class="canal9-hero" data-era="libertad">
+          <div class="canal9-hero-brand">
+            <div class="canal9-hero-logo">
+              <img id="canal9-era-logo"
+                src="images/logos/canal9-1990-120x120.png"
+                alt="Canal 9 Libertad">
+            </div>
+
+            <div class="canal9-hero-text">
+              <p id="canal9-era-label" class="canal9-hero-eyebrow">
+                Archivo Canal 9 &middot; 1990&ndash;1999
+              </p>
+              <h1 id="canal9-era-title">Canal 9 en los a&ntilde;os 90</h1>
+              <p>Ficciones, programas y series extranjeras.</p>
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+
+      <!-- Explorar por año -->
+
+
+
+      <div class="canal9-decade-nav" role="navigation" aria-label="Archivo Canal 9">
+        <a href="canal9-90s.html" aria-current="page">
+          <img src="images/logos/canal9-1990-120x120.png" alt="">
+          <span>1990&ndash;1999</span>
+        </a>
+        <a href="canal9-2000-2026.html">
+          <img src="images/logos/canal-9-logo-2018-present.png" alt="">
+          <span>2000&ndash;Presente</span>
+        </a>
+      </div>
+
+      <section id="canal9-years" class="canal9-section">
+        <h2 class="latest-heading">Explorar por año</h2>
+
+        <div class="filter-carousel">
+          <button type="button" class="filter-arrow filter-arrow-prev" aria-label="Ver años anteriores">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="canal9-year-filter filter-scroll" aria-label="Filtrar ficciones por año">
+            <button type="button" class="year-button active" data-canal9-year="all" aria-pressed="true">Todas</button>
+            <button type="button" class="year-button" data-canal9-year="1990" aria-pressed="false">1990</button>
+            <button type="button" class="year-button" data-canal9-year="1991" aria-pressed="false">1991</button>
+            <button type="button" class="year-button" data-canal9-year="1992" aria-pressed="false">1992</button>
+            <button type="button" class="year-button" data-canal9-year="1993" aria-pressed="false">1993</button>
+            <button type="button" class="year-button" data-canal9-year="1994" aria-pressed="false">1994</button>
+            <button type="button" class="year-button" data-canal9-year="1995" aria-pressed="false">1995</button>
+            <button type="button" class="year-button" data-canal9-year="1996" aria-pressed="false">1996</button>
+            <button type="button" class="year-button" data-canal9-year="1997" aria-pressed="false">1997</button>
+            <button type="button" class="year-button" data-canal9-year="1998" aria-pressed="false">1998</button>
+            <button type="button" class="year-button" data-canal9-year="1999" aria-pressed="false">1999</button>
+          </div>
+
+          <button type="button" class="filter-arrow filter-arrow-next" aria-label="Ver años siguientes">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Explorar por categoría -->
+      <section id="canal9-categories" class="canal9-section">
+        <h2 class="latest-heading">Explorar por categoría</h2>
+
+        <div class="filter-carousel">
+          <button type="button" class="filter-arrow filter-arrow-prev" aria-label="Ver categorías anteriores">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="canal9-category-filter filter-scroll" aria-label="Filtrar ficciones por categoría">
+            <button type="button" class="category-button active" data-canal9-category="all"
+              aria-pressed="true">Todas</button>
+            <button type="button" class="category-button" data-canal9-category="telenovela"
+              aria-pressed="false">Telenovela</button>
+            <button type="button" class="category-button" data-canal9-category="comedia"
+              aria-pressed="false">Comedia</button>
+            <button type="button" class="category-button" data-canal9-category="drama"
+              aria-pressed="false">Drama</button>
+            <button type="button" class="category-button" data-canal9-category="thriller"
+              aria-pressed="false">Thriller</button>
+            <button type="button" class="category-button" data-canal9-category="juvenil"
+              aria-pressed="false">Juvenil</button>
+          </div>
+
+          <button type="button" class="filter-arrow filter-arrow-next" aria-label="Ver categorías siguientes">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Catálogo -->
+      <section id="canal9-catalogue" class="canal9-section">
+        <div class="catalogue-header">
+          <h2 id="canal9-catalogue-title" class="latest-heading">
+            Todas las ficciones
+          </h2>
+
+          <p id="canal9-catalogue-description">
+            Cargando ficciones de Canal 9 / Azul TV...
+          </p>
+        </div>
+
+
+        <div class="canal9-catalogue-toolbar">
+          <a href="canal9-90s.html">
+            &lsaquo; Volver a Canal 9
+          </a>
+        </div>
+
+        <div id="canal9-90s-grid" class="canal9-90s-grid" aria-live="polite"></div>
+
+        <p id="canal9-empty-state" hidden>
+          No se encontraron ficciones de Canal 9 / Azul TV para los filtros seleccionados.
+        </p>
+      </section>
+
+
+      <!-- Catalogo Non-Scripted -->
+
+
+      <!-- Catalogo Ficciones Extranjeras -->
+
+
+
+    </main>
+
+    <footer>
+      <p>Argentina Content</p>
+      <p>
+        Copyright 2026 by Dherrera -
+        <a href="tercer-canal.html" title="Series de Tercer Canal">3C</a>
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/lightslider.js"></script>
+  <script src="js/script.js?v=20260226-1"></script>
+  <script src="js/canal9-90s-autosync.js?v=20261231-catalogue-2"></script>
+
+
+<script>
+(() => {
+    const hero = document.querySelector('.canal9-hero');
+    const logo = document.getElementById('canal9-era-logo');
+    const label = document.getElementById('canal9-era-label');
+    const title = document.getElementById('canal9-era-title');
+
+    function updateEra(year) {
+        const n = Number(year);
+
+        if (n === 1999) {
+            hero.dataset.era = 'azul';
+            logo.src = 'images/logos/azul-tv-logo-transparent.png';
+            logo.alt = 'Azul Television';
+            label.textContent = 'Archivo Azul TV | 1999';
+            title.textContent = 'Azul Televisi\u00f3n';
+        } else if (n >= 1995 && n <= 1998) {
+            hero.dataset.era = 'canal9';
+            logo.src = 'images/logos/Canal_9_Argentina_1995-1998.webp';
+            logo.alt = 'Canal 9';
+            label.textContent = 'Archivo Canal 9 | 1995\u20131998';
+            title.textContent = 'Canal 9 en los a\u00f1os 90';
+        } else {
+            hero.dataset.era = 'libertad';
+            logo.src = 'images/logos/canal9-1990-120x120.png';
+            logo.alt = 'Canal 9 Libertad';
+            label.textContent = year === 'all'
+                ? 'Archivo Canal 9 | 1990\u20131999'
+                : 'Archivo Canal 9 | 1990\u20131994';
+            title.textContent = 'Canal 9 en los a\u00f1os 90';
+        }
+    }
+
+    document.addEventListener('click', event => {
+        const button = event.target.closest('[data-canal9-year]');
+        if (button) updateEra(button.dataset.canal9Year);
+    });
+
+    updateEra('all');
+})();
+</script>
+
+</body>
+
+</html>
