@@ -32609,6 +32609,232 @@
       "director": "Horacio Viscayart, Rubén Gerbasi",
       "fuente": "La Prensa",
       "fuente_url": "https://www.laprensa.com.ar/Vivo-con-un-fantasma-522760.note.aspx"
+    },
+    {
+      "id": "V388",
+      "title": "Doce casas",
+      "year": "2014",
+      "channel": "TV Pública",
+      "genre": "Drama",
+      "actors": [
+        "Marilú Marini",
+        "Claudio Tolcachir",
+        "Claudia Lapacó",
+        "María Inés Sancerni",
+        "José Escobar",
+        "Rita Cortese",
+        "Patricio Aramburu",
+        "Eva Bianco",
+        "Guillermo Arengo",
+        "Viviana Saccone",
+        "Marcelo Subiotto",
+        "Martín Gross",
+        "María Marull",
+        "Julia Calvo",
+        "Iván Moschner",
+        "Verónica Llinás",
+        "Julieta Zylberberg",
+        "Susú Pecoraro",
+        "Cecilia Ursi",
+        "Ailín Salas",
+        "Alejandra Flechner",
+        "Martín Slipak",
+        "Cristina Banegas",
+        "Tina Serrano",
+        "Leonor Manso",
+        "Gaby Ferrero",
+        "Juan Gabriel Miño",
+        "María Onetto",
+        "Cecilia Rainero",
+        "Cecilia Rosetto",
+        "Alejandro Tantanian",
+        "Marco Antonio Caponi",
+        "Laura Paredes",
+        "Luisina Brando",
+        "Esteban Meloni",
+        "Ingrid Pelicori",
+        "Noemí Frenkel",
+        "Luz Palazón",
+        "Emilio Bardi"
+      ],
+      "image": "images/verticals/2014-doce-casas-tv-publica-contar-poster280x420.webp",
+      "orientation": "vertical",
+      "type": "serie",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "seasons": 1,
+      "capitulos": 12,
+      "sinopsis": "Durante los años ochenta, una imagen de la Virgen recorre doce hogares de una localidad del interior argentino. Cada historia retrata los afectos, la soledad, la fe y las distintas formas de devoción, entre la comedia y el melodrama.",
+      "fuente": "https://www.canal7.com.ar/programa/doce-casas-historia-de-mujeres-devotas/",
+      "subtitle": "Historia de mujeres devotas",
+      "director": "Santiago Loza",
+      "guion": "Santiago Loza",
+      "productora": "TV Pública / Vasko Films"
+    },
+    {
+      "id": "V389",
+      "title": "Pan y vino",
+      "year": "2015",
+      "channel": "América",
+      "genre": "Comedia",
+      "actors": [
+        "Ivo Cutzarida",
+        "Maite Zumelzú",
+        "Mercedes Oviedo",
+        "Tomás de las Heras",
+        "Sofía Pachano",
+        "Daniel Campomenosi",
+        "Caterina Hagopian",
+        "Gastón Ricaud"
+      ],
+      "image": "images/verticals/2015-pan-vino-america-contar-poster280x420.webp",
+      "orientation": "vertical",
+      "type": "serie",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "seasons": 1,
+      "capitulos": 26,
+      "sinopsis": "Felipe y Florencia, una pareja al borde del divorcio, deben compartir el restaurante Pan y vino como parte de la división de bienes. La convivencia laboral y la llegada de nuevos personajes los llevan a reconsiderar su separación.",
+      "fuente": "https://es.wikipedia.org/wiki/Pan_y_vino",
+      "director": "Viviana Guadarrama",
+      "guion": "Marcelo Cabrera",
+      "productora": "Azteka Films / CTV Contenidos / Manzi Publicidad",
+      "fecha_estreno": "04/01/2015",
+      "fecha_fin": "12/04/2015",
+      "horario": "Domingos 12:00hs",
+      "tipo_emision": "Semanal"
+    },
+    {
+      "id": "V390",
+      "title": "Cazados",
+      "year": "2015",
+      "channel": "América",
+      "genre": "Comedia",
+      "actors": [
+        "Damián De Santo",
+        "Naím Sibara",
+        "Ximena Fassi",
+        "Erika de Sautu Riestra",
+        "Willy Lemos",
+        "Clara Franco",
+        "Silvia Montanari"
+      ],
+      "image": "images/verticals/2015-cazados-america-contar-poster280x420.webp",
+      "orientation": "vertical",
+      "type": "serie",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "seasons": 1,
+      "capitulos": 13,
+      "sinopsis": "Mariano, un director técnico diagnosticado con cáncer de hígado, decide casarse con su mejor amigo para garantizar que sus hijos queden bajo su cuidado.",
+      "fuente": "https://es.wikipedia.org/wiki/Cazados",
+      "fecha_estreno": "06/01/2015"
+    },
+    {
+      "id": "V391",
+      "title": "Ultimátum",
+      "year": "2016",
+      "channel": "TV Pública",
+      "genre": "Comedia",
+      "actors": [
+        "Fernán Mirás",
+        "Julieta Cardinali"
+      ],
+      "image": "images/verticals/2016-ultimatum-tv-publica-contar-poster280x420.webp",
+      "orientation": "vertical",
+      "type": "serie",
+      "platforms": [
+        "Contar"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "seasons": 1,
+      "capitulos": 13,
+      "sinopsis": "Vero y Gastón llevan quince años casados. Cansados de las discusiones cotidianas, sus hijos deciden instalarse temporalmente en casa de sus abuelos y les dan un ultimátum: recuperar el amor o separarse.",
+      "fuente": "https://www.canal7.com.ar/programa/ultimatum/",
+      "duracion": "25-27 minutos",
+      "fecha_estreno": "24/05/2016",
+      "fecha_fin": "02/08/2016",
+      "horario": "Martes y miércoles 22:30hs"
+    },
+    {
+      "id": "V392",
+      "title": "Amor binario",
+      "year": "2017",
+      "channel": "TEC TV",
+      "genre": "Comedia",
+      "actors": [
+        "Agustín Repetto",
+        "Pilar Gamboa",
+        "Carlos Defeo",
+        "Matías Bassi",
+        "Nicolás Foutané"
+      ],
+      "image": "images/verticals/2017-amor-binario-tec-tv-cine-ar-contar-poster280x420.webp",
+      "orientation": "vertical",
+      "type": "serie",
+      "platforms": [
+        "Contar",
+        "CINE.AR Play"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "seasons": 1,
+      "capitulos": 8,
+      "sinopsis": "Adrián, un periodista especializado en policiales, es trasladado al suplemento de Ciencia y Tecnología por problemas presupuestarios. Allí deberá adaptarse a sus nuevos compañeros y descubrir un universo desconocido.",
+      "fuente": "https://es.wikipedia.org/wiki/Amor_binario",
+      "subtitle": "Comedia romántica",
+      "fecha_estreno": "15/05/2017",
+      "fecha_fin": "03/07/2017",
+      "horario": "Lunes 22:00hs",
+      "tipo_emision": "Semanal"
+    },
+    {
+      "id": "V393",
+      "title": "La noche del buen marido",
+      "year": "2018",
+      "channel": "TEC TV",
+      "genre": "Comedia",
+      "actors": [
+        "Florencia Benítez",
+        "Esteban Menis"
+      ],
+      "image": "images/verticals/2018-la-noche-del-buen-marido-tec-tv-contar-cine-ar-poster280x420.webp",
+      "orientation": "vertical",
+      "type": "serie",
+      "platforms": [
+        "Contar",
+        "CINE.AR Play"
+      ],
+      "unitarios_rows": [
+        "ficciones-contar"
+      ],
+      "seasons": 1,
+      "capitulos": 8,
+      "sinopsis": "Vanina y Sergio, una pareja con diez años de convivencia y dos hijos, intentan recuperar la pasión saliendo a cenar solos una vez por semana. Sus encuentros combinan enredos cotidianos con debates y conocimientos científicos.",
+      "fuente": "https://www.argentina.gob.ar/noticias/tectv-estrena-la-sitcom-cientifica-la-noche-del-buen-marido",
+      "fuentes": [
+        "https://www.imdb.com/es/title/tt17492130/"
+      ],
+      "subtitle": "Sitcom de divulgación científica",
+      "productora": "Kapow",
+      "fecha_estreno": "12/04/2018",
+      "horario": "Jueves 22:00hs",
+      "tipo_emision": "Semanal"
     }
   ]
 }
