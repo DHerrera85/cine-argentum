@@ -8373,10 +8373,9 @@
       "id": "V323",
       "title": "Inadaptada",
       "type": "serie",
-      "year": "2022",
-      "channel": "Telefe",
+      "year": "2027",
       "platforms": [
-        "Paramount+"
+        "Flow"
       ],
       "genre": "Drama",
       "capitulos": 10,
@@ -8402,20 +8401,20 @@
           "label": "Póster principal"
         }
       ],
-      "subtitle": "No Emitidos",
-      "release_date": null,
-      "fecha_estreno": null,
-      "production_status": "no-emitidos",
-      "channel_relation": "Emisión prevista",
+      "subtitle": "Drama",
+      "release_date": "23/01/2027",
+      "fecha_estreno": "23/01/2027",
       "productora": "Paramount Television International Studios",
       "director": [
         "Agustín Alberdi",
         "Matías Moltrasio"
       ],
-      "tipo_emision": "No Emitidos",
-      "sinopsis": "Lisa, una adolescente a punto de cumplir 18 años, es encontrada caminando por las vías de un tren en circunstancias misteriosas y termina internada en una clínica de salud mental. Durante su internación, emprende un viaje de introspección para descubrir qué la llevó a aquella situación, mientras intenta reconstruir sus recuerdos, enfrentar sus conflictos y comprender su propia identidad.",
-      "tiras_2010_rows": [
-        "no-emitidos"
+      "sinopsis": "Lisa, una adolescente a punto de cumplir 18 años, es encontrada caminando por las vías de un tren en circunstancias misteriosas y termina internada en una clínica de salud mental. Durante su internación, emprende un viaje de introspección para descubrir qué la llevó a aquella situación, mientras intenta reconstruir sus recuerdos, enfrentar sus conflictos y comprender su propia identidad.\n\nProducida en 2022, la serie tiene previsto su estreno en Flow el 23 de enero de 2027.",
+      "channel_relations": [
+        {
+          "channel": "Telefe",
+          "role": "production"
+        }
       ]
     },
     {
@@ -27463,7 +27462,8 @@
         "TNT"
       ],
       "platforms": [
-        "Flow"
+        "Flow",
+        "Contar"
       ],
       "channel_relations": [
         {
@@ -27489,11 +27489,13 @@
       "fecha_estreno": "16/08/2017",
       "tipo_emision": "Semanal",
       "unitarios_rows": [
-        "tv-streaming"
+        "tv-streaming",
+        "ficciones-contar"
       ],
       "sinopsis": "Nelson, un joven de Misiones, viaja a Buenos Aires para llevarle un gallo de riña a su hermano Roque. Al no encontrarlo emprende una búsqueda por el conurbano bonaerense que lo llevará a vincularse con el jefe de una banda de piratas del asfalto.",
       "rating": "9,9",
-      "productora": "Underground Contenidos, INCAA, Cablevisión, Turner International Argentina"
+      "productora": "Underground Contenidos, INCAA, Cablevisión, Turner International Argentina",
+      "type": "serie"
     },
     {
       "id": "V231",
@@ -27554,7 +27556,8 @@
       "tipo_emision": "Semanal",
       "unitarios_rows": [
         "tv-streaming",
-        "ultimas-unitarios"
+        "ultimas-unitarios",
+        "ficciones-contar"
       ],
       "sinopsis": "Los Puccio aparentan ser una familia común, pero el patriarca Arquímedes organiza desde su casa una red criminal con la ayuda de sus hijos. Basada en hechos reales, la historia revela la organización familiar del delito y el contraste entre su fachada y la violencia oculta.",
       "rating": "11,8",
@@ -27566,7 +27569,11 @@
           "year": "2022",
           "image": "images/verticals/el-secreto-de-la-familia-greco-estados-unidos-2022.webp"
         }
-      ]
+      ],
+      "platforms": [
+        "Contar"
+      ],
+      "type": "serie"
     },
     {
       "id": "V280",
