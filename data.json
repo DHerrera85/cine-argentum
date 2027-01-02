@@ -18290,7 +18290,7 @@
       ],
       "orientation": "vertical",
       "image": "images/verticals/1996-lanena-canal9-posterv2-280x420.webp",
-      "horizontal_image": "images/horizontals-1024x576/1996-la-nena-canal9-slide-1024x576.webp",
+      "horizontal_image": "https://res.cloudinary.com/qtbtddth/raw/upload/v1798859431/cine-argentum/horizontals/1996-la-nena-canal9-slide-1024x576.webp",
       "subtitle": "",
       "horario": "14:00hs",
       "capitulos": 120,
@@ -18301,7 +18301,7 @@
       "productora": "Hugo Móser",
       "poster_gallery": [
         {
-          "image": "images/verticals/1996-la-nena-canal9-poster-280x420-v2.webp",
+          "image": "https://res.cloudinary.com/qtbtddth/raw/upload/v1798859240/cine-argentum/verticals/1996-la-nena-canal9-poster-280x420-v2.webp",
           "label": "Póster alternativo"
         }
       ]
